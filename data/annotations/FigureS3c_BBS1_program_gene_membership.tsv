@@ -1,0 +1,5948 @@
+program	gene
+Cell polarity (general)	SPRY1
+Cell polarity (general)	SPRY2
+Cell polarity (general)	NDC80
+Cell polarity (general)	KAT5
+Cell polarity (general)	CENPA
+Cell polarity (general)	UBXN2B
+Cell polarity (general)	ANKFN1
+Cell polarity (general)	DCTN1
+Cell polarity (general)	FGF10
+Cell polarity (general)	MAPRE1
+Cell polarity (general)	FBXW11
+Cell polarity (general)	GPSM1
+Cell polarity (general)	GJA1
+Cell polarity (general)	GPSM2
+Cell polarity (general)	HTT
+Cell polarity (general)	ITGB1
+Cell polarity (general)	MAD2L1
+Cell polarity (general)	NUMA1
+Cell polarity (general)	PAFAH1B1
+Cell polarity (general)	PAX6
+Cell polarity (general)	PLK1
+Cell polarity (general)	NDE1
+Cell polarity (general)	SPDL1
+Cell polarity (general)	CDK5RAP2
+Cell polarity (general)	NSFL1C
+Cell polarity (general)	BCCIP
+Cell polarity (general)	DYNLT1
+Cell polarity (general)	MCPH1
+Cell polarity (general)	NDEL1
+Cell polarity (general)	ENKD1
+Cell polarity (general)	HDAC3
+Cell polarity (general)	SAPCD2
+Cell polarity (general)	ZW10
+Synaptic function	ACHE
+Synaptic function	COLQ
+Neuronal differentiation	AGTPBP1
+Neuronal differentiation	PPP2R3A
+Neuronal differentiation	STAT3
+Neuronal differentiation	NKD1
+Neuronal migration	ABI1
+Neuronal migration	ABI2
+Neuronal migration	CDK5
+Neuronal migration	SEMA3A
+Neuronal migration	CHL1
+Neuronal migration	SDCCAG8
+Neuronal migration	TUBGCP2
+Neuronal migration	VAX1
+Neuronal migration	ACAP3
+Neuronal migration	COL3A1
+Neuronal migration	CRK
+Neuronal migration	CRKL
+Neuronal migration	CTNNB1
+Neuronal migration	DAB1
+Neuronal migration	DNAAF4
+Neuronal migration	DCC
+Neuronal migration	DCX
+Neuronal migration	FBXO45
+Neuronal migration	MARK2
+Neuronal migration	FGF13
+Neuronal migration	FGFR1
+Neuronal migration	ASTN2
+Neuronal migration	ADGRL3
+Neuronal migration	SATB2
+Neuronal migration	FYN
+Neuronal migration	ASPM
+Neuronal migration	AUTS2
+Neuronal migration	GAS6
+Neuronal migration	GATA2
+Neuronal migration	GATA3
+Neuronal migration	MDGA1
+Neuronal migration	GJA1
+Neuronal migration	DISC1
+Neuronal migration	GPM6A
+Neuronal migration	LRP12
+Neuronal migration	TLX3
+Neuronal migration	APBB2
+Neuronal migration	HSP90AA1
+Neuronal migration	TUBB2B
+Neuronal migration	ITGA3
+Neuronal migration	RHOA
+Neuronal migration	CEP85L
+Neuronal migration	MAP1B
+Neuronal migration	MARK1
+Neuronal migration	MATN2
+Neuronal migration	MEF2C
+Neuronal migration	ASTN1
+Neuronal migration	NDN
+Neuronal migration	NEO1
+Neuronal migration	NRCAM
+Neuronal migration	NTRK2
+Neuronal migration	NR4A2
+Neuronal migration	PAFAH1B1
+Neuronal migration	PCM1
+Neuronal migration	DCDC2
+Neuronal migration	PEX7
+Neuronal migration	PEX13
+Neuronal migration	SEPTIN4
+Neuronal migration	DDIT4
+Neuronal migration	POU4F1
+Neuronal migration	NDE1
+Neuronal migration	ELP3
+Neuronal migration	AXL
+Neuronal migration	PRKG1
+Neuronal migration	RELN
+Neuronal migration	PSEN1
+Neuronal migration	SH3RF1
+Neuronal migration	BAX
+Neuronal migration	BBS1
+Neuronal migration	PEX5
+Neuronal migration	BBS4
+Neuronal migration	RAC1
+Neuronal migration	CXCL12
+Neuronal migration	SPOCK1
+Neuronal migration	SRF
+Neuronal migration	CDKL5
+Neuronal migration	TOP2B
+Neuronal migration	TWIST1
+Neuronal migration	TYRO3
+Neuronal migration	YWHAE
+Neuronal migration	TUBA1A
+Neuronal migration	CXCR4
+Neuronal migration	FKRP
+Neuronal migration	NDNF
+Neuronal migration	KIAA0319L
+Neuronal migration	TRIM46
+Neuronal migration	USP9X
+Neuronal migration	KIRREL3
+Neuronal migration	POMGNT2
+Neuronal migration	UNK
+Neuronal migration	NRP1
+Neuronal migration	ALKBH1
+Neuronal migration	CDK5R1
+Neuronal migration	PHOX2B
+Neuronal migration	CDK5R2
+Neuronal migration	NAV1
+Neuronal migration	DCLK1
+Neuronal migration	LARGE1
+Neuronal migration	DNER
+Neuronal migration	CELSR1
+Neuronal migration	RAPGEF2
+Neuronal migration	KIAA0319
+Cell polarity (general)	TRAF3IP2
+Cell polarity (general)	CCR7
+Cell polarity (general)	DOCK2
+Cell polarity (general)	SCRIB
+Cell polarity (general)	MYH9
+Cell polarity (general)	CYP26B1
+Cell polarity (general)	SNX27
+Cell junctions (general)	CHRNB1
+Synapse organization	CHRNB1
+Cell junctions (general)	GDNF
+Synapse organization	GDNF
+Synaptic function	CDK5
+Synaptic function	COMT
+Synaptic function	ADORA2A
+Synaptic function	CRH
+Synaptic function	CRHBP
+Synaptic function	DRD2
+Synaptic function	DRD4
+Synaptic function	RASD2
+Synaptic function	TH
+Neuronal differentiation	WDPCP
+Neuronal differentiation	SLITRK6
+Cell junctions (general)	JUP
+Cell junctions (general)	PKP2
+Cell junctions (general)	PRKCA
+Cell junctions (general)	DSG2
+Cell junctions (general)	DSP
+Cell junctions (general)	GRHL1
+Cell junctions (general)	NECTIN1
+Cell junctions (general)	PERP
+Neuronal differentiation	EDN1
+Neuronal differentiation	EDNRA
+Neuronal differentiation	PHOX2A
+Neuronal differentiation	SOX4
+Neuronal differentiation	SOX11
+Neuronal differentiation	PHOX2B
+Neuronal differentiation	INSM1
+Neuronal differentiation	ASCL1
+Neuronal differentiation	RNF220
+Neuronal differentiation	ZC4H2
+Cell polarity (general)	AMOT
+Cell polarity (general)	AMOTL1
+Cell polarity (general)	AMOTL2
+Cell polarity (general)	FAT1
+Cell junctions (general)	CDH2
+Cell junctions (general)	CDH3
+Cell junctions (general)	CDH4
+Cell junctions (general)	CDH5
+Cell junctions (general)	CDH6
+Cell junctions (general)	CDH7
+Cell junctions (general)	GJC1
+Cell junctions (general)	CDH8
+Cell junctions (general)	CDH10
+Cell junctions (general)	CDH11
+Cell junctions (general)	CDH12
+Cell junctions (general)	CDH13
+Cell junctions (general)	CDH18
+Cell junctions (general)	AMOT
+Cell junctions (general)	FLCN
+Cell junctions (general)	CDHR3
+Cell junctions (general)	CDH20
+Cell junctions (general)	HDAC7
+Cell junctions (general)	CDH26
+Cell junctions (general)	CDH24
+Cell junctions (general)	CDH22
+Cell junctions (general)	FSCN1
+Cell junctions (general)	TJP1
+Cell junctions (general)	TLN1
+Cell junctions (general)	CLDN5
+Cell junctions (general)	TLN2
+Cell junctions (general)	PARD6B
+Cell junctions (general)	PKP4
+Cell junctions (general)	CDH1
+Cell junctions (general)	FN1
+Cell junctions (general)	ITGA6
+Cell junctions (general)	ITGA5
+Cell junctions (general)	ITGB3
+Cell junctions (general)	TNS1
+Neuronal adhesion	CNTN4
+Neuronal adhesion	NLGN4Y
+Neuronal adhesion	NLGN1
+Neuronal adhesion	ASTN2
+Neuronal adhesion	ASTN1
+Neuronal adhesion	NCAM2
+Neuronal adhesion	NLGN3
+Neuronal adhesion	NLGN4X
+Neuronal adhesion	NLGN2
+Neuronal adhesion	CDK5R1
+Neuronal adhesion	NRXN3
+Neuronal adhesion	NRXN1
+Neuronal adhesion	NRXN2
+Cell polarity (general)	ACTR3
+Cell polarity (general)	ACTR2
+Cell polarity (general)	CAP2
+Cell polarity (general)	CAP1
+Cell polarity (general)	STK25
+Cell polarity (general)	SPINT2
+Cell polarity (general)	CARMIL2
+Cell polarity (general)	CTNNA1
+Cell polarity (general)	DLG1
+Cell polarity (general)	CLASP2
+Cell polarity (general)	RPGRIP1L
+Cell polarity (general)	CLASP1
+Cell polarity (general)	CRB1
+Cell polarity (general)	FSCN2
+Cell polarity (general)	NPHP3
+Cell polarity (general)	RHOG
+Cell polarity (general)	PARD6A
+Cell polarity (general)	PARVA
+Cell polarity (general)	PARD3
+Cell polarity (general)	IFT80
+Cell polarity (general)	KIAA1614
+Cell polarity (general)	RAC1
+Cell polarity (general)	RAC3
+Cell polarity (general)	ACTB
+Cell polarity (general)	FSCN1
+Cell polarity (general)	PARD6G
+Cell polarity (general)	PARD6B
+Cell polarity (general)	MAP7
+Cell polarity (general)	CDC42BPB
+Cell polarity (general)	CDC42
+Synaptic function	GJC1
+Synaptic function	AKAP9
+Synaptic function	UNC13B
+Synaptic function	SLC12A7
+Synaptic function	GIPC1
+Synaptic function	CPLX1
+Synaptic function	GPR176
+Synaptic function	HRH3
+Synaptic function	CHRM3
+Synaptic function	CHRM4
+Synaptic function	GABARAP
+Synaptic function	CHRNA4
+Synaptic function	CHRNA5
+Synaptic function	CHRNA7
+Synaptic function	CHRNB1
+Synaptic function	CHRNB2
+Synaptic function	CHRNB4
+Synaptic function	CNP
+Synaptic function	CORT
+Synaptic function	PTCHD1
+Synaptic function	SYT6
+Synaptic function	CTNNB1
+Synaptic function	DBH
+Synaptic function	DLG1
+Synaptic function	DLG2
+Synaptic function	DLG3
+Synaptic function	DLG4
+Synaptic function	DTNA
+Synaptic function	FGF12
+Synaptic function	NLGN4Y
+Synaptic function	NLGN1
+Synaptic function	SV2C
+Synaptic function	LPAR3
+Synaptic function	GABRB3
+Synaptic function	GABRR1
+Synaptic function	GABRR2
+Synaptic function	GAD1
+Synaptic function	GAD2
+Synaptic function	SLITRK5
+Synaptic function	PCDHB5
+Synaptic function	AMPH
+Synaptic function	KCNMB4
+Synaptic function	GLRA2
+Synaptic function	GLRB
+Synaptic function	GLS
+Synaptic function	GRIA1
+Synaptic function	GRIA2
+Synaptic function	GRIK1
+Synaptic function	GRIK2
+Synaptic function	GRIK4
+Synaptic function	GRIN1
+Synaptic function	GRIN2A
+Synaptic function	GRIN2B
+Synaptic function	GRM1
+Synaptic function	GRM2
+Synaptic function	GRM3
+Synaptic function	GRM4
+Synaptic function	GRM5
+Synaptic function	GRM7
+Synaptic function	KCNIP2
+Synaptic function	KCNIP1
+Synaptic function	APBA1
+Synaptic function	APBA2
+Synaptic function	HRH2
+Synaptic function	HTR1D
+Synaptic function	HTR2C
+Synaptic function	SYT10
+Synaptic function	KCNC4
+Synaptic function	KCND2
+Synaptic function	KCND3
+Synaptic function	KCNK3
+Synaptic function	KCNMB1
+Synaptic function	KCNN1
+Synaptic function	KCNQ2
+Synaptic function	KCNQ3
+Synaptic function	KIF5A
+Synaptic function	ELFN1
+Synaptic function	LRP6
+Synaptic function	MBP
+Synaptic function	ATXN3
+Synaptic function	MPZ
+Synaptic function	NPY
+Synaptic function	NPR2
+Synaptic function	NPTX1
+Synaptic function	NPTX2
+Synaptic function	NTSR1
+Synaptic function	OPRK1
+Synaptic function	PAFAH1B1
+Synaptic function	MINK1
+Synaptic function	PCDH8
+Synaptic function	PENK
+Synaptic function	PLP1
+Synaptic function	PMP22
+Synaptic function	NLGN3
+Synaptic function	CHRNA9
+Synaptic function	PRKCG
+Synaptic function	GABRQ
+Synaptic function	MAPK1
+Synaptic function	PCDHB14
+Synaptic function	PCDHB13
+Synaptic function	PCDHB11
+Synaptic function	PCDHB10
+Synaptic function	PCDHB9
+Synaptic function	PCDHB6
+Synaptic function	PCDHB4
+Synaptic function	PCDHB3
+Synaptic function	PCDHB2
+Synaptic function	CHRNA10
+Synaptic function	SLC12A5
+Synaptic function	NLGN4X
+Synaptic function	NLGN2
+Synaptic function	SYT13
+Synaptic function	PCDHB16
+Synaptic function	EXOC4
+Synaptic function	RPS6KA1
+Synaptic function	RPS6KA2
+Synaptic function	RPS6KA3
+Synaptic function	SDCBP
+Synaptic function	SLC1A1
+Synaptic function	SLC1A2
+Synaptic function	SLC1A3
+Synaptic function	SLC1A6
+Synaptic function	SLC6A1
+Synaptic function	SLC12A4
+Synaptic function	SLC18A3
+Synaptic function	SNAP25
+Synaptic function	SNCB
+Synaptic function	SNCA
+Synaptic function	SNCG
+Synaptic function	SST
+Synaptic function	SYN1
+Synaptic function	SYN2
+Synaptic function	SYPL1
+Synaptic function	SYT1
+Synaptic function	SYT5
+Synaptic function	CACNA1B
+Synaptic function	CACNA1E
+Synaptic function	LRP8
+Synaptic function	CACNB1
+Synaptic function	CACNB2
+Synaptic function	CACNB3
+Synaptic function	CACNB4
+Synaptic function	SPG11
+Synaptic function	DOC2A
+Synaptic function	CEP89
+Synaptic function	NPFF
+Synaptic function	CBLN1
+Synaptic function	CACNA1G
+Synaptic function	BSN
+Synaptic function	CHRFAM7A
+Synaptic function	HAP1
+Synaptic function	UNC119
+Synaptic function	USP14
+Synaptic function	SLC6A5
+Synaptic function	TPGS1
+Synaptic function	DLGAP1
+Synaptic function	NRXN1
+Synaptic function	NRXN2
+Synaptic function	HOMER1
+Synaptic function	AKAP5
+Synaptic function	APBA3
+Synaptic function	GABBR2
+Synaptic function	SLC12A6
+Synaptic function	SLC32A1
+Synaptic function	DVL1
+Synaptic function	UNC13A
+Synaptic function	SNAPIN
+Synaptic function	ASIC1
+Synaptic function	LIN7C
+Synaptic function	PPT1
+Synaptic function	PTPRN2
+Synaptic function	LIN7B
+Synaptic function	WNT7A
+Synaptic function	BRSK1
+Synaptic function	PPFIA3
+Synaptic function	LIN7A
+Synaptic function	SNPH
+Synaptic function	KIF1B
+Synaptic function	TMOD2
+Synaptic function	PTEN
+Synaptic function	VDAC1
+Synaptic function	VDAC3
+Synaptic function	CHRNA1
+Synaptic function	CHRNA3
+Synaptic function	LYPD1
+Synaptic function	NQO1
+Synaptic function	APOE
+Synaptic function	SLC5A7
+Synaptic function	LYNX1
+Synaptic function	RIC3
+Synaptic function	ADARB1
+Synaptic function	CHAT
+Synaptic function	EGR3
+Synaptic function	RIMBP2
+Synaptic function	STAC3
+Synaptic function	P2RX3
+Synaptic function	VPS54
+Synaptic function	RAB3A
+Synaptic function	STXBP1
+Synaptic function	MYLK2
+Synaptic function	FCHSD1
+Synaptic function	LARGE1
+Synaptic function	FCHSD2
+Neural precursor proliferation	FRS2
+Neural precursor proliferation	VAX1
+Neural precursor proliferation	CTNNA1
+Neural precursor proliferation	CTNNB1
+Neural precursor proliferation	DRD2
+Neural precursor proliferation	EML1
+Neural precursor proliferation	DAGLB
+Neural precursor proliferation	FGF2
+Neural precursor proliferation	KIFAP3
+Neural precursor proliferation	ACSL6
+Neural precursor proliferation	OTP
+Neural precursor proliferation	PLXNB2
+Neural precursor proliferation	GATA2
+Neural precursor proliferation	GLI3
+Neural precursor proliferation	RACGAP1
+Neural precursor proliferation	HIF1A
+Neural precursor proliferation	ID4
+Neural precursor proliferation	ITGB1
+Neural precursor proliferation	KCNA1
+Neural precursor proliferation	ASCL1
+Neural precursor proliferation	NBN
+Neural precursor proliferation	NF1
+Neural precursor proliferation	PAFAH1B1
+Neural precursor proliferation	PAX6
+Neural precursor proliferation	CDON
+Neural precursor proliferation	NDE1
+Neural precursor proliferation	PROX1
+Neural precursor proliferation	NEUROD4
+Neural precursor proliferation	LHX5
+Neural precursor proliferation	HHIP
+Neural precursor proliferation	SHH
+Neural precursor proliferation	SMO
+Neural precursor proliferation	NR2E1
+Neural precursor proliferation	TP53
+Neural precursor proliferation	VEGFA
+Neural precursor proliferation	DAGLA
+Neural precursor proliferation	BTG2
+Neural precursor proliferation	FZD9
+Neural precursor proliferation	ARTN
+Axon development	CDK5
+Neuronal differentiation	CDK5
+Axon development	FLOT1
+Neuronal differentiation	FLOT1
+Axon development	BAIAP2
+Neuronal differentiation	BAIAP2
+Axon development	STK25
+Neuronal differentiation	STK25
+Axon development	ADCY1
+Neuronal differentiation	ADCY1
+Axon development	RAB10
+Neuronal differentiation	RAB10
+Axon development	AFG3L2
+Neuronal differentiation	AFG3L2
+Axon development	SCN11A
+Neuronal differentiation	SCN11A
+Axon development	SLITRK1
+Neuronal differentiation	SLITRK1
+Axon development	CNP
+Neuronal differentiation	CNP
+Axon development	CREB1
+Neuronal differentiation	CREB1
+Axon development	SLITRK4
+Neuronal differentiation	SLITRK4
+Axon development	PRICKLE1
+Neuronal differentiation	PRICKLE1
+Axon development	CTNNA2
+Neuronal differentiation	CTNNA2
+Axon development	CNTN4
+Neuronal differentiation	CNTN4
+Axon development	DAB1
+Neuronal differentiation	DAB1
+Axon development	DCC
+Neuronal differentiation	DCC
+Axon development	DRD2
+Neuronal differentiation	DRD2
+Axon development	FGFR2
+Neuronal differentiation	FGFR2
+Axon development	NTNG1
+Neuronal differentiation	NTNG1
+Axon development	SLITRK3
+Neuronal differentiation	SLITRK3
+Axon development	ZDHHC17
+Neuronal differentiation	ZDHHC17
+Axon development	VAX2
+Neuronal differentiation	VAX2
+Axon development	SLITRK5
+Neuronal differentiation	SLITRK5
+Axon development	NKX2-8
+Neuronal differentiation	NKX2-8
+Axon development	ANK3
+Neuronal differentiation	ANK3
+Axon development	APBB1
+Neuronal differentiation	APBB1
+Axon development	APLP1
+Neuronal differentiation	APLP1
+Axon development	APLP2
+Neuronal differentiation	APLP2
+Axon development	IGF1R
+Neuronal differentiation	IGF1R
+Axon development	APP
+Neuronal differentiation	APP
+Axon development	ISL1
+Neuronal differentiation	ISL1
+Axon development	STMN1
+Neuronal differentiation	STMN1
+Axon development	LLGL1
+Neuronal differentiation	LLGL1
+Axon development	MAP1A
+Neuronal differentiation	MAP1A
+Axon development	MAP1B
+Neuronal differentiation	MAP1B
+Axon development	RAB8A
+Neuronal differentiation	RAB8A
+Axon development	NEFH
+Neuronal differentiation	NEFH
+Axon development	NEFL
+Neuronal differentiation	NEFL
+Axon development	NRCAM
+Neuronal differentiation	NRCAM
+Axon development	PAK3
+Neuronal differentiation	PAK3
+Axon development	ATL1
+Neuronal differentiation	ATL1
+Axon development	ATP8A2
+Neuronal differentiation	ATP8A2
+Axon development	PITPNA
+Neuronal differentiation	PITPNA
+Axon development	POU4F1
+Neuronal differentiation	POU4F1
+Axon development	MAP1S
+Neuronal differentiation	MAP1S
+Axon development	PARD3
+Neuronal differentiation	PARD3
+Axon development	AMIGO1
+Neuronal differentiation	AMIGO1
+Axon development	ADGRB1
+Neuronal differentiation	ADGRB1
+Axon development	SHTN1
+Neuronal differentiation	SHTN1
+Axon development	SPTBN4
+Neuronal differentiation	SPTBN4
+Axon development	PTPN11
+Neuronal differentiation	PTPN11
+Axon development	PTPRZ1
+Neuronal differentiation	PTPRZ1
+Axon development	RAB3A
+Neuronal differentiation	RAB3A
+Axon development	BCL2
+Neuronal differentiation	BCL2
+Axon development	ACTB
+Neuronal differentiation	ACTB
+Axon development	RYK
+Neuronal differentiation	RYK
+Axon development	S100A6
+Neuronal differentiation	S100A6
+Axon development	S100B
+Neuronal differentiation	S100B
+Axon development	TNN
+Neuronal differentiation	TNN
+Axon development	ISL2
+Neuronal differentiation	ISL2
+Axon development	RTN4R
+Neuronal differentiation	RTN4R
+Axon development	SNAP25
+Neuronal differentiation	SNAP25
+Axon development	SPAST
+Neuronal differentiation	SPAST
+Axon development	STK11
+Neuronal differentiation	STK11
+Axon development	ACTG1
+Neuronal differentiation	ACTG1
+Axon development	TOP2B
+Neuronal differentiation	TOP2B
+Axon development	POTEF
+Neuronal differentiation	POTEF
+Axon development	WNT7A
+Neuronal differentiation	WNT7A
+Axon development	METRN
+Neuronal differentiation	METRN
+Axon development	TRIM46
+Neuronal differentiation	TRIM46
+Axon development	SPG11
+Neuronal differentiation	SPG11
+Axon development	PICALM
+Neuronal differentiation	PICALM
+Axon development	SLITRK6
+Axon development	BRSK1
+Neuronal differentiation	BRSK1
+Axon development	PARD6B
+Neuronal differentiation	PARD6B
+Axon development	NTNG2
+Neuronal differentiation	NTNG2
+Axon development	SLITRK2
+Neuronal differentiation	SLITRK2
+Axon development	CNTNAP1
+Neuronal differentiation	CNTNAP1
+Axon development	DOCK7
+Neuronal differentiation	DOCK7
+Axon development	KLF7
+Neuronal differentiation	KLF7
+Axon development	SSNA1
+Neuronal differentiation	SSNA1
+Axon development	NUMB
+Neuronal differentiation	NUMB
+Axon development	SYNGAP1
+Neuronal differentiation	SYNGAP1
+Axon development	BRSK2
+Neuronal differentiation	BRSK2
+Axon development	NUMBL
+Neuronal differentiation	NUMBL
+Axon development	TAOK2
+Neuronal differentiation	TAOK2
+Axon development	PLPPR4
+Neuronal differentiation	PLPPR4
+Axon guidance	CDH4
+Axon development	CDH4
+Neuronal differentiation	CDH4
+Axon guidance	SEMA3A
+Axon development	SEMA3A
+Neuronal differentiation	SEMA3A
+Axon guidance	TUBB3
+Axon development	TUBB3
+Neuronal differentiation	TUBB3
+Axon guidance	SEMA6C
+Axon development	SEMA6C
+Neuronal differentiation	SEMA6C
+Axon guidance	SEMA6B
+Axon development	SEMA6B
+Neuronal differentiation	SEMA6B
+Axon guidance	SEMA4F
+Axon development	SEMA4F
+Neuronal differentiation	SEMA4F
+Axon guidance	SEMA4D
+Axon development	SEMA4D
+Neuronal differentiation	SEMA4D
+Axon guidance	SEMA4B
+Axon development	SEMA4B
+Neuronal differentiation	SEMA4B
+Axon guidance	SEMA3C
+Axon development	SEMA3C
+Neuronal differentiation	SEMA3C
+Axon guidance	B3GNT2
+Axon development	B3GNT2
+Neuronal differentiation	B3GNT2
+Axon guidance	CHL1
+Axon development	CHL1
+Neuronal differentiation	CHL1
+Axon guidance	VAX1
+Axon development	VAX1
+Neuronal differentiation	VAX1
+Axon guidance	B4GAT1
+Axon development	B4GAT1
+Neuronal differentiation	B4GAT1
+Axon guidance	LYPLA2
+Axon development	LYPLA2
+Neuronal differentiation	LYPLA2
+Axon guidance	ARHGEF25
+Axon development	ARHGEF25
+Neuronal differentiation	ARHGEF25
+Axon guidance	TTC8
+Axon development	TTC8
+Neuronal differentiation	TTC8
+Axon guidance	CNTN1
+Axon development	CNTN1
+Neuronal differentiation	CNTN1
+Axon guidance	EMB
+Axon development	EMB
+Neuronal differentiation	EMB
+Axon guidance	UNC5D
+Axon development	UNC5D
+Neuronal differentiation	UNC5D
+Axon guidance	GDF7
+Axon development	GDF7
+Neuronal differentiation	GDF7
+Axon guidance	CNTN4
+Axon guidance	PLEKHG4B
+Axon development	PLEKHG4B
+Neuronal differentiation	PLEKHG4B
+Axon guidance	DAG1
+Axon development	DAG1
+Neuronal differentiation	DAG1
+Axon guidance	DCC
+Axon guidance	ARX
+Axon development	ARX
+Neuronal differentiation	ARX
+Axon guidance	DSCAM
+Axon development	DSCAM
+Neuronal differentiation	DSCAM
+Axon guidance	DVL1
+Axon development	DVL1
+Neuronal differentiation	DVL1
+Axon guidance	EDN3
+Axon development	EDN3
+Neuronal differentiation	EDN3
+Axon guidance	EFNA1
+Axon development	EFNA1
+Neuronal differentiation	EFNA1
+Axon guidance	EFNA2
+Axon development	EFNA2
+Neuronal differentiation	EFNA2
+Axon guidance	EFNA3
+Axon development	EFNA3
+Neuronal differentiation	EFNA3
+Axon guidance	EFNA4
+Axon development	EFNA4
+Neuronal differentiation	EFNA4
+Axon guidance	EFNA5
+Axon development	EFNA5
+Neuronal differentiation	EFNA5
+Axon guidance	EFNB1
+Axon development	EFNB1
+Neuronal differentiation	EFNB1
+Axon guidance	EFNB2
+Axon development	EFNB2
+Neuronal differentiation	EFNB2
+Axon guidance	EFNB3
+Axon development	EFNB3
+Neuronal differentiation	EFNB3
+Axon guidance	EPHA3
+Axon development	EPHA3
+Neuronal differentiation	EPHA3
+Axon guidance	EPHA4
+Axon development	EPHA4
+Neuronal differentiation	EPHA4
+Axon guidance	EPHA5
+Axon development	EPHA5
+Neuronal differentiation	EPHA5
+Axon guidance	EPHA7
+Axon development	EPHA7
+Neuronal differentiation	EPHA7
+Axon guidance	EPHB1
+Axon development	EPHB1
+Neuronal differentiation	EPHB1
+Axon guidance	EPHB2
+Axon development	EPHB2
+Neuronal differentiation	EPHB2
+Axon guidance	EPHB3
+Axon development	EPHB3
+Neuronal differentiation	EPHB3
+Axon guidance	ETV1
+Axon development	ETV1
+Neuronal differentiation	ETV1
+Axon guidance	EXT1
+Axon development	EXT1
+Neuronal differentiation	EXT1
+Axon guidance	SEMA3D
+Axon development	SEMA3D
+Neuronal differentiation	SEMA3D
+Axon guidance	FOXD1
+Axon development	FOXD1
+Neuronal differentiation	FOXD1
+Axon guidance	PALLD
+Axon development	PALLD
+Neuronal differentiation	PALLD
+Axon guidance	USP33
+Axon development	USP33
+Neuronal differentiation	USP33
+Axon guidance	MYCBP2
+Axon development	MYCBP2
+Neuronal differentiation	MYCBP2
+Axon guidance	NFASC
+Axon development	NFASC
+Neuronal differentiation	NFASC
+Axon guidance	CYFIP1
+Axon development	CYFIP1
+Neuronal differentiation	CYFIP1
+Axon guidance	FLRT3
+Axon development	FLRT3
+Neuronal differentiation	FLRT3
+Axon guidance	FLRT2
+Axon development	FLRT2
+Neuronal differentiation	FLRT2
+Axon guidance	FYN
+Axon development	FYN
+Neuronal differentiation	FYN
+Axon guidance	HMCN2
+Axon development	HMCN2
+Neuronal differentiation	HMCN2
+Axon guidance	PLEKHG4
+Axon development	PLEKHG4
+Neuronal differentiation	PLEKHG4
+Axon guidance	GATA3
+Axon development	GATA3
+Neuronal differentiation	GATA3
+Axon guidance	GBX2
+Axon development	GBX2
+Neuronal differentiation	GBX2
+Axon guidance	CYFIP2
+Axon development	CYFIP2
+Neuronal differentiation	CYFIP2
+Axon guidance	CNTN6
+Axon development	CNTN6
+Neuronal differentiation	CNTN6
+Axon guidance	GLI2
+Axon development	GLI2
+Neuronal differentiation	GLI2
+Axon guidance	GLI3
+Axon development	GLI3
+Neuronal differentiation	GLI3
+Axon guidance	EPHA10
+Axon development	EPHA10
+Neuronal differentiation	EPHA10
+Axon guidance	EPHA6
+Axon development	EPHA6
+Neuronal differentiation	EPHA6
+Axon guidance	ARHGAP35
+Axon development	ARHGAP35
+Neuronal differentiation	ARHGAP35
+Axon guidance	APBB2
+Axon development	APBB2
+Neuronal differentiation	APBB2
+Axon guidance	ANOS1
+Axon development	ANOS1
+Neuronal differentiation	ANOS1
+Axon guidance	DRAXIN
+Axon development	DRAXIN
+Neuronal differentiation	DRAXIN
+Axon guidance	KIF5A
+Axon development	KIF5A
+Neuronal differentiation	KIF5A
+Axon guidance	KIF5B
+Axon development	KIF5B
+Neuronal differentiation	KIF5B
+Axon guidance	KIF5C
+Axon development	KIF5C
+Neuronal differentiation	KIF5C
+Axon guidance	FEZF1
+Axon development	FEZF1
+Neuronal differentiation	FEZF1
+Axon guidance	L1CAM
+Axon development	L1CAM
+Neuronal differentiation	L1CAM
+Axon guidance	LAMA2
+Axon development	LAMA2
+Neuronal differentiation	LAMA2
+Axon guidance	LAMB2
+Axon development	LAMB2
+Neuronal differentiation	LAMB2
+Axon guidance	SMAD4
+Axon development	SMAD4
+Neuronal differentiation	SMAD4
+Axon guidance	MATN2
+Axon development	MATN2
+Neuronal differentiation	MATN2
+Axon guidance	NEO1
+Axon development	NEO1
+Neuronal differentiation	NEO1
+Axon guidance	NGFR
+Axon development	NGFR
+Neuronal differentiation	NGFR
+Axon guidance	NOTCH1
+Axon development	NOTCH1
+Neuronal differentiation	NOTCH1
+Axon guidance	NOTCH2
+Axon development	NOTCH2
+Neuronal differentiation	NOTCH2
+Axon guidance	NOTCH3
+Axon development	NOTCH3
+Neuronal differentiation	NOTCH3
+Axon guidance	NRCAM
+Axon guidance	NTRK1
+Axon development	NTRK1
+Neuronal differentiation	NTRK1
+Axon guidance	NTN3
+Axon development	NTN3
+Neuronal differentiation	NTN3
+Axon guidance	OPHN1
+Axon development	OPHN1
+Neuronal differentiation	OPHN1
+Axon guidance	PAX6
+Axon development	PAX6
+Neuronal differentiation	PAX6
+Axon guidance	EVL
+Axon development	EVL
+Neuronal differentiation	EVL
+Axon guidance	CNTN5
+Axon development	CNTN5
+Neuronal differentiation	CNTN5
+Axon guidance	SEMA5B
+Axon development	SEMA5B
+Neuronal differentiation	SEMA5B
+Axon guidance	POU4F2
+Axon development	POU4F2
+Neuronal differentiation	POU4F2
+Axon guidance	SEMA4C
+Axon development	SEMA4C
+Neuronal differentiation	SEMA4C
+Axon guidance	PLXNA3
+Axon development	PLXNA3
+Neuronal differentiation	PLXNA3
+Axon guidance	ARHGEF40
+Axon development	ARHGEF40
+Neuronal differentiation	ARHGEF40
+Axon guidance	ENAH
+Axon development	ENAH
+Neuronal differentiation	ENAH
+Axon guidance	PRKCQ
+Axon development	PRKCQ
+Neuronal differentiation	PRKCQ
+Axon guidance	RELN
+Axon development	RELN
+Neuronal differentiation	RELN
+Axon guidance	DPYSL5
+Axon development	DPYSL5
+Neuronal differentiation	DPYSL5
+Axon guidance	SEMA3G
+Axon development	SEMA3G
+Neuronal differentiation	SEMA3G
+Axon guidance	PTK2
+Axon development	PTK2
+Neuronal differentiation	PTK2
+Axon guidance	PTK7
+Axon development	PTK7
+Neuronal differentiation	PTK7
+Axon guidance	IGSF9
+Axon development	IGSF9
+Neuronal differentiation	IGSF9
+Axon guidance	SEMA6A
+Axon development	SEMA6A
+Neuronal differentiation	SEMA6A
+Axon guidance	SEMA4G
+Axon development	SEMA4G
+Neuronal differentiation	SEMA4G
+Axon guidance	PTPRJ
+Axon development	PTPRJ
+Neuronal differentiation	PTPRJ
+Axon guidance	PTPRO
+Axon development	PTPRO
+Neuronal differentiation	PTPRO
+Axon guidance	NECTIN1
+Axon development	NECTIN1
+Neuronal differentiation	NECTIN1
+Axon guidance	NTN4
+Axon development	NTN4
+Neuronal differentiation	NTN4
+Axon guidance	ROBO2
+Axon development	ROBO2
+Neuronal differentiation	ROBO2
+Axon guidance	RYK
+Axon guidance	BDNF
+Axon development	BDNF
+Neuronal differentiation	BDNF
+Axon guidance	SCN1B
+Axon development	SCN1B
+Neuronal differentiation	SCN1B
+Axon guidance	CXCL12
+Axon development	CXCL12
+Neuronal differentiation	CXCL12
+Axon guidance	SEMA3F
+Axon development	SEMA3F
+Neuronal differentiation	SEMA3F
+Axon guidance	SEMA4A
+Axon development	SEMA4A
+Neuronal differentiation	SEMA4A
+Axon guidance	ROBO3
+Axon development	ROBO3
+Neuronal differentiation	ROBO3
+Axon guidance	SHH
+Axon development	SHH
+Neuronal differentiation	SHH
+Axon guidance	SIAH1
+Axon development	SIAH1
+Neuronal differentiation	SIAH1
+Axon guidance	BMP7
+Axon development	BMP7
+Neuronal differentiation	BMP7
+Axon guidance	SLIT1
+Axon development	SLIT1
+Neuronal differentiation	SLIT1
+Axon guidance	SLIT3
+Axon development	SLIT3
+Neuronal differentiation	SLIT3
+Axon guidance	SOS1
+Axon development	SOS1
+Neuronal differentiation	SOS1
+Axon guidance	CNTN2
+Axon development	CNTN2
+Neuronal differentiation	CNTN2
+Axon guidance	TRIO
+Axon development	TRIO
+Neuronal differentiation	TRIO
+Axon guidance	CRPPA
+Axon development	CRPPA
+Neuronal differentiation	CRPPA
+Axon guidance	VASP
+Axon development	VASP
+Neuronal differentiation	VASP
+Axon guidance	WNT3
+Axon development	WNT3
+Neuronal differentiation	WNT3
+Axon guidance	WNT5A
+Axon development	WNT5A
+Neuronal differentiation	WNT5A
+Axon guidance	SEMA3B
+Axon development	SEMA3B
+Neuronal differentiation	SEMA3B
+Axon guidance	SEMA6D
+Axon development	SEMA6D
+Neuronal differentiation	SEMA6D
+Axon guidance	SEMA7A
+Axon development	SEMA7A
+Neuronal differentiation	SEMA7A
+Axon guidance	KLF7
+Axon guidance	UNC5C
+Axon development	UNC5C
+Neuronal differentiation	UNC5C
+Axon guidance	NRP2
+Axon development	NRP2
+Neuronal differentiation	NRP2
+Axon guidance	NRP1
+Axon development	NRP1
+Neuronal differentiation	NRP1
+Axon guidance	CDK5R1
+Axon development	CDK5R1
+Neuronal differentiation	CDK5R1
+Axon guidance	CDK5R2
+Axon development	CDK5R2
+Neuronal differentiation	CDK5R2
+Axon guidance	WNT3A
+Axon development	WNT3A
+Neuronal differentiation	WNT3A
+Axon guidance	KALRN
+Axon development	KALRN
+Neuronal differentiation	KALRN
+Axon guidance	SEMA5A
+Axon development	SEMA5A
+Neuronal differentiation	SEMA5A
+Axon guidance	ARTN
+Axon development	ARTN
+Neuronal differentiation	ARTN
+Axon guidance	PLXNA4
+Axon development	PLXNA4
+Neuronal differentiation	PLXNA4
+Axon guidance	NEXN
+Axon development	NEXN
+Neuronal differentiation	NEXN
+Axon guidance	BOC
+Axon development	BOC
+Neuronal differentiation	BOC
+Axon guidance	LGI1
+Axon development	LGI1
+Neuronal differentiation	LGI1
+Axon guidance	RPS6KA5
+Axon development	RPS6KA5
+Neuronal differentiation	RPS6KA5
+Axon guidance	SLIT2
+Axon development	SLIT2
+Neuronal differentiation	SLIT2
+Axon guidance	NRXN3
+Axon development	NRXN3
+Neuronal differentiation	NRXN3
+Axon guidance	NRXN1
+Axon development	NRXN1
+Neuronal differentiation	NRXN1
+Axon guidance	FEZ2
+Axon development	FEZ2
+Neuronal differentiation	FEZ2
+Axon guidance	FEZ1
+Axon development	FEZ1
+Neuronal differentiation	FEZ1
+Axon guidance	ULK2
+Axon development	ULK2
+Neuronal differentiation	ULK2
+Axon guidance	SEMA3E
+Axon development	SEMA3E
+Neuronal differentiation	SEMA3E
+Axon development	FOXB1
+Neuronal differentiation	FOXB1
+Axon development	STXBP1
+Neuronal differentiation	STXBP1
+Axon development	UCHL1
+Neuronal differentiation	UCHL1
+Neuronal differentiation	CNR1
+Neuronal differentiation	TNFRSF21
+Neuronal differentiation	NCAM2
+Neuronal differentiation	NDN
+Neuronal differentiation	CRTAC1
+Neuronal differentiation	RTN4
+Neuronal differentiation	CASP3
+Synapse organization	CDH2
+Cell junctions (general)	PLXNC1
+Synapse organization	PLXNC1
+Cell junctions (general)	FARP1
+Synapse organization	FARP1
+Cell junctions (general)	CDK5
+Synapse organization	CDK5
+Cell junctions (general)	NRG3
+Synapse organization	NRG3
+Cell junctions (general)	SLITRK1
+Synapse organization	SLITRK1
+Cell junctions (general)	ADD2
+Synapse organization	ADD2
+Cell junctions (general)	CBLN2
+Synapse organization	CBLN2
+Cell junctions (general)	DRD2
+Synapse organization	DRD2
+Cell junctions (general)	DSCAM
+Synapse organization	DSCAM
+Cell junctions (general)	ERBB4
+Synapse organization	ERBB4
+Cell junctions (general)	SDK1
+Synapse organization	SDK1
+Cell junctions (general)	NLGN1
+Synapse organization	NLGN1
+Cell junctions (general)	SHANK2
+Synapse organization	SHANK2
+Cell junctions (general)	PLXND1
+Synapse organization	PLXND1
+Cell junctions (general)	ADGRL3
+Synapse organization	ADGRL3
+Cell junctions (general)	PLXNB2
+Synapse organization	PLXNB2
+Cell junctions (general)	FLRT3
+Synapse organization	FLRT3
+Cell junctions (general)	DNM3
+Synapse organization	DNM3
+Cell junctions (general)	PCDHB5
+Synapse organization	PCDHB5
+Cell junctions (general)	GPM6A
+Synapse organization	GPM6A
+Cell junctions (general)	GRIA1
+Synapse organization	GRIA1
+Cell junctions (general)	DBNL
+Synapse organization	DBNL
+Cell junctions (general)	ELFN1
+Synapse organization	ELFN1
+Cell junctions (general)	CAPRIN1
+Synapse organization	CAPRIN1
+Cell junctions (general)	MAP1B
+Synapse organization	MAP1B
+Cell junctions (general)	MAPT
+Synapse organization	MAPT
+Cell junctions (general)	MECP2
+Synapse organization	MECP2
+Cell junctions (general)	ACHE
+Synapse organization	ACHE
+Cell junctions (general)	NRCAM
+Synapse organization	NRCAM
+Cell junctions (general)	ZDHHC2
+Synapse organization	ZDHHC2
+Cell junctions (general)	PLXNA1
+Synapse organization	PLXNA1
+Cell junctions (general)	PLXNA2
+Synapse organization	PLXNA2
+Cell junctions (general)	PLXNB1
+Synapse organization	PLXNB1
+Cell junctions (general)	PLXNB3
+Synapse organization	PLXNB3
+Cell junctions (general)	NLGN3
+Synapse organization	NLGN3
+Cell junctions (general)	SDK2
+Synapse organization	SDK2
+Cell junctions (general)	POU4F1
+Synapse organization	POU4F1
+Cell junctions (general)	PLXNA3
+Synapse organization	PLXNA3
+Cell junctions (general)	PCDHB14
+Synapse organization	PCDHB14
+Cell junctions (general)	PCDHB13
+Synapse organization	PCDHB13
+Cell junctions (general)	PCDHB11
+Synapse organization	PCDHB11
+Cell junctions (general)	PCDHB10
+Synapse organization	PCDHB10
+Cell junctions (general)	PCDHB9
+Synapse organization	PCDHB9
+Cell junctions (general)	PCDHB6
+Synapse organization	PCDHB6
+Cell junctions (general)	PCDHB4
+Synapse organization	PCDHB4
+Cell junctions (general)	PCDHB3
+Synapse organization	PCDHB3
+Cell junctions (general)	PCDHB2
+Synapse organization	PCDHB2
+Cell junctions (general)	PTEN
+Synapse organization	PTEN
+Cell junctions (general)	NLGN2
+Synapse organization	NLGN2
+Cell junctions (general)	PCDHB16
+Synapse organization	PCDHB16
+Cell junctions (general)	RYK
+Synapse organization	RYK
+Cell junctions (general)	BDNF
+Synapse organization	BDNF
+Cell junctions (general)	SPTBN2
+Synapse organization	SPTBN2
+Cell junctions (general)	FZD5
+Synapse organization	FZD5
+Cell junctions (general)	SLITRK6
+Synapse organization	SLITRK6
+Cell junctions (general)	GNPAT
+Synapse organization	GNPAT
+Cell junctions (general)	KIRREL3
+Synapse organization	KIRREL3
+Cell junctions (general)	SHANK3
+Synapse organization	SHANK3
+Cell junctions (general)	CBLN1
+Synapse organization	CBLN1
+Cell junctions (general)	RAB29
+Synapse organization	RAB29
+Cell junctions (general)	SLC25A46
+Synapse organization	SLC25A46
+Cell junctions (general)	PLXNA4
+Synapse organization	PLXNA4
+Cell junctions (general)	DNER
+Synapse organization	DNER
+Cell junctions (general)	NRXN1
+Synapse organization	NRXN1
+Cell junctions (general)	NRXN2
+Synapse organization	NRXN2
+Cell junctions (general)	CLSTN3
+Synapse organization	CLSTN3
+Cell junctions (general)	SPOCK2
+Synapse organization	SPOCK2
+Synapse organization	CDH1
+Cell junctions (general)	AFG3L2
+Synapse organization	AFG3L2
+Cell junctions (general)	CHRNA1
+Synapse organization	CHRNA1
+Cell junctions (general)	LRRK2
+Synapse organization	LRRK2
+Cell junctions (general)	COL4A1
+Synapse organization	COL4A1
+Cell junctions (general)	COL4A5
+Synapse organization	COL4A5
+Cell junctions (general)	DCTN1
+Synapse organization	DCTN1
+Cell junctions (general)	DVL1
+Synapse organization	DVL1
+Cell junctions (general)	ERBB2
+Synapse organization	ERBB2
+Cell junctions (general)	PDZRN3
+Synapse organization	PDZRN3
+Cell junctions (general)	DOK7
+Synapse organization	DOK7
+Cell junctions (general)	ANK3
+Synapse organization	ANK3
+Cell junctions (general)	TNC
+Synapse organization	TNC
+Cell junctions (general)	KY
+Synapse organization	KY
+Cell junctions (general)	AGRN
+Synapse organization	AGRN
+Cell junctions (general)	LAMB2
+Synapse organization	LAMB2
+Cell junctions (general)	NEDD4
+Synapse organization	NEDD4
+Cell junctions (general)	ZC4H2
+Synapse organization	ZC4H2
+Cell junctions (general)	ALS2
+Synapse organization	ALS2
+Cell junctions (general)	SPTBN4
+Synapse organization	SPTBN4
+Cell junctions (general)	SNTA1
+Synapse organization	SNTA1
+Cell junctions (general)	SPG11
+Synapse organization	SPG11
+Cell junctions (general)	PPFIBP2
+Synapse organization	PPFIBP2
+Cell junctions (general)	PPFIBP1
+Synapse organization	PPFIBP1
+Cell junctions (general)	DNAJA3
+Synapse organization	DNAJA3
+Cell junctions (general)	CACNA2D2
+Synapse organization	CACNA2D2
+Cell junctions (general)	GPHN
+Synapse organization	GPHN
+Cell junctions (general)	F2R
+Synapse organization	F2R
+Neuronal differentiation	CNTNAP2
+Neuronal differentiation	OPCML
+Neuronal differentiation	NTM
+Neuronal differentiation	CXCR4
+Neuronal differentiation	PLXND1
+Neuronal differentiation	YWHAZ
+Axon guidance	CDK5
+Axon guidance	CHN1
+Axon development	CHN1
+Neuronal differentiation	CHN1
+Axon guidance	EGR2
+Axon development	EGR2
+Neuronal differentiation	EGR2
+Axon guidance	ERBB2
+Axon development	ERBB2
+Neuronal differentiation	ERBB2
+Axon guidance	ALCAM
+Axon development	ALCAM
+Neuronal differentiation	ALCAM
+Axon guidance	HOXA2
+Axon development	HOXA2
+Neuronal differentiation	HOXA2
+Axon guidance	LHX1
+Axon development	LHX1
+Neuronal differentiation	LHX1
+Axon guidance	ARK2C
+Axon development	ARK2C
+Neuronal differentiation	ARK2C
+Axon guidance	RAC1
+Axon development	RAC1
+Neuronal differentiation	RAC1
+Axon guidance	RAC3
+Axon development	RAC3
+Neuronal differentiation	RAC3
+Axon guidance	LHX3
+Axon development	LHX3
+Neuronal differentiation	LHX3
+Axon guidance	LMO4
+Axon development	LMO4
+Neuronal differentiation	LMO4
+Axon guidance	LHX4
+Axon development	LHX4
+Neuronal differentiation	LHX4
+Axon guidance	NOG
+Axon development	NOG
+Neuronal differentiation	NOG
+Neuronal differentiation	CFAP418
+Neuronal differentiation	CABP4
+Neuronal differentiation	BBS1
+Neuronal differentiation	MFSD2A
+Neuronal differentiation	CDHR1
+Neuronal differentiation	RBPJ
+Neuronal differentiation	JAG2
+Neuronal differentiation	TNC
+Neuronal differentiation	MMP2
+Neuronal differentiation	TSPO
+Synaptic function	NR4A1
+Synaptic function	CPLX2
+Synaptic function	RIMS1
+Synaptic function	PIP5K1C
+Synaptic function	PCLO
+Synaptic function	RAP1A
+Synaptic function	BRAF
+Synaptic function	STX1A
+Synaptic function	VAMP2
+Synaptic function	DNAJC5
+Synaptic function	CADPS
+Synaptic function	CADPS2
+Synaptic function	SCRIB
+Synaptic function	SEPTIN5
+Synaptic function	PSEN1
+Synaptic function	STX1B
+Synaptic function	TPRG1L
+Synaptic function	RIMS4
+Synaptic function	BLOC1S6
+Synaptic function	RIMS2
+Synaptic function	RIMS3
+Synaptic function	SNAP47
+Synaptic function	ERC2
+Synaptic function	SNAP23
+Synaptic function	NAPA
+Synaptic function	SYNJ1
+Synaptic function	SNAP29
+Synaptic function	SV2A
+Axon guidance	GAP43
+Axon development	GAP43
+Neuronal differentiation	GAP43
+Axon guidance	APP
+Axon guidance	ROBO1
+Axon development	ROBO1
+Neuronal differentiation	ROBO1
+Cell junctions (general)	GJD3
+Cell junctions (general)	CTNNA1
+Cell junctions (general)	GJA1
+Cell junctions (general)	GJA5
+Neuronal differentiation	C1QL1
+Neuron maturation	C1QL1
+Neuron maturation	EDNRA
+Neuronal differentiation	ANKS1A
+Neuron maturation	ANKS1A
+Neuronal differentiation	RND1
+Neuron maturation	RND1
+Neuron maturation	APP
+Neuronal differentiation	KCNQ3
+Neuron maturation	KCNQ3
+Neuronal differentiation	ADGRB3
+Neuron maturation	ADGRB3
+Neuron maturation	NTN4
+Neuronal differentiation	CX3CL1
+Neuron maturation	CX3CL1
+Neuronal differentiation	SCARF1
+Neuron maturation	SCARF1
+Neuronal differentiation	FARP2
+Neuron maturation	FARP2
+Cell polarity (general)	PALS1
+Cell polarity (general)	WNT7B
+Dendrite development	BAIAP2
+Dendrite development	FAT3
+Neuronal differentiation	FAT3
+Dendrite development	CRK
+Neuronal differentiation	CRK
+Dendrite development	CRKL
+Neuronal differentiation	CRKL
+Dendrite development	PRICKLE1
+Dendrite development	DAB1
+Dendrite development	FLRT1
+Neuronal differentiation	FLRT1
+Dendrite development	SS18L1
+Neuronal differentiation	SS18L1
+Dendrite development	GPR37
+Neuronal differentiation	GPR37
+Dendrite development	GPX4
+Neuronal differentiation	GPX4
+Dendrite development	HDAC2
+Neuronal differentiation	HDAC2
+Dendrite development	APP
+Dendrite development	MAP1A
+Dendrite development	MAP1B
+Dendrite development	MAP2
+Neuronal differentiation	MAP2
+Dendrite development	MCF2
+Neuronal differentiation	MCF2
+Dendrite development	MECP2
+Neuronal differentiation	MECP2
+Dendrite development	PAK3
+Dendrite development	TRAPPC4
+Neuronal differentiation	TRAPPC4
+Dendrite development	ACTL6B
+Neuronal differentiation	ACTL6B
+Dendrite development	MAP1S
+Dendrite development	PRKG1
+Neuronal differentiation	PRKG1
+Dendrite development	RELN
+Dendrite development	TBC1D24
+Neuronal differentiation	TBC1D24
+Dendrite development	IGSF9
+Dendrite development	KLHL1
+Neuronal differentiation	KLHL1
+Dendrite development	BBS1
+Dendrite development	BBS4
+Neuronal differentiation	BBS4
+Dendrite development	BMP7
+Dendrite development	STRN
+Neuronal differentiation	STRN
+Dendrite development	ZNF212
+Neuronal differentiation	ZNF212
+Dendrite development	PPP1R9B
+Neuronal differentiation	PPP1R9B
+Dendrite development	SCARF1
+Dendrite development	SYNGAP1
+Dendrite development	SLC25A46
+Neuronal differentiation	SLC25A46
+Neuronal differentiation	FOXN4
+Neuronal differentiation	GATA2
+Neuronal differentiation	OLIG3
+Neuronal differentiation	MNX1
+Neuronal differentiation	HOXC10
+Neuronal differentiation	HOXD10
+Neuronal differentiation	DBX1
+Neuronal differentiation	SOX1
+Neuronal differentiation	OLIG2
+Neuronal differentiation	LBX1
+Neuronal differentiation	MDGA2
+Neuronal differentiation	GIGYF2
+Neuronal differentiation	IFT172
+Neuronal differentiation	GBX1
+Neuronal differentiation	ABT1
+Neuronal differentiation	NKX2-2
+Neuronal differentiation	SCYL3
+Neuronal differentiation	PTCH1
+Neuronal differentiation	SCYL1
+Neuronal differentiation	DYNC2H1
+Neuronal differentiation	CLN8
+Neuronal differentiation	TCTN1
+Neuronal differentiation	GSX2
+Neuronal differentiation	GSX1
+Neuronal differentiation	MDGA1
+Neuronal differentiation	LHX5
+Axon development	SZT2
+Neuronal differentiation	SZT2
+Axon development	TSKU
+Neuronal differentiation	TSKU
+Axon development	PAFAH1B1
+Neuronal differentiation	PAFAH1B1
+Axon development	NIN
+Neuronal differentiation	NIN
+Axon development	PRDM8
+Neuronal differentiation	PRDM8
+Neuronal differentiation	FAIM2
+Neuronal differentiation	TTLL1
+Neuronal differentiation	CEND1
+Neuronal differentiation	ATP7A
+Neuronal differentiation	RORA
+Neuronal differentiation	TTC21B
+Neuronal differentiation	LDB1
+Neuronal differentiation	HERC1
+Neuronal differentiation	MTPN
+Neuronal differentiation	GRID2
+Neuronal differentiation	PROX1
+Neuronal differentiation	KNDC1
+Neuronal differentiation	CBLN1
+Neuronal differentiation	INHBA
+Neuronal differentiation	ZSWIM6
+Neuronal differentiation	BCL11B
+Neuronal differentiation	SHANK3
+Neuronal differentiation	SUFU
+Cortical organization	EFHC1
+Cortical organization	EGFR
+Cortical organization	FGF13
+Cortical organization	RHOA
+Cortical organization	PEX13
+Cortical organization	PSEN1
+Cortical organization	PEX5
+Cortical organization	EMX1
+Cortical organization	PAX6
+Cortical organization	TRA2B
+Cortical organization	ADGRG1
+Cortical organization	FBXO45
+Cortical organization	LHX6
+Cortical organization	MDGA1
+Cortical organization	POU3F2
+Cortical organization	POU3F3
+Cortical organization	NDEL1
+Cortical organization	FUT10
+Cortical organization	DIXDC1
+Cortical organization	ARX
+Cortical organization	RELN
+Cortical organization	WDR47
+Cortical organization	RTN4
+Cortical organization	LAMB1
+Cortical organization	DAB1
+Cortical organization	DAB2IP
+Cortical organization	BMERB1
+Cortical organization	SRGAP2
+Cortical organization	SRGAP2C
+Cortical organization	SYNE2
+Cortical organization	SUN1
+Cortical organization	SUN2
+Cortical organization	CDK5
+Cortical organization	COL3A1
+Cortical organization	CTNNB1
+Cortical organization	GLI3
+Cortical organization	SOCS7
+Cortical organization	PAFAH1B1
+Cortical organization	NR2E1
+Cortical organization	LRP8
+Cortical organization	MBOAT7
+Cortical organization	CDK5R1
+Cortical organization	CDK5R2
+Neuronal differentiation	PLXNA1
+Neuronal migration	PLXNA1
+Neuronal migration	PLXNA3
+Neuronal differentiation	NDNF
+Neuronal migration	NRP2
+Neuronal migration	SEMA3E
+Cortical organization	ROBO1
+Cortical organization	SLIT2
+Neural precursor proliferation	ARX
+Neural precursor proliferation	DISC1
+Neural precursor proliferation	NFIB
+Neural precursor proliferation	RRM1
+Neural precursor proliferation	WNT7A
+Neural precursor proliferation	WNT3A
+Neural precursor proliferation	KIF14
+Neural precursor proliferation	FGFR1
+Neural precursor proliferation	FGFR2
+Neural precursor proliferation	AKNA
+Neural precursor proliferation	NUMB
+Neural precursor proliferation	NUMBL
+Cortical organization	DISC1
+Neuronal differentiation	DISC1
+Cortical organization	ZMIZ1
+Neuronal differentiation	ZMIZ1
+Neuronal migration	ZMIZ1
+Neuronal migration	ARX
+Neuronal migration	DRD2
+Neuronal differentiation	LHX6
+Neuronal migration	LHX6
+Neuronal migration	CNTN2
+Neuronal differentiation	GBA1
+Neuronal differentiation	BCL6
+Neuronal differentiation	TUBA1A
+Neuronal differentiation	DCLK2
+Neuronal differentiation	UQCRQ
+Neuronal differentiation	OGDH
+Neuronal differentiation	SCYL2
+Neural precursor proliferation	POU3F2
+Neural precursor proliferation	POU3F3
+Neural precursor proliferation	DIXDC1
+Neuronal differentiation	HES1
+Neuronal differentiation	PSEN1
+Neural precursor proliferation	ASPM
+Neural precursor proliferation	LEF1
+Neuronal differentiation	DLX1
+Neuronal differentiation	DLX2
+Neuronal differentiation	OTP
+Neuronal differentiation	SECISBP2
+Neuronal differentiation	RAPGEF2
+Neuronal differentiation	NHLH2
+Neuronal differentiation	UBB
+Neuronal differentiation	DLX5
+Neuronal differentiation	ERBB4
+Neuronal differentiation	UNCX
+Neuronal differentiation	SALL1
+Neuronal differentiation	ATF5
+Neuronal differentiation	ELAVL4
+Neuronal differentiation	EMX1
+Neuronal differentiation	SIN3A
+Neuronal differentiation	CHD5
+Neuronal differentiation	HPRT1
+Neuronal differentiation	ID4
+Neuronal differentiation	PEX5
+Neuronal differentiation	ZNF335
+Neuronal differentiation	NR2E1
+Neuronal differentiation	TOX
+Neuronal differentiation	ZDHHC16
+Neuronal differentiation	TBR1
+Neural precursor proliferation	EGF
+Neural precursor proliferation	ATF5
+Neural precursor proliferation	GBX2
+Neural precursor proliferation	RERE
+Neural precursor proliferation	RORA
+Neural precursor proliferation	PSMG1
+Axon development	CHRNB2
+Neuronal differentiation	CHRNB2
+Axon development	KIFBP
+Neuronal differentiation	KIFBP
+Axon development	NR4A2
+Neuronal differentiation	NR4A2
+Axon development	DCLK1
+Neuronal differentiation	DCLK1
+Neuronal differentiation	BRINP1
+Neuronal differentiation	BRINP3
+Neuronal differentiation	NKX6-1
+Neuronal differentiation	BRINP2
+Neuronal differentiation	BMPR1A
+Neuronal differentiation	BMPR1B
+Neuronal differentiation	SMO
+Neuronal differentiation	SPOCK1
+Neuronal differentiation	TULP3
+Neuronal differentiation	TTC36
+Neuronal differentiation	MAPT
+Neuronal differentiation	NPY
+Neuronal differentiation	NOVA2
+Neuronal differentiation	NTRK2
+Neuronal differentiation	TAOK1
+Neuronal differentiation	GBA2
+Neuronal differentiation	PALS1
+Neuronal differentiation	BTG2
+Neuronal differentiation	AGBL4
+Axon development	PTEN
+Neuronal differentiation	PTEN
+Axon development	ARHGEF28
+Neuronal differentiation	ARHGEF28
+Axon development	NDEL1
+Neuronal differentiation	NDEL1
+Axon development	B4GALT6
+Neuronal differentiation	B4GALT6
+Axon development	B4GALT5
+Neuronal differentiation	B4GALT5
+Axon development	TCTN1
+Axon development	CDH11
+Neuronal differentiation	CDH11
+Axon development	FBXO45
+Neuronal differentiation	FBXO45
+Axon development	WDR47
+Neuronal differentiation	WDR47
+Axon development	NFIB
+Neuronal differentiation	NFIB
+Axon development	NR2E1
+Axon development	ADARB1
+Neuronal differentiation	ADARB1
+Cortical organization	CDH2
+Cortical organization	NOTCH2NLC
+Cortical organization	NOTCH2NLB
+Cortical organization	TACC3
+Cortical organization	TACC2
+Cortical organization	TBR1
+Cortical organization	CRK
+Cortical organization	CRKL
+Cortical organization	CSNK2A2
+Cortical organization	CEP120
+Cortical organization	PHACTR1
+Cortical organization	BTBD3
+Cortical organization	KDM1A
+Cortical organization	FLNA
+Cortical organization	PLCB1
+Cortical organization	FOS
+Cortical organization	ASPM
+Cortical organization	CNTNAP2
+Cortical organization	KIF26A
+Cortical organization	GART
+Cortical organization	WDR62
+Cortical organization	GRIA1
+Cortical organization	H2AX
+Cortical organization	HIF1A
+Cortical organization	CCDC85C
+Cortical organization	TUBB2B
+Cortical organization	KCNA1
+Cortical organization	NOTCH2NLA
+Cortical organization	MDK
+Cortical organization	MECP2
+Cortical organization	ASCL1
+Cortical organization	NARS1
+Cortical organization	ATIC
+Cortical organization	NEFL
+Cortical organization	NF1
+Cortical organization	NPY
+Cortical organization	NTRK2
+Cortical organization	PAX5
+Cortical organization	CDON
+Cortical organization	SLC38A2
+Cortical organization	NDE1
+Cortical organization	AKIRIN2
+Cortical organization	NSUN5
+Cortical organization	H2AJ
+Cortical organization	PTPRS
+Cortical organization	BAX
+Cortical organization	BBS1
+Cortical organization	BBS2
+Cortical organization	BBS4
+Cortical organization	PALS1
+Cortical organization	SLC2A1
+Cortical organization	SMO
+Cortical organization	BNIP3
+Cortical organization	SRD5A1
+Cortical organization	TACC1
+Cortical organization	TH
+Cortical organization	TSC1
+Cortical organization	TUBB2A
+Cortical organization	YWHAE
+Cortical organization	TUBA1A
+Cortical organization	FAT4
+Cortical organization	MCPH1
+Cortical organization	TMEM14B
+Cortical organization	MKKS
+Cortical organization	TRAPPC9
+Cortical organization	PPP1R9B
+Cortical organization	NCOA1
+Cortical organization	ARHGAP11B
+Cortical organization	FOXP2
+Cortical organization	KIF14
+Neural precursor proliferation	IGF2BP1
+Neural precursor proliferation	CEP120
+Neural precursor proliferation	PCM1
+Neural precursor proliferation	HOOK3
+Neural precursor proliferation	DOCK7
+Extracellular matrix (general)	WASHC1
+Extracellular matrix (general)	ADAM8
+Extracellular matrix (general)	ADAM10
+Extracellular matrix (general)	FLOT1
+Extracellular matrix (general)	ADAMTS5
+Extracellular matrix (general)	NOXO1
+Extracellular matrix (general)	EXOC8
+Extracellular matrix (general)	CTSK
+Extracellular matrix (general)	CTSV
+Extracellular matrix (general)	ADAMTS15
+Extracellular matrix (general)	WDR72
+Extracellular matrix (general)	SH3PXD2B
+Extracellular matrix (general)	LAMC1
+Extracellular matrix (general)	LCP1
+Extracellular matrix (general)	MMP1
+Extracellular matrix (general)	MMP2
+Extracellular matrix (general)	MMP3
+Extracellular matrix (general)	MMP9
+Extracellular matrix (general)	MMP10
+Extracellular matrix (general)	MMP11
+Extracellular matrix (general)	MMP14
+Extracellular matrix (general)	MMP15
+Extracellular matrix (general)	MMP19
+Extracellular matrix (general)	FURIN
+Extracellular matrix (general)	PBXIP1
+Extracellular matrix (general)	KIF9
+Extracellular matrix (general)	ADAM15
+Cell polarity (general)	UST
+Cell polarity (general)	TCIRG1
+Cell polarity (general)	SLC9A6
+Cell polarity (general)	SDCCAG8
+Cell polarity (general)	ALPK2
+Cell polarity (general)	PARD3B
+Cell polarity (general)	CRK
+Cell polarity (general)	CRKL
+Cell polarity (general)	MPP7
+Cell polarity (general)	RHOV
+Cell polarity (general)	MARK2
+Cell polarity (general)	EPHB1
+Cell polarity (general)	RAB11FIP2
+Cell polarity (general)	RHOBTB2
+Cell polarity (general)	WWC1
+Cell polarity (general)	RHOQ
+Cell polarity (general)	FAM89B
+Cell polarity (general)	CRB2
+Cell polarity (general)	GSK3B
+Cell polarity (general)	IGF1R
+Cell polarity (general)	KCNJ8
+Cell polarity (general)	NEK3
+Cell polarity (general)	KIF26B
+Cell polarity (general)	PRKCI
+Cell polarity (general)	PRKCZ
+Cell polarity (general)	RHOJ
+Cell polarity (general)	PTK2
+Cell polarity (general)	RHOU
+Cell polarity (general)	STK11
+Cell polarity (general)	WEE1
+Cell polarity (general)	WNT7A
+Cell polarity (general)	CORO7
+Cell polarity (general)	DIAPH3
+Cell polarity (general)	JAM3
+Cell polarity (general)	BRSK1
+Cell polarity (general)	PHLDB2
+Cell polarity (general)	BRSK2
+Cell polarity (general)	FEZ1
+Cell polarity (general)	ARHGEF11
+Cell polarity (general)	RHOBTB1
+Cell polarity (general)	ATN1
+Cell polarity (general)	SLC9A1
+Cell polarity (general)	DST
+Cell polarity (general)	PDLIM1
+Cell polarity (general)	DLG5
+Neuronal differentiation	HDAC5
+Neuronal differentiation	IRX5
+Neuronal differentiation	RTN3
+Neuronal differentiation	CEBPB
+Neuronal differentiation	FUT9
+Neuronal differentiation	IL1RAPL1
+Neuronal differentiation	SOX21
+Neuronal differentiation	STRAP
+Neuronal differentiation	FZD10
+Neuronal differentiation	CYB5D2
+Neuronal differentiation	CTF1
+Neuronal differentiation	IRX2
+Neuronal differentiation	DDX6
+Neuronal differentiation	DNMT3A
+Neuronal differentiation	DTNB
+Neuronal differentiation	S1PR1
+Neuronal differentiation	EPHA2
+Neuronal differentiation	EIF4E
+Neuronal differentiation	EIF4G1
+Neuronal differentiation	EN1
+Neuronal differentiation	EN2
+Neuronal differentiation	HIPK1
+Neuronal differentiation	ERCC6
+Neuronal differentiation	ACSL3
+Neuronal differentiation	ACSL4
+Neuronal differentiation	GPC2
+Neuronal differentiation	LNX2
+Neuronal differentiation	XRN2
+Neuronal differentiation	MYT1L
+Neuronal differentiation	ADNP
+Neuronal differentiation	FOS
+Neuronal differentiation	ABL1
+Neuronal differentiation	FZD2
+Neuronal differentiation	VXN
+Neuronal differentiation	PCSK9
+Neuronal differentiation	LSM1
+Neuronal differentiation	HIPK2
+Neuronal differentiation	HDAC1
+Neuronal differentiation	HOXC8
+Neuronal differentiation	HOXD1
+Neuronal differentiation	ID1
+Neuronal differentiation	ID2
+Neuronal differentiation	ID3
+Neuronal differentiation	NRBP2
+Neuronal differentiation	LMX1B
+Neuronal differentiation	MBD1
+Neuronal differentiation	MEF2C
+Neuronal differentiation	MET
+Neuronal differentiation	NAP1L2
+Neuronal differentiation	ATF4
+Neuronal differentiation	ATP2B2
+Neuronal differentiation	MYEF2
+Neuronal differentiation	CDON
+Neuronal differentiation	NGRN
+Neuronal differentiation	PIGT
+Neuronal differentiation	PIN1
+Neuronal differentiation	WNT4
+Neuronal differentiation	POU3F2
+Neuronal differentiation	DDIT4
+Neuronal differentiation	PPIA
+Neuronal differentiation	PPP1CC
+Neuronal differentiation	DOK5
+Neuronal differentiation	MAP2K1
+Neuronal differentiation	EIF4ENIF1
+Neuronal differentiation	THAP11
+Neuronal differentiation	NLGN4X
+Neuronal differentiation	MIB1
+Neuronal differentiation	PTPRD
+Neuronal differentiation	CCND1
+Neuronal differentiation	NIF3L1
+Neuronal differentiation	RTN1
+Neuronal differentiation	BMP6
+Neuronal differentiation	SMARCA1
+Neuronal differentiation	SOX2
+Neuronal differentiation	SOX3
+Neuronal differentiation	SOX12
+Neuronal differentiation	SRY
+Neuronal differentiation	WNT7B
+Neuronal differentiation	WNT10B
+Neuronal differentiation	WNT11
+Neuronal differentiation	WNT2B
+Neuronal differentiation	WNT9A
+Neuronal differentiation	WNT9B
+Neuronal differentiation	ZIC3
+Neuronal differentiation	RNF112
+Neuronal differentiation	FZD5
+Neuronal differentiation	IRX6
+Neuronal differentiation	IRX3
+Neuronal differentiation	IRX1
+Neuronal differentiation	FZD3
+Neuronal differentiation	WNT5B
+Neuronal differentiation	ITM2C
+Neuronal differentiation	FZD1
+Neuronal differentiation	FZD4
+Neuronal differentiation	FZD7
+Neuronal differentiation	FZD8
+Neuronal differentiation	TRAPPC9
+Neuronal differentiation	SOX14
+Neuronal differentiation	INSM2
+Neuronal differentiation	RUNX2
+Neuronal differentiation	RUNX1
+Neuronal differentiation	NAPA
+Neuronal differentiation	CFLAR
+Neuronal differentiation	ALDH1A2
+Neuronal differentiation	HERC2
+Neuronal differentiation	AIFM1
+Neuronal differentiation	COPS2
+Neuronal differentiation	IER2
+Neuronal differentiation	HDAC9
+Neuronal differentiation	SNPH
+Extracellular matrix (general)	DNAJB6
+Extracellular matrix (general)	PRDX4
+Extracellular matrix (general)	POMT1
+Extracellular matrix (general)	POSTN
+Extracellular matrix (general)	MMP24
+Extracellular matrix (general)	SPINK5
+Extracellular matrix (general)	ADAMTS13
+Extracellular matrix (general)	ADAMTS8
+Extracellular matrix (general)	ADAMTS7
+Extracellular matrix (general)	ADAMTS6
+Extracellular matrix (general)	COL1A1
+Extracellular matrix (general)	COL1A2
+Extracellular matrix (general)	COL3A1
+Extracellular matrix (general)	COL4A1
+Extracellular matrix (general)	COL4A2
+Extracellular matrix (general)	COL4A5
+Extracellular matrix (general)	COL4A6
+Extracellular matrix (general)	COL5A2
+Extracellular matrix (general)	COL7A1
+Extracellular matrix (general)	COL8A1
+Extracellular matrix (general)	COL9A1
+Extracellular matrix (general)	COL9A2
+Extracellular matrix (general)	COL9A3
+Extracellular matrix (general)	COL10A1
+Extracellular matrix (general)	COL11A1
+Extracellular matrix (general)	COL13A1
+Extracellular matrix (general)	COL15A1
+Extracellular matrix (general)	COL16A1
+Extracellular matrix (general)	COL17A1
+Extracellular matrix (general)	COL19A1
+Extracellular matrix (general)	EGFLAM
+Extracellular matrix (general)	ADAMTS14
+Extracellular matrix (general)	CCDC80
+Extracellular matrix (general)	COL22A1
+Extracellular matrix (general)	OLFML2A
+Extracellular matrix (general)	ADAMTS16
+Extracellular matrix (general)	ADAMTS17
+Extracellular matrix (general)	ADAMTS18
+Extracellular matrix (general)	ADAMTS19
+Extracellular matrix (general)	DMP1
+Extracellular matrix (general)	ELF3
+Extracellular matrix (general)	ERCC2
+Extracellular matrix (general)	FBLN1
+Extracellular matrix (general)	FOXF1
+Extracellular matrix (general)	FOXF2
+Extracellular matrix (general)	COL24A1
+Extracellular matrix (general)	NPNT
+Extracellular matrix (general)	ABI3BP
+Extracellular matrix (general)	OLFML2B
+Extracellular matrix (general)	B4GALT1
+Extracellular matrix (general)	NPHP3
+Extracellular matrix (general)	APBB2
+Extracellular matrix (general)	APLP1
+Extracellular matrix (general)	ATXN1L
+Extracellular matrix (general)	CCN1
+Extracellular matrix (general)	APP
+Extracellular matrix (general)	ITGA2
+Extracellular matrix (general)	ITGB1
+Extracellular matrix (general)	MATN1
+Extracellular matrix (general)	MATN2
+Extracellular matrix (general)	MATN3
+Extracellular matrix (general)	MMP16
+Extracellular matrix (general)	MMP17
+Extracellular matrix (general)	NF1
+Extracellular matrix (general)	NFKB2
+Extracellular matrix (general)	TNFRSF11B
+Extracellular matrix (general)	COL5A3
+Extracellular matrix (general)	IMPG2
+Extracellular matrix (general)	HSD17B12
+Extracellular matrix (general)	PDGFRA
+Extracellular matrix (general)	ATP7A
+Extracellular matrix (general)	ADAMTSL4
+Extracellular matrix (general)	CSGALNACT1
+Extracellular matrix (general)	ADAMTS9
+Extracellular matrix (general)	ADAMTSL3
+Extracellular matrix (general)	PTX3
+Extracellular matrix (general)	BCL3
+Extracellular matrix (general)	SMOC1
+Extracellular matrix (general)	SMOC2
+Extracellular matrix (general)	SLC39A8
+Extracellular matrix (general)	MMP25
+Extracellular matrix (general)	VWA1
+Extracellular matrix (general)	SPINT1
+Extracellular matrix (general)	TGFBI
+Extracellular matrix (general)	NR2E1
+Extracellular matrix (general)	COL14A1
+Extracellular matrix (general)	VTN
+Extracellular matrix (general)	PXDN
+Extracellular matrix (general)	NDNF
+Extracellular matrix (general)	ST7
+Extracellular matrix (general)	THSD4
+Extracellular matrix (general)	ADAMTS20
+Extracellular matrix (general)	GFOD2
+Extracellular matrix (general)	KAZALD1
+Extracellular matrix (general)	ADAMTS12
+Extracellular matrix (general)	ADAMTS10
+Extracellular matrix (general)	MIA
+Extracellular matrix (general)	COLQ
+Extracellular matrix (general)	CRISPLD2
+Extracellular matrix (general)	RECK
+Extracellular matrix (general)	SERAC1
+Extracellular matrix (general)	MMP23B
+Extracellular matrix (general)	ITGA8
+Extracellular matrix (general)	WNT3A
+Extracellular matrix (general)	PAPLN
+Extracellular matrix (general)	COL23A1
+Extracellular matrix (general)	ADAMTSL1
+Extracellular matrix (general)	ADAMTS3
+Extracellular matrix (general)	ADAMTS1
+Extracellular matrix (general)	ADAMTSL2
+Extracellular matrix (general)	SPOCK2
+Extracellular matrix (general)	CRTAP
+Extracellular matrix (general)	P3H4
+Extracellular matrix (general)	COL2A1
+Extracellular matrix (general)	COL5A1
+Extracellular matrix (general)	COL6A1
+Extracellular matrix (general)	COL11A2
+Extracellular matrix (general)	COL12A1
+Extracellular matrix (general)	CYP1B1
+Extracellular matrix (general)	EXT1
+Extracellular matrix (general)	FOXC1
+Extracellular matrix (general)	FOXC2
+Extracellular matrix (general)	COLGALT2
+Extracellular matrix (general)	VPS33B
+Extracellular matrix (general)	GREM1
+Extracellular matrix (general)	ERO1A
+Extracellular matrix (general)	ANXA2
+Extracellular matrix (general)	COL28A1
+Extracellular matrix (general)	LOX
+Extracellular matrix (general)	LOXL1
+Extracellular matrix (general)	LOXL2
+Extracellular matrix (general)	LUM
+Extracellular matrix (general)	DDR2
+Extracellular matrix (general)	P4HA1
+Extracellular matrix (general)	SERPINF2
+Extracellular matrix (general)	PLOD1
+Extracellular matrix (general)	PLOD2
+Extracellular matrix (general)	SELENON
+Extracellular matrix (general)	FKBP10
+Extracellular matrix (general)	VIPAS39
+Extracellular matrix (general)	SFRP2
+Extracellular matrix (general)	SCX
+Extracellular matrix (general)	BMP1
+Extracellular matrix (general)	TGFB2
+Extracellular matrix (general)	TGFBR1
+Extracellular matrix (general)	TLL1
+Extracellular matrix (general)	TLL2
+Extracellular matrix (general)	TNXB
+Extracellular matrix (general)	COLGALT1
+Extracellular matrix (general)	COL18A1
+Extracellular matrix (general)	LOXL4
+Extracellular matrix (general)	LOXL3
+Extracellular matrix (general)	COL27A1
+Extracellular matrix (general)	SERPINH1
+Extracellular matrix (general)	PLOD3
+Cell junctions (general)	EPB41L3
+Cell junctions (general)	ANK2
+Cell junctions (general)	UGT8
+Cell junctions (general)	CNTNAP1
+Cell junctions (general)	CD9
+Cell polarity (general)	ARHGAP35
+Cell polarity (general)	AQP1
+Cell polarity (general)	KIF2C
+Cell polarity (general)	LMNA
+Cell polarity (general)	CAMSAP3
+Cell polarity (general)	CKAP5
+Neuronal differentiation	ADM
+Neuronal differentiation	PTPRF
+Neuronal differentiation	ULK1
+Neuronal differentiation	CSPG5
+Neuronal differentiation	RTN4RL1
+Neuronal differentiation	CTNNA1
+Neuronal differentiation	DHFR
+Neuronal differentiation	MAPK8IP3
+Neuronal differentiation	RTN4RL2
+Neuronal differentiation	JAK2
+Neuronal differentiation	MTR
+Neuronal differentiation	NREP
+Dendrite development	MATN2
+Dendrite development	PTN
+Neuronal differentiation	PTN
+Neuronal differentiation	PTPRU
+Neuronal differentiation	PQBP1
+Neuronal differentiation	FRY
+Neuronal differentiation	EHD1
+Neuronal differentiation	RAB35
+Neuronal differentiation	STMN2
+Neuronal differentiation	GPRIN1
+Neuronal differentiation	ADCYAP1
+Neuronal differentiation	ZFYVE27
+Neuronal differentiation	UHMK1
+Neuronal differentiation	SLC38A8
+Neuronal differentiation	VPS13B
+Neuronal differentiation	CAMSAP1
+Neuronal differentiation	AGER
+Neuronal differentiation	TOR1A
+Neuronal differentiation	SAMD14
+Neuronal differentiation	PTK2B
+Neuronal differentiation	FGFR1
+Neuronal differentiation	NLGN1
+Neuronal differentiation	NCDN
+Neuronal differentiation	SNAPIN
+Neuronal differentiation	ATXN10
+Neuronal differentiation	PHGDH
+Neuronal differentiation	BLOC1S6
+Neuronal differentiation	BLOC1S1
+Neuronal differentiation	GDNF
+Neuronal differentiation	GFRA1
+Neuronal differentiation	GPM6A
+Neuronal differentiation	BLOC1S2
+Neuronal differentiation	LAMA1
+Neuronal differentiation	GPRIN3
+Neuronal differentiation	FRYL
+Neuronal differentiation	GSK3B
+Neuronal differentiation	LRP12
+Neuronal differentiation	HMGB1
+Neuronal differentiation	PRMT1
+Neuronal differentiation	APOE
+Neuronal differentiation	BLOC1S3
+Neuronal differentiation	LAMB1
+Neuronal differentiation	LYN
+Neuronal differentiation	MAP4
+Neuronal differentiation	CDNF
+Neuronal differentiation	NEDD4
+Neuronal differentiation	NRTN
+Neuronal differentiation	HDGFL3
+Neuronal differentiation	STMN3
+Neuronal differentiation	CDK16
+Neuronal differentiation	RAB6B
+Neuronal differentiation	BLOC1S4
+Neuronal differentiation	PPP1R9A
+Neuronal differentiation	TBC1D23
+Neuronal differentiation	PSD
+Neuronal differentiation	RGMA
+Neuronal differentiation	CAMSAP3
+Neuronal differentiation	PTPRG
+Neuronal differentiation	PTPRK
+Neuronal differentiation	PTPRM
+Neuronal differentiation	RAB6A
+Neuronal differentiation	RAB13
+Neuronal differentiation	RASGRF1
+Neuronal differentiation	RB1
+Neuronal differentiation	PRDM12
+Neuronal differentiation	ROCK1
+Neuronal differentiation	BLOC1S5
+Neuronal differentiation	CDH23
+Neuronal differentiation	SH3GL2
+Neuronal differentiation	UPF3B
+Neuronal differentiation	TMEM108
+Neuronal differentiation	STX3
+Neuronal differentiation	TNXB
+Neuronal differentiation	UCN
+Neuronal differentiation	VIM
+Neuronal differentiation	VRK1
+Neuronal differentiation	MANF
+Neuronal differentiation	MICALL2
+Neuronal differentiation	CLMN
+Neuronal differentiation	EFHD1
+Neuronal differentiation	STMN4
+Neuronal differentiation	DTNBP1
+Neuronal differentiation	CUL4B
+Neuronal differentiation	ATCAY
+Neuronal differentiation	MICALL1
+Neuronal differentiation	RAB11A
+Neuronal differentiation	ALKBH1
+Neuronal differentiation	UNC5A
+Neuronal differentiation	VAPA
+Neuronal differentiation	BICDL1
+Neuronal differentiation	GPRIN2
+Neuronal differentiation	CDH1
+Axon guidance	ISL1
+Axon guidance	NDP
+Axon development	NDP
+Neuronal differentiation	NDP
+Axon guidance	PTPRM
+Axon development	PTPRM
+Axon guidance	RPL24
+Axon development	RPL24
+Neuronal differentiation	RPL24
+Axon guidance	ISL2
+Axon guidance	BMPR1B
+Axon development	BMPR1B
+Axon guidance	VEGFA
+Axon development	VEGFA
+Neuronal differentiation	VEGFA
+Cell junctions (general)	COL17A1
+Cell junctions (general)	ITGB4
+Cell junctions (general)	LAMA3
+Cell junctions (general)	LAMC1
+Cell junctions (general)	PLEC
+Cell junctions (general)	DST
+Synaptic function	PRRT2
+Synaptic function	STX2
+Synaptic function	STX3
+Synaptic function	STX11
+Extracellular matrix (general)	SULF1
+Extracellular matrix (general)	MPV17
+Extracellular matrix (general)	MYO1E
+Extracellular matrix (general)	NID1
+Extracellular matrix (general)	NPHS1
+Extracellular matrix (general)	SULF2
+Neural precursor proliferation	FZD3
+Neural precursor proliferation	FZD6
+Axon guidance	UNC5B
+Axon development	UNC5B
+Neuronal differentiation	UNC5B
+Axon guidance	UNC5A
+Axon development	UNC5A
+Axon guidance	NTN1
+Axon development	NTN1
+Neuronal differentiation	NTN1
+Cell junctions (general)	SH3BP1
+Cell junctions (general)	RHOA
+Cell junctions (general)	MYO9A
+Cell junctions (general)	OPHN1
+Cell junctions (general)	VMP1
+Cell junctions (general)	CAPZA1
+Cell junctions (general)	CDC42
+Cell junctions (general)	CLDN1
+Cell junctions (general)	ADAM10
+Cell junctions (general)	CSK
+Cell junctions (general)	EFNB2
+Cell junctions (general)	EPHA4
+Cell junctions (general)	SRC
+Cell junctions (general)	NUMB
+Cell junctions (general)	NUMBL
+Cell junctions (general)	RAMP2
+Cell junctions (general)	CTNNB1
+Cell junctions (general)	HIPK1
+Cell junctions (general)	FER
+Cell junctions (general)	PIP5K1C
+Cell junctions (general)	SMAD7
+Cell junctions (general)	PAK2
+Cell junctions (general)	ACTB
+Cell junctions (general)	TBCD
+Cell junctions (general)	VCL
+Cell junctions (general)	ZNF703
+Cell junctions (general)	JAM3
+Cell junctions (general)	FERMT2
+Cell junctions (general)	INAVA
+Cell junctions (general)	MTSS1
+Cell polarity (general)	CLIC4
+Cell polarity (general)	PATJ
+Cell polarity (general)	FOXJ1
+Synaptic function	CDH8
+Synaptic function	GRIN3B
+Synaptic function	CLCN3
+Synaptic function	ABTB3
+Synaptic function	CNIH3
+Synaptic function	EXT1
+Synaptic function	SLC17A8
+Synaptic function	CNIH2
+Synaptic function	GRIA3
+Synaptic function	GRIA4
+Synaptic function	GRID1
+Synaptic function	GRID2
+Synaptic function	GRIK3
+Synaptic function	GRIK5
+Synaptic function	GRIN2C
+Synaptic function	GRIN2D
+Synaptic function	NR3C1
+Synaptic function	PRKN
+Synaptic function	SLC17A6
+Synaptic function	ALS2
+Synaptic function	NAPB
+Synaptic function	SLC1A4
+Synaptic function	CLSTN3
+Neuronal differentiation	SPINK5
+Neuronal differentiation	CTNNB1
+Neuronal differentiation	ERCC2
+Neuronal differentiation	ERCC3
+Neuronal differentiation	PITX2
+Neuronal differentiation	USH2A
+Neuronal differentiation	TMEM132E
+Neuronal differentiation	CNGB1
+Neuronal differentiation	CRB1
+Neuronal differentiation	NPHP4
+Neuronal differentiation	AHI1
+Neuronal differentiation	ROM1
+Neuronal differentiation	IFT20
+Neuronal differentiation	IFT140
+Neuronal differentiation	GDF11
+Neuronal differentiation	PTF1A
+Neuronal differentiation	NEUROD1
+Neuronal differentiation	NEUROD4
+Neuronal differentiation	TGIF2
+Neuronal differentiation	RORB
+Cell junctions (general)	SNAI2
+Cell junctions (general)	FKRP
+Cell junctions (general)	NPHS1
+Cell junctions (general)	PTPRO
+Axon guidance	CELSR3
+Axon development	CELSR3
+Neuronal differentiation	CELSR3
+Axon guidance	VANGL2
+Axon development	VANGL2
+Neuronal differentiation	VANGL2
+Axon guidance	FZD3
+Axon development	FZD3
+Axon guidance	PCDHAC2
+Axon development	PCDHAC2
+Neuronal differentiation	PCDHAC2
+Axon guidance	WNT7B
+Axon development	WNT7B
+Cell polarity (general)	WDR1
+Neuronal differentiation	FAM151B
+Neuronal differentiation	ARL3
+Neuronal differentiation	RDH13
+Neuronal differentiation	OLFM3
+Neuronal differentiation	POC5
+Neuronal differentiation	FSCN2
+Neuronal differentiation	GNAT1
+Neuronal differentiation	GNGT1
+Neuronal differentiation	MYO7A
+Neuronal differentiation	DZANK1
+Neuronal differentiation	PRKCI
+Neuronal differentiation	PRDM1
+Neuronal differentiation	TH
+Neuronal differentiation	CEP290
+Neuronal differentiation	GSDME
+Neuronal differentiation	JAG1
+Neuronal differentiation	FGF2
+Neuronal differentiation	DLL1
+Neuronal differentiation	HES5
+Neuronal differentiation	MYO6
+Neuronal differentiation	BMP4
+Neuronal differentiation	CLN5
+Neuron maturation	CLN5
+Neuronal differentiation	LGI4
+Neuron maturation	LGI4
+Neuronal differentiation	KDM1A
+Neuron maturation	KDM1A
+Neuron maturation	GATA2
+Neuronal differentiation	VSX1
+Neuron maturation	VSX1
+Neuronal differentiation	SMIM45
+Neuron maturation	SMIM45
+Neuron maturation	MECP2
+Neuron maturation	NR4A2
+Neuronal differentiation	SPG21
+Neuron maturation	SPG21
+Neuron maturation	ACTL6B
+Neuronal differentiation	FEV
+Neuron maturation	FEV
+Neuron maturation	RB1
+Neuron maturation	BCL2
+Neuronal differentiation	SRRM4
+Neuron maturation	SRRM4
+Neuron maturation	B4GALT6
+Neuron maturation	B4GALT5
+Neuronal differentiation	BBS10
+Cell junctions (general)	RHOC
+Cell junctions (general)	PKN2
+Cell junctions (general)	FBF1
+Cell junctions (general)	WDR1
+Neuronal differentiation	MTCH1
+Neuron maturation	MTCH1
+Neuronal differentiation	PICK1
+Neuron maturation	PICK1
+Neuronal differentiation	SCLT1
+Neuron maturation	SCLT1
+Neuronal differentiation	GLDN
+Neuron maturation	GLDN
+Neuronal differentiation	AGRN
+Neuron maturation	AGRN
+Neuron maturation	NRCAM
+Neuron maturation	SPTBN4
+Neuron maturation	CNTNAP2
+Neuronal differentiation	KCNIP2
+Neuron maturation	KCNIP2
+Neuronal differentiation	KCNB1
+Neuron maturation	KCNB1
+Neuron maturation	CNTN2
+Cell junctions (general)	ABI2
+Cell junctions (general)	DLG5
+Cell polarity (general)	DLG2
+Cell polarity (general)	DLG3
+Cell polarity (general)	DLG4
+Cell polarity (general)	MTCL1
+Cell polarity (general)	ILK
+Cell polarity (general)	ARF4
+Cell polarity (general)	LLGL2
+Cell polarity (general)	LLGL1
+Cell polarity (general)	ERBIN
+Cell polarity (general)	LRRC7
+Cell polarity (general)	TTC8
+Cell polarity (general)	SYNE4
+Cell polarity (general)	FOXF1
+Cell polarity (general)	SH3BP1
+Cell polarity (general)	LAMA1
+Cell polarity (general)	RHOA
+Cell polarity (general)	MSN
+Cell polarity (general)	MYO9A
+Cell polarity (general)	OPHN1
+Cell polarity (general)	PTK7
+Cell polarity (general)	WNT5A
+Cell polarity (general)	IFT20
+Cell polarity (general)	NHERF1
+Cell polarity (general)	PDCD6IP
+Cell polarity (general)	ANK1
+Cell polarity (general)	WNT11
+Cell polarity (general)	RAB10
+Neural precursor proliferation	RAB10
+Cell polarity (general)	FGF13
+Neural precursor proliferation	FGF13
+Cell polarity (general)	DOCK7
+Cell junctions (general)	OCLN
+Cell junctions (general)	CXADR
+Cell junctions (general)	FLNA
+Cell junctions (general)	CD2AP
+Cell junctions (general)	AJM1
+Cell junctions (general)	LIMS1
+Cell junctions (general)	SMAD3
+Cell junctions (general)	NF2
+Cell junctions (general)	LIMS2
+Cell junctions (general)	PRKCI
+Cell junctions (general)	HEG1
+Cell junctions (general)	NLGN4X
+Cell junctions (general)	TGFB1
+Cell junctions (general)	TGFB2
+Cell junctions (general)	TGFB3
+Cell junctions (general)	CCM2
+Cell junctions (general)	TJP2
+Cell junctions (general)	F2RL1
+Cell junctions (general)	PARD6A
+Cell junctions (general)	KIRREL1
+Cell junctions (general)	PLEKHA7
+Cell junctions (general)	KIFC3
+Cell junctions (general)	CAMSAP3
+Neuronal differentiation	EPG5
+Neuronal differentiation	SAMD11
+Neuronal differentiation	RPGRIP1L
+Neuronal differentiation	NAGLU
+Neuronal differentiation	NRL
+Neuronal differentiation	DIO3
+Neuronal differentiation	CRB2
+Neuronal differentiation	HCN1
+Neuronal differentiation	THRB
+Neuronal differentiation	THY1
+Cell junctions (general)	CORO2B
+Cell junctions (general)	DLC1
+Cell junctions (general)	TESK2
+Cell junctions (general)	SORBS1
+Cell junctions (general)	STON1
+Cell junctions (general)	WHAMM
+Cell junctions (general)	CTTN
+Cell junctions (general)	PTK2B
+Cell junctions (general)	RHOD
+Cell junctions (general)	ITGA2
+Cell junctions (general)	ARHGAP6
+Cell junctions (general)	THSD1
+Cell junctions (general)	RCC2
+Cell junctions (general)	PTPRK
+Cell junctions (general)	BCL2
+Cell junctions (general)	BCR
+Cell junctions (general)	THY1
+Cell junctions (general)	TRIP6
+Cell junctions (general)	PEAK1
+Cell junctions (general)	PIP5K1A
+Cell junctions (general)	AJUBA
+Cell junctions (general)	ACTN1
+Cell junctions (general)	ACTN2
+Cell junctions (general)	ARHGEF7
+Cell junctions (general)	TAOK2
+Extracellular matrix (general)	FBLN5
+Extracellular matrix (general)	EMILIN1
+Extracellular matrix (general)	EFEMP2
+Extracellular matrix (general)	MFAP4
+Extracellular matrix (general)	LTBP4
+Neuronal differentiation	EPOP
+Neuronal differentiation	OLIG1
+Neuronal differentiation	BHLHE23
+Neuronal differentiation	ZNF521
+Neuronal differentiation	BHLHE22
+Neuronal differentiation	TGFBR1
+Neuronal differentiation	NKX6-2
+Neuronal differentiation	PRRX1
+Neuronal differentiation	CDC42
+Neuronal differentiation	EHMT2
+Neuronal differentiation	EYA1
+Neuronal differentiation	FKBP8
+Neuronal differentiation	TLX3
+Neuronal differentiation	FOXA1
+Neuronal differentiation	NFIA
+Neuronal differentiation	SOX9
+Neuronal differentiation	TENM1
+Neuronal differentiation	CNTF
+Neuronal differentiation	DGKG
+Neuronal differentiation	DMD
+Neuronal differentiation	DPYSL3
+Neuronal differentiation	NR2F6
+Neuronal differentiation	ALK
+Neuronal differentiation	MFSD8
+Neuronal differentiation	TENM4
+Neuronal differentiation	HTRA2
+Neuronal differentiation	GIT1
+Neuronal differentiation	LIF
+Neuronal differentiation	PBX1
+Neuronal differentiation	PBX2
+Neuronal differentiation	PBX3
+Neuronal differentiation	TDP2
+Neuronal differentiation	PPT1
+Neuronal differentiation	TENM3
+Neuronal differentiation	THOC2
+Neuronal differentiation	TENM2
+Neuronal differentiation	WNK1
+Neuronal differentiation	SOD2
+Neuronal differentiation	SRF
+Neuronal differentiation	SYN1
+Neuronal differentiation	TGFB2
+Neuronal differentiation	UGCG
+Neuronal differentiation	UGDH
+Neuronal differentiation	XBP1
+Neuronal differentiation	ATAT1
+Neuronal differentiation	PBX4
+Neuronal differentiation	BECN1
+Neuronal differentiation	MTMR2
+Neuronal differentiation	HS6ST1
+Neuronal differentiation	FIG4
+Neuronal differentiation	HEXA
+Neuronal differentiation	SLC1A3
+Neuronal differentiation	TBCD
+Neuronal differentiation	UNK
+Axon development	HDAC6
+Neuronal differentiation	HDAC6
+Axon development	LPAR3
+Neuronal differentiation	LPAR3
+Axon development	CD2AP
+Neuronal differentiation	CD2AP
+Axon development	NPR2
+Neuronal differentiation	NPR2
+Axon development	SPG21
+Axon development	PRKG1
+Axon development	RND2
+Neuronal differentiation	RND2
+Axon development	IST1
+Neuronal differentiation	IST1
+Axon development	SPART
+Neuronal differentiation	SPART
+Axon development	COBL
+Neuronal differentiation	COBL
+Axon development	SLC9A6
+Neuronal differentiation	SLC9A6
+Axon development	EDN1
+Axon development	EDNRA
+Axon development	AUTS2
+Neuronal differentiation	AUTS2
+Axon development	ITGB1
+Neuronal differentiation	ITGB1
+Axon development	LIMK1
+Neuronal differentiation	LIMK1
+Axon development	NDN
+Axon development	NLGN3
+Neuronal differentiation	NLGN3
+Axon development	PPP3CB
+Neuronal differentiation	PPP3CB
+Axon development	RNF6
+Neuronal differentiation	RNF6
+Axon development	RAPH1
+Neuronal differentiation	RAPH1
+Axon development	SRF
+Axon development	VCL
+Neuronal differentiation	VCL
+Axon development	USP9X
+Neuronal differentiation	USP9X
+Axon development	ULK1
+Cell junctions (general)	ERC1
+Synapse organization	ERC1
+Cell junctions (general)	ERC2
+Synapse organization	ERC2
+Cell junctions (general)	PCLO
+Synapse organization	PCLO
+Cell junctions (general)	RAB3A
+Synapse organization	RAB3A
+Cell junctions (general)	BSN
+Synapse organization	BSN
+Synaptic function	DOC2B
+Synaptic function	SYT7
+Synaptic function	SYT12
+Neuronal differentiation	TUNAR
+Neuronal differentiation	MICOS10-NBL1
+Neuronal differentiation	ATP9A
+Neuronal differentiation	NCKAP1
+Neuronal differentiation	LRRK2
+Neuronal differentiation	ADORA2A
+Neuronal differentiation	DAB2IP
+Neuronal differentiation	DNM2
+Neuronal differentiation	EGFR
+Neuronal differentiation	CTTN
+Neuronal differentiation	NYAP1
+Neuronal differentiation	MYO16
+Neuronal differentiation	TNIK
+Neuronal differentiation	EPB41L3
+Neuronal differentiation	SRGAP2
+Neuronal differentiation	DICER1
+Neuronal differentiation	NEGR1
+Neuronal differentiation	DBNL
+Neuronal differentiation	PACSIN1
+Neuronal differentiation	ITGA1
+Neuronal differentiation	PPP1R12A
+Neuronal differentiation	PPP1R12B
+Neuronal differentiation	NBL1
+Neuronal differentiation	NEK3
+Neuronal differentiation	NTF3
+Neuronal differentiation	MINK1
+Neuronal differentiation	PAK1
+Neuronal differentiation	TAOK3
+Neuronal differentiation	VPS54
+Neuronal differentiation	PLXNB1
+Neuronal differentiation	PPP1R12C
+Neuronal differentiation	NYAP2
+Neuronal differentiation	ALS2
+Neuronal differentiation	SGK1
+Neuronal differentiation	UGT8
+Neuronal differentiation	WEE1
+Neuronal differentiation	ANKRD27
+Neuronal differentiation	KIRREL3
+Neuronal differentiation	GAS7
+Neuronal differentiation	MAP4K4
+Neuronal differentiation	KIF20B
+Dendrite development	ABI1
+Neuronal differentiation	ABI1
+Dendrite development	FARP1
+Neuronal differentiation	FARP1
+Dendrite development	CDK5
+Dendrite development	CTNNA2
+Dendrite development	DSCAM
+Dendrite development	DVL1
+Dendrite development	CELSR2
+Neuronal differentiation	CELSR2
+Dendrite development	ELAVL4
+Dendrite development	BTBD3
+Neuronal differentiation	BTBD3
+Dendrite development	TRAK1
+Neuronal differentiation	TRAK1
+Dendrite development	MAPK8IP2
+Neuronal differentiation	MAPK8IP2
+Dendrite development	FYN
+Dendrite development	SLITRK5
+Dendrite development	HPRT1
+Dendrite development	ITGB1
+Dendrite development	LRP4
+Neuronal differentiation	LRP4
+Dendrite development	MAP6
+Neuronal differentiation	MAP6
+Dendrite development	MEF2A
+Neuronal differentiation	MEF2A
+Dendrite development	RERE
+Neuronal differentiation	RERE
+Dendrite development	NFATC4
+Neuronal differentiation	NFATC4
+Dendrite development	SLC11A2
+Neuronal differentiation	SLC11A2
+Dendrite development	MINK1
+Dendrite development	DCDC2
+Neuronal differentiation	DCDC2
+Dendrite development	TMEM106B
+Neuronal differentiation	TMEM106B
+Dendrite development	ABITRAM
+Neuronal differentiation	ABITRAM
+Dendrite development	PPP3CA
+Neuronal differentiation	PPP3CA
+Dendrite development	KIDINS220
+Neuronal differentiation	KIDINS220
+Dendrite development	SDC2
+Neuronal differentiation	SDC2
+Dendrite development	VLDLR
+Neuronal differentiation	VLDLR
+Dendrite development	LRP8
+Neuronal differentiation	LRP8
+Dendrite development	PREX2
+Neuronal differentiation	PREX2
+Dendrite development	TET1
+Neuronal differentiation	TET1
+Dendrite development	PICALM
+Dendrite development	DTNBP1
+Dendrite development	KLF7
+Dendrite development	DCLK1
+Axon development	PHOX2B
+Neuronal differentiation	HOXD9
+Neuronal differentiation	ONECUT2
+Axon development	TBCE
+Neuronal differentiation	TBCE
+Axon development	SLC25A46
+Cell junctions (general)	CHRNA7
+Synapse organization	CHRNA7
+Cell junctions (general)	RAB39B
+Synapse organization	RAB39B
+Synapse organization	CTNNB1
+Cell junctions (general)	CTNND2
+Synapse organization	CTNND2
+Cell junctions (general)	CNTN4
+Synapse organization	CNTN4
+Cell junctions (general)	DRP2
+Synapse organization	DRP2
+Synapse organization	FLNA
+Synapse organization	CD2AP
+Cell junctions (general)	HMCN2
+Synapse organization	HMCN2
+Cell junctions (general)	LRRTM2
+Synapse organization	LRRTM2
+Cell junctions (general)	CNTN6
+Synapse organization	CNTN6
+Cell junctions (general)	GRM5
+Synapse organization	GRM5
+Cell junctions (general)	APBB2
+Synapse organization	APBB2
+Cell junctions (general)	LRRTM1
+Synapse organization	LRRTM1
+Cell junctions (general)	APP
+Synapse organization	APP
+Cell junctions (general)	L1CAM
+Synapse organization	L1CAM
+Cell junctions (general)	LRP4
+Synapse organization	LRP4
+Cell junctions (general)	PAK3
+Synapse organization	PAK3
+Cell junctions (general)	PCDHGC3
+Synapse organization	PCDHGC3
+Cell junctions (general)	PIN1
+Synapse organization	PIN1
+Cell junctions (general)	PCDHGC5
+Synapse organization	PCDHGC5
+Cell junctions (general)	PCDHGC4
+Synapse organization	PCDHGC4
+Cell junctions (general)	PSEN1
+Synapse organization	PSEN1
+Synapse organization	NLGN4X
+Cell junctions (general)	PTK7
+Synapse organization	PTK7
+Cell junctions (general)	SLC1A1
+Synapse organization	SLC1A1
+Cell junctions (general)	SLC6A1
+Synapse organization	SLC6A1
+Cell junctions (general)	SLC8A2
+Synapse organization	SLC8A2
+Cell junctions (general)	SLC8A3
+Synapse organization	SLC8A3
+Cell junctions (general)	SNCB
+Synapse organization	SNCB
+Cell junctions (general)	SNCA
+Synapse organization	SNCA
+Cell junctions (general)	SNCG
+Synapse organization	SNCG
+Cell junctions (general)	SYN1
+Synapse organization	SYN1
+Cell junctions (general)	SYN2
+Synapse organization	SYN2
+Cell junctions (general)	CNTN2
+Synapse organization	CNTN2
+Cell junctions (general)	TSC1
+Synapse organization	TSC1
+Cell junctions (general)	WNT7B
+Synapse organization	WNT7B
+Cell junctions (general)	TUBA1A
+Synapse organization	TUBA1A
+Cell junctions (general)	PRRT1
+Synapse organization	PRRT1
+Cell junctions (general)	SYN3
+Synapse organization	SYN3
+Cell junctions (general)	PPFIA4
+Synapse organization	PPFIA4
+Cell junctions (general)	PPFIA2
+Synapse organization	PPFIA2
+Cell junctions (general)	PPFIA1
+Synapse organization	PPFIA1
+Cell junctions (general)	PPFIA3
+Synapse organization	PPFIA3
+Cell junctions (general)	SEMA3E
+Synapse organization	SEMA3E
+Cell junctions (general)	KCNJ8
+Synapse organization	KCNJ8
+Cell junctions (general)	LARGE1
+Synapse organization	LARGE1
+Cell polarity (general)	SPAG5
+Cell polarity (general)	MAP4
+Cell polarity (general)	SKA1
+Cell polarity (general)	SKA3
+Cell polarity (general)	SKA2
+Synaptic function	PARK7
+Synaptic function	EZH2
+Synaptic function	SLITRK3
+Synaptic function	GABBR1
+Synaptic function	GABRA3
+Synaptic function	GABRA5
+Synaptic function	GABRE
+Synaptic function	GABRG2
+Synaptic function	GABRG3
+Synaptic function	HAPLN4
+Synaptic function	PRKCE
+Synaptic function	RAC3
+Synaptic function	TPBG
+Synaptic function	ALDH5A1
+Neural precursor proliferation	SOX5
+Neural precursor proliferation	TEAD3
+Neural precursor proliferation	ARHGEF2
+Synaptic function	SLC6A9
+Neuronal differentiation	ZHX2
+Cell junctions (general)	SEZ6
+Synapse organization	SEZ6
+Cell junctions (general)	SEZ6L
+Synapse organization	SEZ6L
+Cell junctions (general)	SEZ6L2
+Synapse organization	SEZ6L2
+Cell junctions (general)	NFIA
+Synapse organization	NFIA
+Cell junctions (general)	NFATC4
+Synapse organization	NFATC4
+Cell junctions (general)	PALM
+Synapse organization	PALM
+Cell junctions (general)	SHANK1
+Synapse organization	SHANK1
+Cell junctions (general)	PFN1
+Synapse organization	PFN1
+Cell junctions (general)	SYBU
+Synapse organization	SYBU
+Cell junctions (general)	BCAN
+Synapse organization	BCAN
+Cell junctions (general)	CHRDL1
+Synapse organization	CHRDL1
+Synaptic function	LRRK2
+Synaptic function	SEZ6
+Synaptic function	ADORA1
+Synaptic function	SLC29A1
+Synaptic function	AKT1
+Synaptic function	RAB3GAP1
+Synaptic function	MAPK8IP2
+Synaptic function	NPAS4
+Synaptic function	GSK3A
+Synaptic function	GSK3B
+Synaptic function	ARRB2
+Synaptic function	MECP2
+Synaptic function	MEF2C
+Synaptic function	MET
+Synaptic function	MPP2
+Synaptic function	P2RX4
+Synaptic function	P2RX5
+Synaptic function	PPP3CA
+Synaptic function	CELF4
+Synaptic function	TRPV1
+Synaptic function	P2RX6
+Synaptic function	S1PR2
+Synaptic function	INSYN2B
+Synaptic function	INSYN1
+Synaptic function	INSYN2A
+Neuronal differentiation	SEC24B
+Neuronal differentiation	TRIOBP
+Neuronal differentiation	STRC
+Neuronal differentiation	ANKRD24
+Neuronal differentiation	SCRIB
+Neuronal differentiation	WHRN
+Neuronal differentiation	TPRN
+Neuronal differentiation	PLS1
+Neuronal differentiation	REST
+Neuronal differentiation	SOD1
+Neuronal differentiation	TECTA
+Neuronal differentiation	CLRN1
+Neuronal differentiation	PDZD7
+Neuronal differentiation	NHERF1
+Neuronal differentiation	DIAPH3
+Neuronal differentiation	ADGRV1
+Neuronal differentiation	TMC1
+Neuronal differentiation	ELMOD3
+Neuronal differentiation	SLC4A7
+Neuronal differentiation	GABRA5
+Neuronal differentiation	IFT27
+Neuronal differentiation	CECR2
+Neuronal differentiation	OTOGL
+Neuronal differentiation	MKS1
+Neuronal differentiation	SDC4
+Neuronal differentiation	IFT88
+Neuronal differentiation	TRIP11
+Neuronal differentiation	BMP2
+Neuronal differentiation	SDK2
+Neuronal differentiation	PROM1
+Neuronal differentiation	SOX8
+Axon development	ECE1
+Neuronal differentiation	ECE1
+Axon development	ITGA4
+Neuronal differentiation	ITGA4
+Axon development	NPTX1
+Neuronal differentiation	NPTX1
+Cell junctions (general)	FBXO45
+Synapse organization	FBXO45
+Cell junctions (general)	LRIT3
+Synapse organization	LRIT3
+Neuronal differentiation	DLL4
+Neuronal differentiation	VCAM1
+Dendrite development	PAK4
+Neuronal differentiation	PAK4
+Dendrite development	EPHB1
+Dendrite development	EPHB2
+Dendrite development	EPHB3
+Dendrite development	SRGAP2
+Dendrite development	ARF4
+Neuronal differentiation	ARF4
+Dendrite development	NDP
+Dendrite development	PAK2
+Neuronal differentiation	PAK2
+Dendrite development	UBA6
+Neuronal differentiation	UBA6
+Dendrite development	SLC12A5
+Neuronal differentiation	SLC12A5
+Dendrite development	CAMK2A
+Neuronal differentiation	CAMK2A
+Dendrite development	NCK2
+Neuronal differentiation	NCK2
+Dendrite development	IQSEC1
+Neuronal differentiation	IQSEC1
+Cell junctions (general)	HDAC6
+Dendrite development	HDAC6
+Synapse organization	HDAC6
+Dendrite development	CTNND2
+Neuronal differentiation	CTNND2
+Cell junctions (general)	DLG4
+Dendrite development	DLG4
+Neuronal differentiation	DLG4
+Synapse organization	DLG4
+Cell junctions (general)	EPHB1
+Synapse organization	EPHB1
+Cell junctions (general)	EPHB2
+Synapse organization	EPHB2
+Cell junctions (general)	EPHB3
+Synapse organization	EPHB3
+Cell junctions (general)	ZNF365
+Dendrite development	ZNF365
+Neuronal differentiation	ZNF365
+Synapse organization	ZNF365
+Cell junctions (general)	DIP2A
+Dendrite development	DIP2A
+Neuronal differentiation	DIP2A
+Synapse organization	DIP2A
+Cell junctions (general)	ARC
+Dendrite development	ARC
+Neuronal differentiation	ARC
+Synapse organization	ARC
+Dendrite development	SHANK1
+Neuronal differentiation	SHANK1
+Cell junctions (general)	DOCK10
+Dendrite development	DOCK10
+Neuronal differentiation	DOCK10
+Synapse organization	DOCK10
+Dendrite development	PTEN
+Cell junctions (general)	WNT7A
+Dendrite development	WNT7A
+Synapse organization	WNT7A
+Dendrite development	SHANK3
+Cell junctions (general)	WASL
+Dendrite development	WASL
+Neuronal differentiation	WASL
+Synapse organization	WASL
+Dendrite development	CDC42
+Synapse organization	CDC42
+Neuronal differentiation	BCCIP
+Cell polarity (general)	PRICKLE1
+Cell polarity (general)	MAP1B
+Cell polarity (general)	GBF1
+Neural precursor proliferation	TRIM3
+Neural precursor proliferation	DBN1
+Neural precursor proliferation	EPHB1
+Neural precursor proliferation	LNX2
+Neural precursor proliferation	WDR47
+Neural precursor proliferation	ORC3
+Neural precursor proliferation	SLC39A5
+Neural precursor proliferation	ILK
+Neural precursor proliferation	TRNP1
+Neural precursor proliferation	NDUFS2
+Neural precursor proliferation	NFIA
+Neural precursor proliferation	HEATR1
+Neural precursor proliferation	LIMS2
+Neural precursor proliferation	BBS1
+Neural precursor proliferation	RARB
+Neural precursor proliferation	TMEM14B
+Neural precursor proliferation	ZNF503
+Neural precursor proliferation	HDAC3
+Neural precursor proliferation	IFT20
+Neural precursor proliferation	ADGRG1
+Neural precursor proliferation	MELK
+Synaptic function	NF1
+Synaptic function	BEST1
+Synaptic function	KCNJ8
+Synaptic function	ABCC8
+Neuronal differentiation	TSPAN2
+Neuronal differentiation	BORCS7
+Neuronal differentiation	MARK2
+Neuronal differentiation	TRIM32
+Neuronal differentiation	NMNAT2
+Neuronal differentiation	CAMSAP2
+Neuronal differentiation	GPM6B
+Neuronal differentiation	GRM7
+Neuronal differentiation	KCNA1
+Neuronal differentiation	SVBP
+Neuronal differentiation	NEUROG1
+Neuronal differentiation	NEUROG3
+Neuronal differentiation	PLP1
+Neuronal differentiation	NEUROG2
+Neuronal differentiation	DDR1
+Neuronal differentiation	VASH2
+Neuronal differentiation	ZPR1
+Neuronal differentiation	AP5Z1
+Axon guidance	GDNF
+Axon development	GDNF
+Extracellular matrix (general)	PRICKLE1
+Extracellular matrix (general)	TMEM38B
+Extracellular matrix (general)	CREB3L1
+Neural precursor proliferation	MIOS
+Cell junctions (general)	PDCD6IP
+Cell junctions (general)	CLDN4
+Cell junctions (general)	MPP7
+Cell junctions (general)	FRMPD2
+Cell junctions (general)	CLDN19
+Cell junctions (general)	DLG1
+Cell junctions (general)	ECT2
+Cell junctions (general)	CLDN15
+Cell junctions (general)	APC
+Cell junctions (general)	ARL2
+Cell junctions (general)	AFDN
+Cell junctions (general)	CLDN11
+Cell junctions (general)	PECAM1
+Cell junctions (general)	SLC39A9
+Cell junctions (general)	PARD3
+Cell junctions (general)	RAB13
+Cell junctions (general)	SRF
+Cell junctions (general)	STRN
+Cell junctions (general)	WNT11
+Cell junctions (general)	OCEL1
+Cell junctions (general)	MICALL2
+Cell junctions (general)	CLDN6
+Cell junctions (general)	ESAM
+Extracellular matrix (general)	RAMP2
+Extracellular matrix (general)	NTN4
+Cortical organization	GSK3B
+Cell junctions (general)	RER1
+Synapse organization	RER1
+Cell junctions (general)	FNTA
+Synapse organization	FNTA
+Cell junctions (general)	COLQ
+Synapse organization	COLQ
+Neuronal differentiation	HIF1A
+Neuronal differentiation	FOXA2
+Neuronal differentiation	LRP6
+Neuronal differentiation	SFRP1
+Axon guidance	BCL11B
+Axon development	BCL11B
+Axon guidance	NCAM1
+Axon development	NCAM1
+Neuronal differentiation	NCAM1
+Axon guidance	NELL2
+Axon development	NELL2
+Neuronal differentiation	NELL2
+Axon guidance	NFIB
+Axon guidance	PTCH1
+Axon development	PTCH1
+Axon guidance	SMO
+Axon development	SMO
+Axon guidance	ADAM17
+Axon development	ADAM17
+Neuronal differentiation	ADAM17
+Extracellular matrix (general)	SPINT2
+Extracellular matrix (general)	DAG1
+Extracellular matrix (general)	NID2
+Extracellular matrix (general)	FLRT2
+Extracellular matrix (general)	GAS2
+Extracellular matrix (general)	POMT2
+Extracellular matrix (general)	POMGNT1
+Extracellular matrix (general)	RIC8A
+Extracellular matrix (general)	FKRP
+Extracellular matrix (general)	HMCN1
+Extracellular matrix (general)	CAV1
+Extracellular matrix (general)	CAV2
+Extracellular matrix (general)	LARGE1
+Cell polarity (general)	PARVB
+Cell polarity (general)	PARVG
+Extracellular matrix (general)	LAMB2
+Cell junctions (general)	CHD4
+Synapse organization	CHD4
+Cell junctions (general)	SLITRK3
+Synapse organization	SLITRK3
+Cell junctions (general)	SNAPIN
+Synapse organization	SNAPIN
+Extracellular matrix (general)	ELN
+Extracellular matrix (general)	GAS6
+Extracellular matrix (general)	GPM6B
+Extracellular matrix (general)	HAS2
+Extracellular matrix (general)	HAS3
+Extracellular matrix (general)	SMPD3
+Extracellular matrix (general)	QSOX1
+Extracellular matrix (general)	HAPLN2
+Extracellular matrix (general)	SOX9
+Extracellular matrix (general)	TGFB1
+Cell polarity (general)	SIPA1L3
+Cell polarity (general)	FRMD4B
+Cell polarity (general)	HES1
+Cell polarity (general)	ARF6
+Cell polarity (general)	HES5
+Cell polarity (general)	PKD1
+Cell polarity (general)	FRMD4A
+Cell polarity (general)	SHH
+Cell polarity (general)	SIPA1
+Cell polarity (general)	FBF1
+Cell polarity (general)	CYTH3
+Cell polarity (general)	CYTH1
+Cell polarity (general)	MYO18A
+Cell polarity (general)	GOLPH3
+Cell junctions (general)	ARF1
+Synapse organization	ARF1
+Cell junctions (general)	LGMN
+Synapse organization	LGMN
+Cell junctions (general)	PICK1
+Synapse organization	PICK1
+Synapse organization	CTTN
+Cell junctions (general)	FYN
+Synapse organization	FYN
+Cell junctions (general)	IGF1R
+Synapse organization	IGF1R
+Cell junctions (general)	INSR
+Synapse organization	INSR
+Cell junctions (general)	ITGA3
+Synapse organization	ITGA3
+Cell junctions (general)	ITPKA
+Synapse organization	ITPKA
+Cell junctions (general)	PRNP
+Synapse organization	PRNP
+Cell junctions (general)	TANC1
+Synapse organization	TANC1
+Cell junctions (general)	MTMR2
+Synapse organization	MTMR2
+Cell junctions (general)	NLGN4Y
+Synapse organization	NLGN4Y
+Cell junctions (general)	IL1RAPL1
+Synapse organization	IL1RAPL1
+Cell junctions (general)	PTPRD
+Synapse organization	PTPRD
+Cell junctions (general)	TMEM108
+Synapse organization	TMEM108
+Synapse organization	CNTNAP1
+Cell junctions (general)	CSMD2
+Synapse organization	CSMD2
+Cell junctions (general)	C1QL3
+Synapse organization	C1QL3
+Cell junctions (general)	NPTX1
+Synapse organization	NPTX1
+Cell junctions (general)	RELN
+Synapse organization	RELN
+Cell junctions (general)	GLRB
+Synapse organization	GLRB
+Cell junctions (general)	LHFPL4
+Synapse organization	LHFPL4
+Cell junctions (general)	SHISA7
+Synapse organization	SHISA7
+Cell junctions (general)	APOE
+Synapse organization	APOE
+Cell junctions (general)	ZDHHC12
+Synapse organization	ZDHHC12
+Cell junctions (general)	LRRC4
+Synapse organization	LRRC4
+Neural stem-cell maintenance	CDH2
+Neural stem-cell maintenance	IGF2BP1
+Neural stem-cell maintenance	YME1L1
+Neural stem-cell maintenance	MMP24
+Neural stem-cell maintenance	JAG1
+Neural stem-cell maintenance	FANCC
+Neural stem-cell maintenance	FANCD2
+Neural stem-cell maintenance	WDR47
+Neural stem-cell maintenance	FOXO1
+Neural stem-cell maintenance	FOXO3
+Neural stem-cell maintenance	ASPM
+Neural stem-cell maintenance	DLL1
+Neural stem-cell maintenance	HES1
+Neural stem-cell maintenance	HES5
+Neural stem-cell maintenance	NOTCH1
+Neural stem-cell maintenance	PCM1
+Neural stem-cell maintenance	SRRT
+Neural stem-cell maintenance	PRRX1
+Neural stem-cell maintenance	PROX1
+Neural stem-cell maintenance	REST
+Neural stem-cell maintenance	SOX2
+Neural stem-cell maintenance	SS18
+Neural stem-cell maintenance	MCPH1
+Neural stem-cell maintenance	HOOK3
+Neural stem-cell maintenance	FUT10
+Neuronal differentiation	PRDM13
+Neuronal differentiation	MEGF8
+Axon guidance	GBX1
+Axon development	GBX1
+Axon guidance	DLX5
+Axon development	DLX5
+Neuronal migration	CELSR2
+Neuronal migration	ASCL1
+Neuronal migration	NEUROD4
+Neuronal migration	VEGFA
+Neuronal migration	FZD3
+Neuronal migration	NTN1
+Neuronal migration	OLIG3
+Neuronal migration	LHX1
+Neuronal differentiation	CDKL3
+Neuronal differentiation	LLPH
+Neuronal differentiation	WASF1
+Neuronal differentiation	CLSTN3
+Axon guidance	ECE1
+Axon guidance	EDN1
+Axon guidance	EDNRA
+Cell junctions (general)	CRK
+Synapse organization	CRK
+Cell junctions (general)	CRKL
+Synapse organization	CRKL
+Cell junctions (general)	NTNG2
+Synapse organization	NTNG2
+Neuronal differentiation	NANOS1
+Synaptic function	CBLN2
+Synaptic function	NSG1
+Synaptic function	BEGAIN
+Cell junctions (general)	HSPA8
+Synapse organization	HSPA8
+Synapse organization	ITGB3
+Synapse organization	OPHN1
+Cell junctions (general)	SYNGAP1
+Synapse organization	SYNGAP1
+Synapse organization	EPHA4
+Cell junctions (general)	DKK1
+Synapse organization	DKK1
+Cell junctions (general)	CX3CL1
+Synapse organization	CX3CL1
+Cell junctions (general)	CAP1
+Synapse organization	CAP1
+Cell junctions (general)	WASF3
+Synapse organization	WASF3
+Cell junctions (general)	PFN2
+Synapse organization	PFN2
+Cell junctions (general)	SPTB
+Synapse organization	SPTB
+Cell junctions (general)	DIXDC1
+Synapse organization	DIXDC1
+Cell junctions (general)	WASF1
+Synapse organization	WASF1
+Cell junctions (general)	SYNPO
+Synapse organization	SYNPO
+Cell junctions (general)	ARHGAP44
+Synapse organization	ARHGAP44
+Cell junctions (general)	WASF2
+Synapse organization	WASF2
+Cell junctions (general)	RAC3
+Synapse organization	RAC3
+Synapse organization	ACTB
+Cell junctions (general)	ACTG1
+Synapse organization	ACTG1
+Cell junctions (general)	POTEF
+Synapse organization	POTEF
+Cell junctions (general)	EZR
+Synapse organization	EZR
+Cell junctions (general)	SRCIN1
+Synapse organization	SRCIN1
+Synapse organization	ACTN2
+Cell junctions (general)	NOS1AP
+Synapse organization	NOS1AP
+Synaptic function	SHISA6
+Synaptic function	SSH1
+Synaptic function	PDLIM4
+Synaptic function	CHRDL1
+Cell junctions (general)	DLGAP4
+Synapse organization	DLGAP4
+Cell junctions (general)	SARM1
+Synapse organization	SARM1
+Cell junctions (general)	FILIP1
+Synapse organization	FILIP1
+Cell junctions (general)	DLGAP3
+Synapse organization	DLGAP3
+Cell junctions (general)	RAP1B
+Synapse organization	RAP1B
+Cell junctions (general)	STAU1
+Synapse organization	STAU1
+Cell junctions (general)	MDGA1
+Synapse organization	MDGA1
+Cell junctions (general)	CNTN5
+Synapse organization	CNTN5
+Cell junctions (general)	SDCBP
+Synapse organization	SDCBP
+Cell junctions (general)	WNT5A
+Synapse organization	WNT5A
+Cell junctions (general)	FZD1
+Synapse organization	FZD1
+Cell junctions (general)	WNT3A
+Synapse organization	WNT3A
+Cell junctions (general)	CNKSR2
+Synapse organization	CNKSR2
+Cell junctions (general)	INSYN1
+Synapse organization	INSYN1
+Cell junctions (general)	CAP2
+Synapse organization	CAP2
+Cell junctions (general)	DAAM1
+Synapse organization	DAAM1
+Synapse organization	TLN2
+Cell junctions (general)	C5AR1
+Synapse organization	C5AR1
+Synapse organization	ADAM10
+Cell junctions (general)	STK38
+Synapse organization	STK38
+Cell junctions (general)	STK38L
+Synapse organization	STK38L
+Cell junctions (general)	LAMA5
+Synapse organization	LAMA5
+Cell junctions (general)	ARHGAP39
+Synapse organization	ARHGAP39
+Cell junctions (general)	FZD9
+Synapse organization	FZD9
+Synapse organization	ACTN1
+Cell junctions (general)	NRP1
+Synapse organization	NRP1
+Cell junctions (general)	HIP1R
+Synapse organization	HIP1R
+Synapse organization	DLG5
+Cell junctions (general)	HOMER1
+Synapse organization	HOMER1
+Cell junctions (general)	NEFH
+Synapse organization	NEFH
+Cell junctions (general)	NEFL
+Synapse organization	NEFL
+Cell junctions (general)	INA
+Synapse organization	INA
+Cell junctions (general)	CLASP2
+Synapse organization	CLASP2
+Cell junctions (general)	KIF2C
+Synapse organization	KIF2C
+Cell junctions (general)	ENAH
+Synapse organization	ENAH
+Synaptic function	SYT2
+Synaptic function	SYT9
+Synaptic function	SYT11
+Synaptic function	SYT4
+Synaptic function	RPH3AL
+Synaptic function	STXBP2
+Synaptic function	STXBP3
+Cell junctions (general)	C1QL1
+Synapse organization	C1QL1
+Cell junctions (general)	APPL1
+Synapse organization	APPL1
+Cell junctions (general)	CHCHD10
+Synapse organization	CHCHD10
+Cell junctions (general)	SDF4
+Synapse organization	SDF4
+Cell junctions (general)	ADGRB3
+Synapse organization	ADGRB3
+Cell junctions (general)	SORT1
+Synapse organization	SORT1
+Cell junctions (general)	CBLN3
+Synapse organization	CBLN3
+Synapse organization	CDH6
+Synapse organization	CDH10
+Cell junctions (general)	ELFN2
+Synapse organization	ELFN2
+Cell junctions (general)	LRFN5
+Synapse organization	LRFN5
+Cell junctions (general)	EFNA5
+Synapse organization	EFNA5
+Cell junctions (general)	CADM4
+Synapse organization	CADM4
+Cell junctions (general)	GPC4
+Synapse organization	GPC4
+Cell junctions (general)	NTNG1
+Synapse organization	NTNG1
+Cell junctions (general)	TENM4
+Synapse organization	TENM4
+Cell junctions (general)	SLITRK5
+Synapse organization	SLITRK5
+Cell junctions (general)	PCDH17
+Synapse organization	PCDH17
+Cell junctions (general)	IL1RAP
+Synapse organization	IL1RAP
+Cell junctions (general)	LRRC4C
+Synapse organization	LRRC4C
+Cell junctions (general)	PTPRF
+Synapse organization	PTPRF
+Cell junctions (general)	PTPRS
+Synapse organization	PTPRS
+Cell junctions (general)	LRFN4
+Synapse organization	LRFN4
+Cell junctions (general)	LRFN3
+Synapse organization	LRFN3
+Cell junctions (general)	SPARCL1
+Synapse organization	SPARCL1
+Cell junctions (general)	SLITRK2
+Synapse organization	SLITRK2
+Cell junctions (general)	LRRC4B
+Synapse organization	LRRC4B
+Cell junctions (general)	PRICKLE1
+Synapse organization	PRICKLE1
+Synapse organization	DLG1
+Cell junctions (general)	ARF6
+Synapse organization	ARF6
+Cell junctions (general)	CYFIP1
+Synapse organization	CYFIP1
+Cell junctions (general)	REST
+Synapse organization	REST
+Synaptic function	KCNK2
+Synaptic function	NOTCH1
+Synaptic function	EEA1
+Neuronal differentiation	PJVK
+Cell junctions (general)	PATJ
+Cell junctions (general)	MPDZ
+Cell junctions (general)	EXT1
+Cell junctions (general)	SVEP1
+Neuronal differentiation	VPS13A
+Neuronal differentiation	LRP2
+Neuronal differentiation	PAK6
+Dendrite development	IGF2BP1
+Neuronal differentiation	IGF2BP1
+Dendrite development	CHRNA7
+Neuronal differentiation	CHRNA7
+Dendrite development	PHACTR1
+Neuronal differentiation	PHACTR1
+Dendrite development	SULT4A1
+Neuronal differentiation	SULT4A1
+Dendrite development	TPBG
+Neuronal differentiation	TPBG
+Neuronal migration	NDEL1
+Dendrite development	NRP1
+Dendrite development	TAOK2
+Dendrite development	SEMA3A
+Dendrite development	CC2D1A
+Neuronal differentiation	CC2D1A
+Cell junctions (general)	ITGAM
+Synapse organization	ITGAM
+Cell junctions (general)	RAB8B
+Cell junctions (general)	LSR
+Cell junctions (general)	SRGAP2
+Synapse organization	SRGAP2
+Cell junctions (general)	NPTN
+Synapse organization	NPTN
+Cell junctions (general)	GRID2
+Synapse organization	GRID2
+Cell junctions (general)	SRGAP2C
+Synapse organization	SRGAP2C
+Cell junctions (general)	FGF13
+Synapse organization	FGF13
+Cell junctions (general)	GABRA3
+Synapse organization	GABRA3
+Cell junctions (general)	GABRA5
+Synapse organization	GABRA5
+Cell junctions (general)	GABRB3
+Synapse organization	GABRB3
+Cell junctions (general)	GABRE
+Synapse organization	GABRE
+Cell junctions (general)	GABRG2
+Synapse organization	GABRG2
+Cell junctions (general)	GABRG3
+Synapse organization	GABRG3
+Cell junctions (general)	NPAS4
+Synapse organization	NPAS4
+Cell junctions (general)	HAPLN4
+Synapse organization	HAPLN4
+Cell junctions (general)	LGI2
+Synapse organization	LGI2
+Cell junctions (general)	CLSTN2
+Synapse organization	CLSTN2
+Neuronal migration	FAT3
+Neuronal migration	FEZF1
+Neuronal migration	SOX1
+Neuronal migration	NR2F2
+Neuronal migration	PAX6
+Neuronal differentiation	CSNK1D
+Neuronal differentiation	POSTN
+Neuronal differentiation	EIF2AK4
+Neuronal differentiation	NRN1
+Neuronal differentiation	IMPACT
+Neuronal differentiation	PRKCZ
+Neuronal differentiation	AURKA
+Neuronal differentiation	TIAM1
+Neuronal differentiation	ST8SIA2
+Neuronal differentiation	TSC22D4
+Neuronal differentiation	IQGAP1
+Neuronal differentiation	CPNE1
+Neuronal differentiation	SPAG6
+Cell junctions (general)	WHRN
+cell cycle	SYCE1L
+cell cycle	PDCD6IP
+cell cycle	BCL2L11
+cell cycle	SMC4
+cell cycle	ACTR3
+cell cycle	ACTR2
+cell cycle	RAD50
+cell cycle	KIF20A
+cell cycle	CDK2
+cell cycle	RBM7
+cell cycle	CDK3
+cell cycle	CDK4
+cell cycle	CDK6
+cell cycle	CDK8
+cell cycle	SPRY1
+cell cycle	SPRY2
+cell cycle	CDKN1A
+cell cycle	CDKN1B
+cell cycle	AKAP8
+cell cycle	STAG1
+cell cycle	KATNB1
+cell cycle	CDKN3
+cell cycle	TUBA1B
+cell cycle	TUBB3
+cell cycle	TUBB4A
+cell cycle	TUBB4B
+cell cycle	BTN2A2
+cell cycle	SYCP2
+cell cycle	NDC80
+cell cycle	TUBGCP3
+cell cycle	MAD2L2
+cell cycle	TACC3
+cell cycle	PIBF1
+cell cycle	TADA3
+cell cycle	CIB1
+cell cycle	KAT5
+cell cycle	ZNRD2
+cell cycle	DCTN2
+cell cycle	TACC2
+cell cycle	CENPA
+cell cycle	SMC2
+cell cycle	CENPC
+cell cycle	USP16
+cell cycle	P3H4
+cell cycle	SPAG5
+cell cycle	STAMBP
+cell cycle	CENPE
+cell cycle	CENPF
+cell cycle	RAD51AP1
+cell cycle	RGS14
+cell cycle	EXOC5
+cell cycle	KHDRBS1
+cell cycle	CTCF
+cell cycle	DCTN6
+cell cycle	CETN2
+cell cycle	CETN3
+cell cycle	CFL1
+cell cycle	NUDC
+cell cycle	PLK4
+cell cycle	STAG3
+cell cycle	STAG2
+cell cycle	NES
+cell cycle	PLK2
+cell cycle	ARPP19
+cell cycle	NEK6
+cell cycle	IQGAP2
+cell cycle	SEPTIN9
+cell cycle	SDCCAG8
+cell cycle	TUBGCP2
+cell cycle	JTB
+cell cycle	SUGT1
+cell cycle	EHMT2
+cell cycle	DBF4
+cell cycle	SPIN1
+cell cycle	MAPRE2
+cell cycle	CCNI
+cell cycle	KIF2C
+cell cycle	TLK2
+cell cycle	RAB35
+cell cycle	TDRKH
+cell cycle	RCC1
+cell cycle	PIM2
+cell cycle	TENT4A
+cell cycle	UBE2C
+cell cycle	CHD3
+cell cycle	TOPBP1
+cell cycle	TPPP
+cell cycle	HSF2BP
+cell cycle	PRDM5
+cell cycle	CHEK1
+cell cycle	CIT
+cell cycle	FOXN3
+cell cycle	KIF3A
+cell cycle	ZWINT
+cell cycle	DMC1
+cell cycle	WDHD1
+cell cycle	WDR6
+cell cycle	CEP250
+cell cycle	CHEK2
+cell cycle	PMF1
+cell cycle	SNX18
+cell cycle	DCTN3
+cell cycle	TREX1
+cell cycle	CDCA5
+cell cycle	PHB2
+cell cycle	EXOC3
+cell cycle	OIP5
+cell cycle	EFHC1
+cell cycle	TUBGCP5
+cell cycle	ESCO1
+cell cycle	HAUS1
+cell cycle	KLHDC3
+cell cycle	PABIR1
+cell cycle	CKS1B
+cell cycle	CKS2
+cell cycle	CNTROB
+cell cycle	SSX2IP
+cell cycle	CLTC
+cell cycle	NEDD1
+cell cycle	PLK3
+cell cycle	ANKLE1
+cell cycle	ARL8A
+cell cycle	SPATA17
+cell cycle	IQGAP3
+cell cycle	CHMP4B
+cell cycle	MITD1
+cell cycle	DIS3L2
+cell cycle	TRIM71
+cell cycle	UBXN2B
+cell cycle	ATF2
+cell cycle	NEK7
+cell cycle	MTCL2
+cell cycle	CACUL1
+cell cycle	PIWIL4
+cell cycle	PRICKLE1
+cell cycle	E2F7
+cell cycle	RAD9B
+cell cycle	CSNK1D
+cell cycle	KIF18B
+cell cycle	EME1
+cell cycle	SPC24
+cell cycle	BROX
+cell cycle	PHF13
+cell cycle	EXOC8
+cell cycle	CTNNB1
+cell cycle	LSM14B
+cell cycle	SEPTIN10
+cell cycle	SGO2
+cell cycle	SGO1
+cell cycle	SPICE1
+cell cycle	CEP120
+cell cycle	CDCA2
+cell cycle	ESCO2
+cell cycle	CYP27B1
+cell cycle	DEUP1
+cell cycle	ANKFN1
+cell cycle	SASS6
+cell cycle	SDE2
+cell cycle	DCTN1
+cell cycle	HFM1
+cell cycle	DDB1
+cell cycle	GADD45A
+cell cycle	DDX3X
+cell cycle	DDX11
+cell cycle	SEPTIN1
+cell cycle	DLG1
+cell cycle	DNA2
+cell cycle	DYNC1H1
+cell cycle	DNM2
+cell cycle	E2F3
+cell cycle	ECT2
+cell cycle	EDN1
+cell cycle	EDNRA
+cell cycle	AGO4
+cell cycle	EME2
+cell cycle	EIF4E
+cell cycle	EIF4EBP1
+cell cycle	EML1
+cell cycle	KLHDC8B
+cell cycle	PLD6
+cell cycle	CENPX
+cell cycle	ENSA
+cell cycle	TUBB
+cell cycle	EPS8
+cell cycle	ERCC2
+cell cycle	ERCC4
+cell cycle	EZH2
+cell cycle	FANCA
+cell cycle	FANCD2
+cell cycle	CCNY
+cell cycle	SKA1
+cell cycle	REEP3
+cell cycle	SKA3
+cell cycle	SYCP2L
+cell cycle	FEN1
+cell cycle	FGF10
+cell cycle	FOXJ3
+cell cycle	ZNF365
+cell cycle	MAPRE1
+cell cycle	MAPRE3
+cell cycle	SIRT2
+cell cycle	TPX2
+cell cycle	CEP152
+cell cycle	USP33
+cell cycle	PDS5B
+cell cycle	FOXM1
+cell cycle	WAPL
+cell cycle	CLASP2
+cell cycle	POGZ
+cell cycle	PHF8
+cell cycle	SMC5
+cell cycle	ANKLE2
+cell cycle	SEPTIN6
+cell cycle	FLNA
+cell cycle	ABRAXAS2
+cell cycle	LPIN1
+cell cycle	SEPTIN8
+cell cycle	CEP68
+cell cycle	FBXL7
+cell cycle	RRS1
+cell cycle	EXOC6B
+cell cycle	PLCB1
+cell cycle	PDS5A
+cell cycle	MTCL1
+cell cycle	EXOC7
+cell cycle	FBXW11
+cell cycle	UBR2
+cell cycle	NCAPD3
+cell cycle	USP22
+cell cycle	CLASP1
+cell cycle	SUN1
+cell cycle	HAUS5
+cell cycle	MAU2
+cell cycle	NCAPH
+cell cycle	CTDNEP1
+cell cycle	ITGB3BP
+cell cycle	ZFYVE26
+cell cycle	NUP62
+cell cycle	KIF4A
+cell cycle	ZNF318
+cell cycle	SPDYA
+cell cycle	CENPI
+cell cycle	ABL1
+cell cycle	ANKRD31
+cell cycle	SYCE2
+cell cycle	EML3
+cell cycle	SNX33
+cell cycle	SUN2
+cell cycle	RAD54B
+cell cycle	ZNF324
+cell cycle	NIPBL
+cell cycle	DCAF13
+cell cycle	IFFO1
+cell cycle	RTTN
+cell cycle	ASPM
+cell cycle	NSL1
+cell cycle	SYF2
+cell cycle	CHMP2B
+cell cycle	HINFP
+cell cycle	C2CD3
+cell cycle	GIGYF2
+cell cycle	LSM14A
+cell cycle	POLDIP2
+cell cycle	GPSM1
+cell cycle	CCDC69
+cell cycle	PHGDH
+cell cycle	FBXO5
+cell cycle	LATS2
+cell cycle	ITGB1BP2
+cell cycle	CKAP2
+cell cycle	GEM
+cell cycle	GJA1
+cell cycle	CHORDC1
+cell cycle	AKAP8L
+cell cycle	MLH3
+cell cycle	TUBG2
+cell cycle	VPS4A
+cell cycle	TUBGCP4
+cell cycle	CHMP2A
+cell cycle	UBE2S
+cell cycle	EML4
+cell cycle	CECR2
+cell cycle	GOLGA2
+cell cycle	POC1B
+cell cycle	SLC39A5
+cell cycle	CHAMP1
+cell cycle	CCDC57
+cell cycle	PRR19
+cell cycle	WDR62
+cell cycle	FBXO43
+cell cycle	ANK3
+cell cycle	NTMT1
+cell cycle	SETD2
+cell cycle	NR3C1
+cell cycle	CHMP4A
+cell cycle	BABAM1
+cell cycle	RANGRF
+cell cycle	RACGAP1
+cell cycle	UHRF1
+cell cycle	SLC25A5
+cell cycle	GSPT1
+cell cycle	MSH6
+cell cycle	GTF2B
+cell cycle	TMOD3
+cell cycle	NCAPH2
+cell cycle	ANAPC2
+cell cycle	PSMC3IP
+cell cycle	GPSM2
+cell cycle	SAC3D1
+cell cycle	DONSON
+cell cycle	NOP53
+cell cycle	H2AX
+cell cycle	HTT
+cell cycle	ANXA11
+cell cycle	APC
+cell cycle	HSPA2
+cell cycle	HSPA8
+cell cycle	BIRC5
+cell cycle	HUS1
+cell cycle	CENATAC
+cell cycle	ID4
+cell cycle	TUBB2B
+cell cycle	SKA2
+cell cycle	NUP43
+cell cycle	APP
+cell cycle	IK
+cell cycle	ILK
+cell cycle	INCENP
+cell cycle	ING2
+cell cycle	ITGB1
+cell cycle	ARF1
+cell cycle	CENPS
+cell cycle	KIF2A
+cell cycle	KIF11
+cell cycle	KIFC1
+cell cycle	KIF22
+cell cycle	KPNB1
+cell cycle	RHOA
+cell cycle	CENPW
+cell cycle	KMT5A
+cell cycle	RHOB
+cell cycle	RHOC
+cell cycle	STMN1
+cell cycle	LIF
+cell cycle	LIG1
+cell cycle	LIMK2
+cell cycle	LIPA
+cell cycle	LLGL2
+cell cycle	LLGL1
+cell cycle	LMNA
+cell cycle	CENPP
+cell cycle	ARL2
+cell cycle	ARL3
+cell cycle	MAD2L1
+cell cycle	MAP4
+cell cycle	MCM2
+cell cycle	MCM3
+cell cycle	MCM4
+cell cycle	MCM6
+cell cycle	MDM2
+cell cycle	MLH1
+cell cycle	MAP3K11
+cell cycle	FOXO4
+cell cycle	MNAT1
+cell cycle	MRE11
+cell cycle	MZT1
+cell cycle	MSH2
+cell cycle	MSH5
+cell cycle	MUC1
+cell cycle	MYB
+cell cycle	MYBL1
+cell cycle	MYBL2
+cell cycle	MYC
+cell cycle	MYH9
+cell cycle	MYH10
+cell cycle	PPP1R12A
+cell cycle	NBN
+cell cycle	NDP
+cell cycle	ATM
+cell cycle	SEPTIN2
+cell cycle	NEK2
+cell cycle	NEK3
+cell cycle	NEUROG1
+cell cycle	NFIA
+cell cycle	NFIB
+cell cycle	NPAT
+cell cycle	NPM1
+cell cycle	NPPC
+cell cycle	NPR2
+cell cycle	NUMA1
+cell cycle	ODF2
+cell cycle	WRAP73
+cell cycle	ORC1
+cell cycle	ORC4
+cell cycle	PAFAH1B1
+cell cycle	PAX6
+cell cycle	PARD6A
+cell cycle	PBX1
+cell cycle	GMNN
+cell cycle	RPS27L
+cell cycle	PCM1
+cell cycle	PCNA
+cell cycle	TRAPPC12
+cell cycle	RMDN1
+cell cycle	SBDS
+cell cycle	MRNIP
+cell cycle	PCNT
+cell cycle	TUBD1
+cell cycle	TUBE1
+cell cycle	CHMP1A
+cell cycle	NIN
+cell cycle	NUSAP1
+cell cycle	WAC
+cell cycle	FZR1
+cell cycle	TAOK3
+cell cycle	MBTPS2
+cell cycle	PPME1
+cell cycle	SNX9
+cell cycle	LCMT1
+cell cycle	TRIAP1
+cell cycle	RTF2
+cell cycle	CHMP5
+cell cycle	GTSE1
+cell cycle	DTL
+cell cycle	ANAPC11
+cell cycle	SIRT7
+cell cycle	CIAO2B
+cell cycle	CHMP3
+cell cycle	UIMC1
+cell cycle	RTEL1
+cell cycle	MAP3K20
+cell cycle	TUBA8
+cell cycle	CDK14
+cell cycle	ABCB1
+cell cycle	PKD2
+cell cycle	PLEC
+cell cycle	PLK1
+cell cycle	PML
+cell cycle	MIS18A
+cell cycle	SEPTIN5
+cell cycle	SEPTIN4
+cell cycle	POLA1
+cell cycle	POLE
+cell cycle	WNT4
+cell cycle	ANLN
+cell cycle	ETAA1
+cell cycle	NLE1
+cell cycle	ATR
+cell cycle	EXOC6
+cell cycle	ATRX
+cell cycle	INO80
+cell cycle	CCNJ
+cell cycle	MAP10
+cell cycle	MED1
+cell cycle	ALKBH4
+cell cycle	HAUS6
+cell cycle	NDE1
+cell cycle	CNTLN
+cell cycle	NSUN2
+cell cycle	NCAPG2
+cell cycle	TTC19
+cell cycle	SPDL1
+cell cycle	CHTF8
+cell cycle	HAUS4
+cell cycle	TIPIN
+cell cycle	PINX1
+cell cycle	PPP1CC
+cell cycle	NRDE2
+cell cycle	ZWILCH
+cell cycle	ZCWPW1
+cell cycle	PIWIL2
+cell cycle	CEP192
+cell cycle	HAUS2
+cell cycle	CDCA8
+cell cycle	PPP2CA
+cell cycle	RFWD3
+cell cycle	PPP2CB
+cell cycle	CEP55
+cell cycle	CENPQ
+cell cycle	PPP2R1A
+cell cycle	PBRM1
+cell cycle	MAP1S
+cell cycle	ARL8B
+cell cycle	PTPA
+cell cycle	PPP2R5C
+cell cycle	NUDT15
+cell cycle	FBXW7
+cell cycle	PPP3CA
+cell cycle	MNS1
+cell cycle	HJURP
+cell cycle	PPP5C
+cell cycle	PIDD1
+cell cycle	PPP6C
+cell cycle	SMPD3
+cell cycle	TRIM36
+cell cycle	RBM38
+cell cycle	HAUS7
+cell cycle	NDC1
+cell cycle	CEP72
+cell cycle	INTS13
+cell cycle	FIRRM
+cell cycle	CHFR
+cell cycle	SEPTIN11
+cell cycle	CDK5RAP2
+cell cycle	EXOC1
+cell cycle	EXOC2
+cell cycle	PRKCA
+cell cycle	PRKCB
+cell cycle	FOXJ2
+cell cycle	CPAP
+cell cycle	CENPN
+cell cycle	PPP2R2D
+cell cycle	KIZ
+cell cycle	HDAC8
+cell cycle	PBK
+cell cycle	BIN3
+cell cycle	PRKDC
+cell cycle	SEPTIN3
+cell cycle	NSFL1C
+cell cycle	TEX15
+cell cycle	TEX14
+cell cycle	BEX4
+cell cycle	CYP26B1
+cell cycle	BCCIP
+cell cycle	TRIM39
+cell cycle	FMN2
+cell cycle	SPIRE1
+cell cycle	SMARCAD1
+cell cycle	PSMG2
+cell cycle	KIF15
+cell cycle	KNL1
+cell cycle	CHMP1B
+cell cycle	PSMD13
+cell cycle	PTEN
+cell cycle	TTYH1
+cell cycle	SPC25
+cell cycle	MTA3
+cell cycle	STARD9
+cell cycle	TAOK1
+cell cycle	CEP126
+cell cycle	USP37
+cell cycle	FANCM
+cell cycle	KIAA1614
+cell cycle	PTPN6
+cell cycle	CCNB1IP1
+cell cycle	BARD1
+cell cycle	RAD1
+cell cycle	RHOU
+cell cycle	INIP
+cell cycle	BBS4
+cell cycle	BCAT1
+cell cycle	RAD9A
+cell cycle	RAD17
+cell cycle	RAD21
+cell cycle	RAD51
+cell cycle	RAD51C
+cell cycle	RAD51B
+cell cycle	RAD51D
+cell cycle	RAN
+cell cycle	RASA1
+cell cycle	RB1
+cell cycle	RBBP8
+cell cycle	CCND1
+cell cycle	BCL2
+cell cycle	UPF1
+cell cycle	EXOC4
+cell cycle	RNF2
+cell cycle	RINT1
+cell cycle	ROCK1
+cell cycle	RPA1
+cell cycle	RPA2
+cell cycle	RPL24
+cell cycle	RPL26
+cell cycle	RPS3
+cell cycle	RPS6
+cell cycle	RPS6KB1
+cell cycle	RTKN
+cell cycle	CLIP1
+cell cycle	CLSPN
+cell cycle	FIGNL1
+cell cycle	BLM
+cell cycle	CENPK
+cell cycle	NCAPG
+cell cycle	SETMAR
+cell cycle	MMS19
+cell cycle	AZI2
+cell cycle	ANAPC1
+cell cycle	GINS3
+cell cycle	CEP85
+cell cycle	YTHDC2
+cell cycle	NABP1
+cell cycle	STIL
+cell cycle	CENPH
+cell cycle	SKP2
+cell cycle	INTS3
+cell cycle	SLC16A1
+cell cycle	STK33
+cell cycle	SON
+cell cycle	SPAST
+cell cycle	SPTBN1
+cell cycle	BRCA1
+cell cycle	SRPK1
+cell cycle	BRCA2
+cell cycle	STAT5B
+cell cycle	NEK4
+cell cycle	AURKA
+cell cycle	STK11
+cell cycle	AURKC
+cell cycle	TACC1
+cell cycle	TAF2
+cell cycle	TAF10
+cell cycle	TBCD
+cell cycle	TBCE
+cell cycle	BUB1
+cell cycle	DYNLT1
+cell cycle	BUB1B
+cell cycle	TERF1
+cell cycle	TK1
+cell cycle	TOP1
+cell cycle	TOP2A
+cell cycle	TOP2B
+cell cycle	TOP3A
+cell cycle	TP53
+cell cycle	TPD52L1
+cell cycle	TPR
+cell cycle	TTK
+cell cycle	TUBA4A
+cell cycle	TUBB2A
+cell cycle	TUBG1
+cell cycle	CDK11A
+cell cycle	CCDC61
+cell cycle	UBB
+cell cycle	UBE2A
+cell cycle	UBE2B
+cell cycle	UBE2I
+cell cycle	UBE2L3
+cell cycle	OSGIN2
+cell cycle	UVRAG
+cell cycle	VCP
+cell cycle	EZR
+cell cycle	VRK1
+cell cycle	WEE1
+cell cycle	WNT5A
+cell cycle	WNT10B
+cell cycle	WRN
+cell cycle	XPC
+cell cycle	XRCC2
+cell cycle	ZSCAN21
+cell cycle	ZBTB17
+cell cycle	RNF112
+cell cycle	ZNF207
+cell cycle	TUBA1A
+cell cycle	AUNIP
+cell cycle	MIS12
+cell cycle	CENPM
+cell cycle	NUP37
+cell cycle	NABP2
+cell cycle	DSCC1
+cell cycle	BAG6
+cell cycle	CENPO
+cell cycle	BRME1
+cell cycle	FBXL15
+cell cycle	BRCC3
+cell cycle	HAUS3
+cell cycle	CCNJL
+cell cycle	CHMP6
+cell cycle	MCPH1
+cell cycle	CENPU
+cell cycle	TOP6BL
+cell cycle	E2F8
+cell cycle	FBXO31
+cell cycle	TLE6
+cell cycle	KDM8
+cell cycle	CCDC102B
+cell cycle	NEK11
+cell cycle	MAP9
+cell cycle	MCMBP
+cell cycle	NAA60
+cell cycle	ATAD5
+cell cycle	DSN1
+cell cycle	ANKRD53
+cell cycle	RMI1
+cell cycle	CALM1
+cell cycle	CENPT
+cell cycle	MUS81
+cell cycle	NAA50
+cell cycle	CEP63
+cell cycle	CDK5RAP3
+cell cycle	REEP4
+cell cycle	CALM2
+cell cycle	CUL5
+cell cycle	CALM3
+cell cycle	CEP44
+cell cycle	AAAS
+cell cycle	YEATS4
+cell cycle	CAMK2A
+cell cycle	NDEL1
+cell cycle	FAM83D
+cell cycle	CDT1
+cell cycle	DIAPH3
+cell cycle	SEH1L
+cell cycle	KIF18A
+cell cycle	CLTCL1
+cell cycle	USP9X
+cell cycle	SMC1A
+cell cycle	CAPN3
+cell cycle	BAP1
+cell cycle	CDC7
+cell cycle	CDC45
+cell cycle	CASP2
+cell cycle	NUF2
+cell cycle	FAM110A
+cell cycle	MAD1L1
+cell cycle	SETDB2
+cell cycle	HASPIN
+cell cycle	BRIP1
+cell cycle	MND1
+cell cycle	ENKD1
+cell cycle	UXT
+cell cycle	USP44
+cell cycle	ABRAXAS1
+cell cycle	CIAO2A
+cell cycle	ZBED3
+cell cycle	RAD54L
+cell cycle	LZTS2
+cell cycle	BRSK1
+cell cycle	SLX4
+cell cycle	CUL4B
+cell cycle	SPIRE2
+cell cycle	CUL4A
+cell cycle	CUL3
+cell cycle	CUL2
+cell cycle	CUL1
+cell cycle	PARD6G
+cell cycle	PARD6B
+cell cycle	TUBB6
+cell cycle	PSRC1
+cell cycle	TUBA1C
+cell cycle	ZNF503
+cell cycle	KLHL22
+cell cycle	PPM1D
+cell cycle	MASTL
+cell cycle	ZFYVE19
+cell cycle	MAEL
+cell cycle	DGKZ
+cell cycle	TUBGCP6
+cell cycle	CCNB3
+cell cycle	CEP295
+cell cycle	PIAS1
+cell cycle	CDC14B
+cell cycle	TNKS
+cell cycle	BECN1
+cell cycle	CDC23
+cell cycle	MBTPS1
+cell cycle	CRADD
+cell cycle	RAB11A
+cell cycle	RIOK3
+cell cycle	BANF1
+cell cycle	IQGAP1
+cell cycle	HDAC3
+cell cycle	CDK5R1
+cell cycle	ZPR1
+cell cycle	NAE1
+cell cycle	MTMR3
+cell cycle	CCNA2
+cell cycle	CCNA1
+cell cycle	CCNB1
+cell cycle	TIMELESS
+cell cycle	CCNC
+cell cycle	CCND2
+cell cycle	TOP3B
+cell cycle	CCND3
+cell cycle	WASL
+cell cycle	RSPH1
+cell cycle	CCNE1
+cell cycle	CCNF
+cell cycle	SAPCD2
+cell cycle	CCNG1
+cell cycle	CCNG2
+cell cycle	TMEM250
+cell cycle	BRSK2
+cell cycle	TICRR
+cell cycle	UBA3
+cell cycle	KNSTRN
+cell cycle	PRC1
+cell cycle	PKMYT1
+cell cycle	UNC119
+cell cycle	KIFC2
+cell cycle	ACVR1B
+cell cycle	USP8
+cell cycle	MTMR4
+cell cycle	LATS1
+cell cycle	SMC3
+cell cycle	BOD1
+cell cycle	CCNB2
+cell cycle	CCNE2
+cell cycle	CTDP1
+cell cycle	EXO1
+cell cycle	ZNF830
+cell cycle	CENPL
+cell cycle	NEK9
+cell cycle	CHMP7
+cell cycle	ZW10
+cell cycle	BUB3
+cell cycle	AURKB
+cell cycle	NOLC1
+cell cycle	PTTG1
+cell cycle	STRADA
+cell cycle	TRIP13
+cell cycle	HAUS8
+cell cycle	TAOK2
+cell cycle	RPL23
+cell cycle	KIF3B
+cell cycle	CIAO1
+cell cycle	RECQL5
+cell cycle	ROCK2
+cell cycle	KIF23
+cell cycle	VPS4B
+cell cycle	BABAM2
+cell cycle	NCOR1
+cell cycle	TESMIN
+cell cycle	ARHGEF10
+cell cycle	MDC1
+cell cycle	PDE4DIP
+cell cycle	CEP135
+cell cycle	MARF1
+cell cycle	CROCC
+cell cycle	ESPL1
+cell cycle	UTP14C
+cell cycle	KNTC1
+cell cycle	CCP110
+cell cycle	PCLAF
+cell cycle	DLGAP5
+cell cycle	CKAP5
+cell cycle	IST1
+cell cycle	CUL7
+cell cycle	CDK1
+cell cycle	MELK
+cell cycle	GINS1
+cell cycle	CDK11B
+cell cycle	KIAA0753
+cell cycle	TLK1
+cell cycle	SEPTIN7
+cell cycle	WASHC5
+cell cycle	CDC6
+cell cycle	CDC20
+cell cycle	NCAPD2
+cell cycle	KIF14
+cell cycle	CDC25A
+cell cycle	CDC25B
+cell cycle	CDC25C
+cell cycle	CDC27
+cell cycle	CDC34
+cell cycle	REC8
+Notch signaling pathway	CDH6
+Notch signaling pathway	NOTCH2NLC
+Notch signaling pathway	NOTCH2NLB
+Notch signaling pathway	ADAM10
+Notch signaling pathway	CDK6
+Notch signaling pathway	CDKN1B
+Notch signaling pathway	CEBPA
+Notch signaling pathway	DLL3
+Notch signaling pathway	PTP4A3
+Notch signaling pathway	DTX2
+Notch signaling pathway	CNTN1
+Notch signaling pathway	MIB2
+Notch signaling pathway	DTX3L
+Notch signaling pathway	CFAP58
+Notch signaling pathway	GSX2
+Notch signaling pathway	DLX1
+Notch signaling pathway	DLX2
+Notch signaling pathway	JAG1
+Notch signaling pathway	DTX1
+Notch signaling pathway	S1PR3
+Notch signaling pathway	DTX3
+Notch signaling pathway	ETV2
+Notch signaling pathway	FOXC1
+Notch signaling pathway	SPEN
+Notch signaling pathway	FOXC2
+Notch signaling pathway	ZNF423
+Notch signaling pathway	DTX4
+Notch signaling pathway	NCSTN
+Notch signaling pathway	HEY1
+Notch signaling pathway	HEY2
+Notch signaling pathway	POFUT1
+Notch signaling pathway	SUSD5
+Notch signaling pathway	IFT172
+Notch signaling pathway	HEYL
+Notch signaling pathway	CNTN6
+Notch signaling pathway	GMDS
+Notch signaling pathway	GOT1
+Notch signaling pathway	DLL1
+Notch signaling pathway	EPN1
+Notch signaling pathway	ANXA4
+Notch signaling pathway	FOXA1
+Notch signaling pathway	ONECUT1
+Notch signaling pathway	HOXD3
+Notch signaling pathway	HES1
+Notch signaling pathway	APP
+Notch signaling pathway	RBPJ
+Notch signaling pathway	JAG2
+Notch signaling pathway	HES5
+Notch signaling pathway	NOTCH2NLA
+Notch signaling pathway	MECP2
+Notch signaling pathway	ASCL1
+Notch signaling pathway	NRARP
+Notch signaling pathway	NFKBIA
+Notch signaling pathway	NOTCH1
+Notch signaling pathway	NOTCH2
+Notch signaling pathway	NOTCH3
+Notch signaling pathway	NOTCH4
+Notch signaling pathway	APH1A
+Notch signaling pathway	PGAM2
+Notch signaling pathway	NEURL1B
+Notch signaling pathway	DLL4
+Notch signaling pathway	TMEM100
+Notch signaling pathway	FBXW7
+Notch signaling pathway	MAML3
+Notch signaling pathway	WDR12
+Notch signaling pathway	PSENEN
+Notch signaling pathway	PSEN1
+Notch signaling pathway	PSEN2
+Notch signaling pathway	MIB1
+Notch signaling pathway	NEUROD4
+Notch signaling pathway	GALNT11
+Notch signaling pathway	SEL1L
+Notch signaling pathway	PERP
+Notch signaling pathway	RBM15
+Notch signaling pathway	BMP2
+Notch signaling pathway	SNAI2
+Notch signaling pathway	SNAI1
+Notch signaling pathway	SOX9
+Notch signaling pathway	ADAM17
+Notch signaling pathway	TBX2
+Notch signaling pathway	TGFB1
+Notch signaling pathway	TGFBR2
+Notch signaling pathway	TIMP4
+Notch signaling pathway	CHAC1
+Notch signaling pathway	NKAP
+Notch signaling pathway	IFT74
+Notch signaling pathway	GRIP2
+Notch signaling pathway	APH1B
+Notch signaling pathway	MAML2
+Notch signaling pathway	SORBS2
+Notch signaling pathway	RITA1
+Notch signaling pathway	NEURL1
+Notch signaling pathway	ITGB1BP1
+Notch signaling pathway	DNER
+Notch signaling pathway	MAML1
+smoothened signaling pathway	IFT27
+smoothened signaling pathway	PTCHD1
+smoothened signaling pathway	TTBK2
+smoothened signaling pathway	CTNNA1
+smoothened signaling pathway	IQUB
+smoothened signaling pathway	MEGF8
+smoothened signaling pathway	DZIP1L
+smoothened signaling pathway	TMEM17
+smoothened signaling pathway	ARL13B
+smoothened signaling pathway	HIPK1
+smoothened signaling pathway	EVC
+smoothened signaling pathway	EXT1
+smoothened signaling pathway	TBC1D32
+smoothened signaling pathway	GPC2
+smoothened signaling pathway	FGF9
+smoothened signaling pathway	DZIP1
+smoothened signaling pathway	FOXF1
+smoothened signaling pathway	CLUAP1
+smoothened signaling pathway	MGRN1
+smoothened signaling pathway	FKBP8
+smoothened signaling pathway	ULK3
+smoothened signaling pathway	TCTN3
+smoothened signaling pathway	IFT172
+smoothened signaling pathway	B9D1
+smoothened signaling pathway	STK36
+smoothened signaling pathway	INTU
+smoothened signaling pathway	GPC3
+smoothened signaling pathway	GLI1
+smoothened signaling pathway	GLI2
+smoothened signaling pathway	GLI3
+smoothened signaling pathway	HIPK2
+smoothened signaling pathway	FOXA1
+smoothened signaling pathway	HES1
+smoothened signaling pathway	HSPG2
+smoothened signaling pathway	HES5
+smoothened signaling pathway	ARL3
+smoothened signaling pathway	MAP3K10
+smoothened signaling pathway	NDP
+smoothened signaling pathway	SEPTIN2
+smoothened signaling pathway	NKX2-2
+smoothened signaling pathway	NKX6-1
+smoothened signaling pathway	PAX6
+smoothened signaling pathway	NSDHL
+smoothened signaling pathway	CDON
+smoothened signaling pathway	WDPCP
+smoothened signaling pathway	IFT52
+smoothened signaling pathway	IFT25
+smoothened signaling pathway	SUFU
+smoothened signaling pathway	PRRX1
+smoothened signaling pathway	MKS1
+smoothened signaling pathway	IFT57
+smoothened signaling pathway	BBS7
+smoothened signaling pathway	HHAT
+smoothened signaling pathway	CPAP
+smoothened signaling pathway	PTCH1
+smoothened signaling pathway	DISP3
+smoothened signaling pathway	CC2D2A
+smoothened signaling pathway	IFT80
+smoothened signaling pathway	WDR19
+smoothened signaling pathway	RB1
+smoothened signaling pathway	SHH
+smoothened signaling pathway	SHOX2
+smoothened signaling pathway	STIL
+smoothened signaling pathway	SMO
+smoothened signaling pathway	RO60
+smoothened signaling pathway	TGFBR2
+smoothened signaling pathway	TULP3
+smoothened signaling pathway	MOSMO
+smoothened signaling pathway	WNT10B
+smoothened signaling pathway	ZIC3
+smoothened signaling pathway	CFAP410
+smoothened signaling pathway	TUBA1A
+smoothened signaling pathway	CPLANE2
+smoothened signaling pathway	TMEM231
+smoothened signaling pathway	TTC21B
+smoothened signaling pathway	TCTN2
+smoothened signaling pathway	IFT56
+smoothened signaling pathway	DYRK2
+smoothened signaling pathway	DISP1
+smoothened signaling pathway	DISP2
+smoothened signaling pathway	RUNX2
+smoothened signaling pathway	IFT20
+smoothened signaling pathway	NOG
+smoothened signaling pathway	GPR37L1
+smoothened signaling pathway	KIAA0586
+canonical Wnt signaling pathway	FRAT1
+canonical Wnt signaling pathway	YAP1
+canonical Wnt signaling pathway	FZD10
+canonical Wnt signaling pathway	LRRK2
+canonical Wnt signaling pathway	COL6A1
+canonical Wnt signaling pathway	CSNK1E
+canonical Wnt signaling pathway	DACT3
+canonical Wnt signaling pathway	CTNNB1
+canonical Wnt signaling pathway	DVL1
+canonical Wnt signaling pathway	DVL2
+canonical Wnt signaling pathway	DVL3
+canonical Wnt signaling pathway	EDA
+canonical Wnt signaling pathway	EDN1
+canonical Wnt signaling pathway	EDNRA
+canonical Wnt signaling pathway	EDNRB
+canonical Wnt signaling pathway	EXT1
+canonical Wnt signaling pathway	FGF2
+canonical Wnt signaling pathway	FGF9
+canonical Wnt signaling pathway	DKK1
+canonical Wnt signaling pathway	FOXD1
+canonical Wnt signaling pathway	FOXO1
+canonical Wnt signaling pathway	FOXO3
+canonical Wnt signaling pathway	CTDNEP1
+canonical Wnt signaling pathway	FRAT2
+canonical Wnt signaling pathway	FRZB
+canonical Wnt signaling pathway	FZD2
+canonical Wnt signaling pathway	CBY1
+canonical Wnt signaling pathway	SOSTDC1
+canonical Wnt signaling pathway	ADGRA2
+canonical Wnt signaling pathway	PYGO1
+canonical Wnt signaling pathway	GATA3
+canonical Wnt signaling pathway	LATS2
+canonical Wnt signaling pathway	DKKL1
+canonical Wnt signaling pathway	DISC1
+canonical Wnt signaling pathway	GPC3
+canonical Wnt signaling pathway	BCL9L
+canonical Wnt signaling pathway	GSK3B
+canonical Wnt signaling pathway	ISL1
+canonical Wnt signaling pathway	JUP
+canonical Wnt signaling pathway	LRP6
+canonical Wnt signaling pathway	LRP5
+canonical Wnt signaling pathway	NDP
+canonical Wnt signaling pathway	NID1
+canonical Wnt signaling pathway	NR4A2
+canonical Wnt signaling pathway	SOST
+canonical Wnt signaling pathway	LEF1
+canonical Wnt signaling pathway	WNT4
+canonical Wnt signaling pathway	PTEN
+canonical Wnt signaling pathway	RAB5A
+canonical Wnt signaling pathway	RARG
+canonical Wnt signaling pathway	BCL9
+canonical Wnt signaling pathway	RYK
+canonical Wnt signaling pathway	SDC1
+canonical Wnt signaling pathway	SFRP1
+canonical Wnt signaling pathway	SFRP2
+canonical Wnt signaling pathway	SFRP4
+canonical Wnt signaling pathway	SHH
+canonical Wnt signaling pathway	SIAH1
+canonical Wnt signaling pathway	SIAH2
+canonical Wnt signaling pathway	SNAI1
+canonical Wnt signaling pathway	SOX9
+canonical Wnt signaling pathway	STK3
+canonical Wnt signaling pathway	STK4
+canonical Wnt signaling pathway	TCF7
+canonical Wnt signaling pathway	TCF7L2
+canonical Wnt signaling pathway	TGFB1
+canonical Wnt signaling pathway	WNT3
+canonical Wnt signaling pathway	WNT5A
+canonical Wnt signaling pathway	WNT7A
+canonical Wnt signaling pathway	WNT7B
+canonical Wnt signaling pathway	WNT10B
+canonical Wnt signaling pathway	WNT11
+canonical Wnt signaling pathway	WNT2B
+canonical Wnt signaling pathway	WNT9A
+canonical Wnt signaling pathway	WNT9B
+canonical Wnt signaling pathway	FZD5
+canonical Wnt signaling pathway	FZD3
+canonical Wnt signaling pathway	WNT5B
+canonical Wnt signaling pathway	AXIN1
+canonical Wnt signaling pathway	AXIN2
+canonical Wnt signaling pathway	FZD1
+canonical Wnt signaling pathway	FZD4
+canonical Wnt signaling pathway	FZD6
+canonical Wnt signaling pathway	FZD7
+canonical Wnt signaling pathway	FZD8
+canonical Wnt signaling pathway	FZD9
+canonical Wnt signaling pathway	TCF7L1
+canonical Wnt signaling pathway	RECK
+canonical Wnt signaling pathway	RSPO3
+canonical Wnt signaling pathway	DIXDC1
+canonical Wnt signaling pathway	CAV1
+canonical Wnt signaling pathway	HESX1
+canonical Wnt signaling pathway	WNT3A
+canonical Wnt signaling pathway	PYGO2
+canonical Wnt signaling pathway	KLF4
+canonical Wnt signaling pathway	VPS4B
+cAMP-mediated signaling	CAP2
+cAMP-mediated signaling	CAP1
+cAMP-mediated signaling	ADCY1
+cAMP-mediated signaling	ADCY2
+cAMP-mediated signaling	PDE10A
+cAMP-mediated signaling	ADCYAP1
+cAMP-mediated signaling	ADCYAP1R1
+cAMP-mediated signaling	ADM
+cAMP-mediated signaling	CREB1
+cAMP-mediated signaling	DGKQ
+cAMP-mediated signaling	AHR
+cAMP-mediated signaling	EPHA5
+cAMP-mediated signaling	GLP1R
+cAMP-mediated signaling	ATF1
+cAMP-mediated signaling	PDE11A
+cAMP-mediated signaling	GAL
+cAMP-mediated signaling	PDE1A
+cAMP-mediated signaling	PDE1C
+cAMP-mediated signaling	PDE2A
+cAMP-mediated signaling	PDE3A
+cAMP-mediated signaling	PDE3B
+cAMP-mediated signaling	PDE4A
+cAMP-mediated signaling	PDE4B
+cAMP-mediated signaling	PDE4C
+cAMP-mediated signaling	PDE4D
+cAMP-mediated signaling	PDE7A
+cAMP-mediated signaling	PDE8A
+cAMP-mediated signaling	PDE9A
+cAMP-mediated signaling	PDE1B
+cAMP-mediated signaling	PDE6B
+cAMP-mediated signaling	ADGRG6
+cAMP-mediated signaling	SOX9
+cAMP-mediated signaling	PDE8B
+cAMP-mediated signaling	PDE5A
+cAMP-mediated signaling	KSR1
+cAMP-mediated signaling	RAPGEF2
+regulation of protein kinase A signaling	ADISSP
+regulation of protein kinase A signaling	TCIM
+regulation of protein kinase A signaling	ADGRV1
+regulation of protein kinase A signaling	AIP
+regulation of protein kinase A signaling	NRXN1
+regulation of protein kinase A signaling	AKAP7
+regulation of protein kinase A signaling	AKAP5
+regulation of protein kinase A signaling	AKAP12
+regulation of protein kinase A signaling	PJA2
+response to oxidative stress	HDAC6
+response to oxidative stress	ABCC9
+response to oxidative stress	IL18BP
+response to oxidative stress	PPIF
+response to oxidative stress	SGK2
+response to oxidative stress	DHRS2
+response to oxidative stress	NET1
+response to oxidative stress	STK25
+response to oxidative stress	PRDX4
+response to oxidative stress	ARL6IP5
+response to oxidative stress	TXNRD2
+response to oxidative stress	TXNIP
+response to oxidative stress	RGS14
+response to oxidative stress	CAMKK2
+response to oxidative stress	PPARGC1A
+response to oxidative stress	PRDX3
+response to oxidative stress	LIAS
+response to oxidative stress	RBPMS
+response to oxidative stress	ATE1
+response to oxidative stress	PSIP1
+response to oxidative stress	ZNF277
+response to oxidative stress	PDCD10
+response to oxidative stress	TREX1
+response to oxidative stress	PNKP
+response to oxidative stress	PARK7
+response to oxidative stress	CHRNA4
+response to oxidative stress	CHUK
+response to oxidative stress	CYGB
+response to oxidative stress	ERCC8
+response to oxidative stress	AGAP3
+response to oxidative stress	LRRK2
+response to oxidative stress	PLK3
+response to oxidative stress	COL1A1
+response to oxidative stress	COL6A1
+response to oxidative stress	COMT
+response to oxidative stress	CHCHD4
+response to oxidative stress	PPARGC1B
+response to oxidative stress	NCOA7
+response to oxidative stress	ATF2
+response to oxidative stress	CRK
+response to oxidative stress	SRXN1
+response to oxidative stress	ROMO1
+response to oxidative stress	SIRPA
+response to oxidative stress	CRYAB
+response to oxidative stress	PARP1
+response to oxidative stress	CYP1B1
+response to oxidative stress	VKORC1L1
+response to oxidative stress	DAPK1
+response to oxidative stress	NQO1
+response to oxidative stress	RCAN1
+response to oxidative stress	TOR1A
+response to oxidative stress	ECT2
+response to oxidative stress	EDN1
+response to oxidative stress	EDNRA
+response to oxidative stress	EGFR
+response to oxidative stress	EIF2S1
+response to oxidative stress	EPAS1
+response to oxidative stress	STX2
+response to oxidative stress	ERCC1
+response to oxidative stress	ERCC2
+response to oxidative stress	AKT1
+response to oxidative stress	ERCC3
+response to oxidative stress	ERCC6
+response to oxidative stress	ERN1
+response to oxidative stress	ALAD
+response to oxidative stress	ETFDH
+response to oxidative stress	ETV5
+response to oxidative stress	EZH2
+response to oxidative stress	FANCC
+response to oxidative stress	FANCD2
+response to oxidative stress	PTK2B
+response to oxidative stress	ALDH3B1
+response to oxidative stress	FER
+response to oxidative stress	FKBP1B
+response to oxidative stress	MSRB2
+response to oxidative stress	PLA2R1
+response to oxidative stress	SIRT2
+response to oxidative stress	TRIM32
+response to oxidative stress	SETX
+response to oxidative stress	FOXO1
+response to oxidative stress	FOXO3
+response to oxidative stress	KDM6B
+response to oxidative stress	UBR4
+response to oxidative stress	ATP13A2
+response to oxidative stress	SIRT1
+response to oxidative stress	FOS
+response to oxidative stress	CD2AP
+response to oxidative stress	SLC7A11
+response to oxidative stress	FXN
+response to oxidative stress	ABL1
+response to oxidative stress	FYN
+response to oxidative stress	MSRB3
+response to oxidative stress	G6PD
+response to oxidative stress	PRDX5
+response to oxidative stress	TXN2
+response to oxidative stress	SIN3A
+response to oxidative stress	STAU2
+response to oxidative stress	GCLC
+response to oxidative stress	GCLM
+response to oxidative stress	HTRA2
+response to oxidative stress	GPR37
+response to oxidative stress	GPX1
+response to oxidative stress	GPX3
+response to oxidative stress	GPX4
+response to oxidative stress	GPX7
+response to oxidative stress	GSR
+response to oxidative stress	GSS
+response to oxidative stress	GSTP1
+response to oxidative stress	PYCR2
+response to oxidative stress	SLC25A24
+response to oxidative stress	ERO1A
+response to oxidative stress	HDAC2
+response to oxidative stress	HIF1A
+response to oxidative stress	HMOX1
+response to oxidative stress	HMOX2
+response to oxidative stress	NUDT2
+response to oxidative stress	HSF1
+response to oxidative stress	HSPA1A
+response to oxidative stress	HSPA1B
+response to oxidative stress	HSPA8
+response to oxidative stress	HYAL1
+response to oxidative stress	IDH1
+response to oxidative stress	APOE
+response to oxidative stress	APP
+response to oxidative stress	IL1A
+response to oxidative stress	AQP1
+response to oxidative stress	JAK2
+response to oxidative stress	ERCC6L2
+response to oxidative stress	RHOB
+response to oxidative stress	ARNT
+response to oxidative stress	BMAL1
+response to oxidative stress	MAPT
+response to oxidative stress	MDM2
+response to oxidative stress	MAP3K5
+response to oxidative stress	MGAT3
+response to oxidative stress	MGST1
+response to oxidative stress	FOXO4
+response to oxidative stress	MMP2
+response to oxidative stress	MMP3
+response to oxidative stress	MMP14
+response to oxidative stress	MPV17
+response to oxidative stress	ABCC1
+response to oxidative stress	MSRA
+response to oxidative stress	MTF1
+response to oxidative stress	NUDT1
+response to oxidative stress	MYB
+response to oxidative stress	NAGLU
+response to oxidative stress	ATF4
+response to oxidative stress	NDUFA6
+response to oxidative stress	ATM
+response to oxidative stress	ATOX1
+response to oxidative stress	NFE2L1
+response to oxidative stress	NFE2L2
+response to oxidative stress	NOS3
+response to oxidative stress	ATP2A2
+response to oxidative stress	SLC11A2
+response to oxidative stress	NR4A2
+response to oxidative stress	GPX8
+response to oxidative stress	PJVK
+response to oxidative stress	OGG1
+response to oxidative stress	RRM2B
+response to oxidative stress	PRDX1
+response to oxidative stress	PRKN
+response to oxidative stress	GLRX2
+response to oxidative stress	PCNA
+response to oxidative stress	CHCHD2
+response to oxidative stress	ZNF580
+response to oxidative stress	RWDD1
+response to oxidative stress	SCARA3
+response to oxidative stress	OSER1
+response to oxidative stress	PDGFRA
+response to oxidative stress	PDK2
+response to oxidative stress	STK26
+response to oxidative stress	PENK
+response to oxidative stress	PEX10
+response to oxidative stress	PEX12
+response to oxidative stress	PEX13
+response to oxidative stress	PEX14
+response to oxidative stress	PKD2
+response to oxidative stress	PML
+response to oxidative stress	ATP7A
+response to oxidative stress	RBM11
+response to oxidative stress	PPIA
+response to oxidative stress	TMEM161A
+response to oxidative stress	ADPRS
+response to oxidative stress	THG1L
+response to oxidative stress	OXR1
+response to oxidative stress	ANKZF1
+response to oxidative stress	PPP2CB
+response to oxidative stress	NUDT15
+response to oxidative stress	BRF2
+response to oxidative stress	SMPD3
+response to oxidative stress	PRKAA1
+response to oxidative stress	PRKAA2
+response to oxidative stress	AXL
+response to oxidative stress	PRKCD
+response to oxidative stress	SELENOS
+response to oxidative stress	PRKD1
+response to oxidative stress	NDUFA12
+response to oxidative stress	MAPK7
+response to oxidative stress	MAPK8
+response to oxidative stress	MAPK9
+response to oxidative stress	MAPK13
+response to oxidative stress	PRNP
+response to oxidative stress	PSEN1
+response to oxidative stress	KCMF1
+response to oxidative stress	PSMB5
+response to oxidative stress	SELENON
+response to oxidative stress	CBX8
+response to oxidative stress	PTGS1
+response to oxidative stress	TBC1D24
+response to oxidative stress	ALS2
+response to oxidative stress	BAK1
+response to oxidative stress	PTPRK
+response to oxidative stress	PTPRN
+response to oxidative stress	PEX2
+response to oxidative stress	PXN
+response to oxidative stress	PEX5
+response to oxidative stress	PYCR1
+response to oxidative stress	SELENOK
+response to oxidative stress	RAD52
+response to oxidative stress	PLEKHA1
+response to oxidative stress	BCL2
+response to oxidative stress	RELA
+response to oxidative stress	RPS3
+response to oxidative stress	SDC1
+response to oxidative stress	SELENOP
+response to oxidative stress	MAP2K4
+response to oxidative stress	PINK1
+response to oxidative stress	SLC1A1
+response to oxidative stress	SLC8A1
+response to oxidative stress	SNCA
+response to oxidative stress	BNIP3
+response to oxidative stress	SOD1
+response to oxidative stress	SOD2
+response to oxidative stress	SP1
+response to oxidative stress	SRC
+response to oxidative stress	STAT1
+response to oxidative stress	STAT6
+response to oxidative stress	STAU1
+response to oxidative stress	STX4
+response to oxidative stress	TACR1
+response to oxidative stress	PRDX2
+response to oxidative stress	TNFAIP3
+response to oxidative stress	TOP2B
+response to oxidative stress	TP53
+response to oxidative stress	TPM1
+response to oxidative stress	TPO
+response to oxidative stress	TXN
+response to oxidative stress	UBE3A
+response to oxidative stress	UCN
+response to oxidative stress	UCP2
+response to oxidative stress	UCP3
+response to oxidative stress	SCGB1A1
+response to oxidative stress	VRK2
+response to oxidative stress	WRN
+response to oxidative stress	XBP1
+response to oxidative stress	XRCC1
+response to oxidative stress	PCGF2
+response to oxidative stress	TRIM25
+response to oxidative stress	RNF112
+response to oxidative stress	PXDN
+response to oxidative stress	NEIL1
+response to oxidative stress	PRR5L
+response to oxidative stress	PYROXD1
+response to oxidative stress	ERMP1
+response to oxidative stress	ZC3H12A
+response to oxidative stress	PDGFD
+response to oxidative stress	TET1
+response to oxidative stress	FOSL1
+response to oxidative stress	CYB5B
+response to oxidative stress	HM13
+response to oxidative stress	CAPN2
+response to oxidative stress	CASP3
+response to oxidative stress	SESN2
+response to oxidative stress	SLC4A11
+response to oxidative stress	STK24
+response to oxidative stress	COA8
+response to oxidative stress	MAP1LC3A
+response to oxidative stress	CAT
+response to oxidative stress	PPP1R15B
+response to oxidative stress	PRKRA
+response to oxidative stress	STC2
+response to oxidative stress	BECN1
+response to oxidative stress	HYAL2
+response to oxidative stress	PNPT1
+response to oxidative stress	RIPK1
+response to oxidative stress	ADAM9
+response to oxidative stress	BANF1
+response to oxidative stress	KAT2B
+response to oxidative stress	SPHK1
+response to oxidative stress	TRPA1
+response to oxidative stress	PDLIM1
+response to oxidative stress	RLIG1
+response to oxidative stress	AIFM1
+response to oxidative stress	GPR37L1
+response to oxidative stress	NAPRT
+response to oxidative stress	KLF4
+response to oxidative stress	LONP1
+response to oxidative stress	TP53INP1
+response to oxidative stress	CD36
+response to oxidative stress	CD38
+response to oxidative stress	PRDX6
+response to oxidative stress	KEAP1
+response to oxidative stress	CDK1
+response to oxidative stress	OXSR1
+response to oxidative stress	SLC23A2
+response to oxidative stress	CCS
+apoptotic process	ADA
+apoptotic process	SRA1
+apoptotic process	CD24
+apoptotic process	KLLN
+apoptotic process	PDCD6IP
+apoptotic process	PDCD6
+apoptotic process	BCL2L11
+apoptotic process	PARP2
+apoptotic process	DNM1L
+apoptotic process	PDCD7
+apoptotic process	PPIF
+apoptotic process	HIPK3
+apoptotic process	FEM1B
+apoptotic process	BCAP31
+apoptotic process	RBM5
+apoptotic process	PANO1
+apoptotic process	RNF41
+apoptotic process	PSME3
+apoptotic process	CDK5
+apoptotic process	NME6
+apoptotic process	TOPORS
+apoptotic process	ZNF443
+apoptotic process	MFSD10
+apoptotic process	CDKN1A
+apoptotic process	ZMPSTE24
+apoptotic process	CDKN1B
+apoptotic process	UBE4B
+apoptotic process	SMNDC1
+apoptotic process	CDKN2A
+apoptotic process	TRAIP
+apoptotic process	PAK4
+apoptotic process	ADAR
+apoptotic process	TCIRG1
+apoptotic process	RTN3
+apoptotic process	SYCP2
+apoptotic process	NOD1
+apoptotic process	DLC1
+apoptotic process	RACK1
+apoptotic process	ADARB1
+apoptotic process	YAP1
+apoptotic process	CFDP1
+apoptotic process	RBM14
+apoptotic process	C1D
+apoptotic process	ACAA2
+apoptotic process	STK25
+apoptotic process	CEBPB
+apoptotic process	MYBBP1A
+apoptotic process	CIB1
+apoptotic process	KAT5
+apoptotic process	ARL6IP5
+apoptotic process	HTATIP2
+apoptotic process	SIVA1
+apoptotic process	STAMBP
+apoptotic process	IVNS1ABP
+apoptotic process	EXOC5
+apoptotic process	RRAGA
+apoptotic process	CTSC
+apoptotic process	TRAF3IP2
+apoptotic process	NES
+apoptotic process	AHCYL1
+apoptotic process	NEK6
+apoptotic process	NCKAP1
+apoptotic process	PPP1R13L
+apoptotic process	MRPS30
+apoptotic process	PPARGC1A
+apoptotic process	JTB
+apoptotic process	BLCAP
+apoptotic process	GADD45G
+apoptotic process	FASTK
+apoptotic process	KDELR1
+apoptotic process	MLLT11
+apoptotic process	PIM2
+apoptotic process	DIDO1
+apoptotic process	CHEK1
+apoptotic process	CIT
+apoptotic process	FAF1
+apoptotic process	CAPN10
+apoptotic process	CORO1A
+apoptotic process	CHI3L1
+apoptotic process	NISCH
+apoptotic process	CHEK2
+apoptotic process	PDCD10
+apoptotic process	EGLN3
+apoptotic process	GABARAP
+apoptotic process	XKR4
+apoptotic process	DNAAF10
+apoptotic process	THEM4
+apoptotic process	RFFL
+apoptotic process	CLU
+apoptotic process	IFI27L1
+apoptotic process	TMEM219
+apoptotic process	PLK3
+apoptotic process	CNTFR
+apoptotic process	COL2A1
+apoptotic process	DRAM2
+apoptotic process	COL6A1
+apoptotic process	COL6A2
+apoptotic process	COL6A3
+apoptotic process	JMY
+apoptotic process	ADORA1
+apoptotic process	ADORA2A
+apoptotic process	UNC5D
+apoptotic process	ATF2
+apoptotic process	CRH
+apoptotic process	CRIP1
+apoptotic process	CRKL
+apoptotic process	TRIM69
+apoptotic process	CRYAB
+apoptotic process	PARP1
+apoptotic process	MAPK14
+apoptotic process	PRICKLE1
+apoptotic process	CSNK2A1
+apoptotic process	CSNK2A2
+apoptotic process	TICAM1
+apoptotic process	NKX2-5
+apoptotic process	BNIPL
+apoptotic process	CTNNA1
+apoptotic process	CTNNB1
+apoptotic process	SIK1
+apoptotic process	ZNF385B
+apoptotic process	CTSH
+apoptotic process	CTSK
+apoptotic process	CTSL
+apoptotic process	CTSV
+apoptotic process	PPM1K
+apoptotic process	DAB2IP
+apoptotic process	CYP1B1
+apoptotic process	PRUNE2
+apoptotic process	AARS1
+apoptotic process	DAB2
+apoptotic process	DAD1
+apoptotic process	DAP
+apoptotic process	DAPK1
+apoptotic process	DAPK3
+apoptotic process	DAXX
+apoptotic process	DEDD2
+apoptotic process	DCC
+apoptotic process	DDB1
+apoptotic process	GADD45A
+apoptotic process	DDIT3
+apoptotic process	DDX3X
+apoptotic process	DDX5
+apoptotic process	DFFA
+apoptotic process	DFFB
+apoptotic process	DIO3
+apoptotic process	DLX1
+apoptotic process	DMPK
+apoptotic process	DNASE1
+apoptotic process	DNASE2
+apoptotic process	DNMT3A
+apoptotic process	DOCK1
+apoptotic process	ATN1
+apoptotic process	E2F1
+apoptotic process	E2F2
+apoptotic process	EDNRA
+apoptotic process	AHR
+apoptotic process	EPHA2
+apoptotic process	ELK1
+apoptotic process	FLCN
+apoptotic process	EMP1
+apoptotic process	EMP2
+apoptotic process	EMP3
+apoptotic process	CTTN
+apoptotic process	ENDOG
+apoptotic process	NAIF1
+apoptotic process	EP300
+apoptotic process	EPHA7
+apoptotic process	HIPK1
+apoptotic process	CLN8
+apoptotic process	ERBB3
+apoptotic process	ERBB4
+apoptotic process	ERCC2
+apoptotic process	AKT1
+apoptotic process	ERCC3
+apoptotic process	ERCC6
+apoptotic process	AKT2
+apoptotic process	ERN1
+apoptotic process	ETV6
+apoptotic process	MECOM
+apoptotic process	EYA1
+apoptotic process	EYA2
+apoptotic process	PTK2B
+apoptotic process	UNC5B
+apoptotic process	ALDH1A3
+apoptotic process	DDIAS
+apoptotic process	RNF152
+apoptotic process	BRAT1
+apoptotic process	FGF10
+apoptotic process	FGFR3
+apoptotic process	FGFR2
+apoptotic process	FHIT
+apoptotic process	PHLDA1
+apoptotic process	PUF60
+apoptotic process	NLRP1
+apoptotic process	FASTKD2
+apoptotic process	CARD8
+apoptotic process	ARSG
+apoptotic process	KIFAP3
+apoptotic process	SNW1
+apoptotic process	FOXC1
+apoptotic process	TPX2
+apoptotic process	ACIN1
+apoptotic process	FAIM2
+apoptotic process	FOXC2
+apoptotic process	RRP1B
+apoptotic process	FOXO1
+apoptotic process	TRIM35
+apoptotic process	PEG10
+apoptotic process	FOXO3
+apoptotic process	KIF1B
+apoptotic process	EPB41L3
+apoptotic process	GRAMD4
+apoptotic process	ARL6IP1
+apoptotic process	SULF1
+apoptotic process	PHLPP1
+apoptotic process	PACS2
+apoptotic process	PPP1R13B
+apoptotic process	RRP8
+apoptotic process	NCSTN
+apoptotic process	ADNP
+apoptotic process	DICER1
+apoptotic process	SIRT1
+apoptotic process	ITGB3BP
+apoptotic process	RYBP
+apoptotic process	HEY2
+apoptotic process	SCRIB
+apoptotic process	FOSL2
+apoptotic process	DAPK2
+apoptotic process	CD2AP
+apoptotic process	PHLDA3
+apoptotic process	PPP1R15A
+apoptotic process	CADM1
+apoptotic process	FKBP8
+apoptotic process	BCL2L13
+apoptotic process	MTCH1
+apoptotic process	MTOR
+apoptotic process	ABL1
+apoptotic process	IFI6
+apoptotic process	RNF144B
+apoptotic process	PCSK9
+apoptotic process	MFSD8
+apoptotic process	TNFAIP8
+apoptotic process	BRMS1
+apoptotic process	SGMS1
+apoptotic process	ZNF385A
+apoptotic process	KANK2
+apoptotic process	GAPDH
+apoptotic process	FAM32A
+apoptotic process	MAGI3
+apoptotic process	TCTN3
+apoptotic process	NOC2L
+apoptotic process	GAS2
+apoptotic process	GAS6
+apoptotic process	FBXO10
+apoptotic process	GBA1
+apoptotic process	FAM162A
+apoptotic process	CKAP2
+apoptotic process	CYFIP2
+apoptotic process	BEX3
+apoptotic process	NSG1
+apoptotic process	GHITM
+apoptotic process	BBC3
+apoptotic process	PRELID1
+apoptotic process	TNFRSF21
+apoptotic process	PDCD4
+apoptotic process	GCLM
+apoptotic process	TOX3
+apoptotic process	GLI3
+apoptotic process	HTRA2
+apoptotic process	CECR2
+apoptotic process	GNGT1
+apoptotic process	BLOC1S2
+apoptotic process	ANGPT1
+apoptotic process	TMEM102
+apoptotic process	GPER1
+apoptotic process	XKR6
+apoptotic process	GRK5
+apoptotic process	MKNK2
+apoptotic process	GPX1
+apoptotic process	GPX4
+apoptotic process	TMEM14A
+apoptotic process	GRIK2
+apoptotic process	MAGEH1
+apoptotic process	HIPK2
+apoptotic process	GRINA
+apoptotic process	NR3C1
+apoptotic process	SLC25A4
+apoptotic process	PDIA3
+apoptotic process	SLC25A6
+apoptotic process	GSK3A
+apoptotic process	GSK3B
+apoptotic process	GSN
+apoptotic process	MSH6
+apoptotic process	SENP1
+apoptotic process	TFPT
+apoptotic process	GMPPA
+apoptotic process	CDIP1
+apoptotic process	ERO1A
+apoptotic process	SH3KBP1
+apoptotic process	SLC40A1
+apoptotic process	ANXA2
+apoptotic process	HTT
+apoptotic process	HELLS
+apoptotic process	KCNIP3
+apoptotic process	ANXA6
+apoptotic process	HIC1
+apoptotic process	HIF1A
+apoptotic process	HIP1
+apoptotic process	HINT1
+apoptotic process	HK2
+apoptotic process	HMGB2
+apoptotic process	HMOX1
+apoptotic process	NR4A1
+apoptotic process	APAF1
+apoptotic process	NUDT2
+apoptotic process	APBB1
+apoptotic process	HRAS
+apoptotic process	BIRC2
+apoptotic process	BIRC3
+apoptotic process	XIAP
+apoptotic process	BIRC5
+apoptotic process	HSP90AA1
+apoptotic process	HSPD1
+apoptotic process	APLP1
+apoptotic process	IAPP
+apoptotic process	IFI16
+apoptotic process	IFI27
+apoptotic process	NANOS3
+apoptotic process	IFIT2
+apoptotic process	XKR7
+apoptotic process	IGFBP3
+apoptotic process	CCN1
+apoptotic process	APP
+apoptotic process	FAS
+apoptotic process	IL1A
+apoptotic process	IL6R
+apoptotic process	IL12A
+apoptotic process	TNFRSF9
+apoptotic process	INHBA
+apoptotic process	INHBB
+apoptotic process	INPP5D
+apoptotic process	INPPL1
+apoptotic process	IRF1
+apoptotic process	IRF3
+apoptotic process	ITGAV
+apoptotic process	ITGB2
+apoptotic process	ITPR1
+apoptotic process	JAG2
+apoptotic process	JAK2
+apoptotic process	DRAXIN
+apoptotic process	KCNJ8
+apoptotic process	KCNJ11
+apoptotic process	KCNQ3
+apoptotic process	ARF6
+apoptotic process	KRAS
+apoptotic process	KRT8
+apoptotic process	RHOA
+apoptotic process	KRT18
+apoptotic process	RHOB
+apoptotic process	INCA1
+apoptotic process	XKR5
+apoptotic process	XKR9
+apoptotic process	GDF6
+apoptotic process	LGALS1
+apoptotic process	LIG4
+apoptotic process	LIPA
+apoptotic process	MYO18A
+apoptotic process	SHC4
+apoptotic process	LRP5
+apoptotic process	MARCKS
+apoptotic process	SMAD3
+apoptotic process	SMAD4
+apoptotic process	MAL
+apoptotic process	PIM3
+apoptotic process	MCL1
+apoptotic process	MCM2
+apoptotic process	MDM2
+apoptotic process	MEF2A
+apoptotic process	MEF2C
+apoptotic process	MEF2D
+apoptotic process	MAP3K5
+apoptotic process	KITLG
+apoptotic process	MITF
+apoptotic process	MLH1
+apoptotic process	MAP3K9
+apoptotic process	MAP3K10
+apoptotic process	KMT2A
+apoptotic process	MMP9
+apoptotic process	BCL2L15
+apoptotic process	CITED1
+apoptotic process	MSH2
+apoptotic process	MSX1
+apoptotic process	MSX2
+apoptotic process	MYC
+apoptotic process	MYD88
+apoptotic process	GADD45B
+apoptotic process	NAIP
+apoptotic process	ATF4
+apoptotic process	NBN
+apoptotic process	NDP
+apoptotic process	ATM
+apoptotic process	SPIN2B
+apoptotic process	NEFL
+apoptotic process	NF1
+apoptotic process	NFATC4
+apoptotic process	NFKB1
+apoptotic process	NGFR
+apoptotic process	NHLH2
+apoptotic process	NME3
+apoptotic process	NOTCH1
+apoptotic process	NOTCH2
+apoptotic process	ATP2A1
+apoptotic process	NPR2
+apoptotic process	NPTX1
+apoptotic process	ATP2A3
+apoptotic process	NTRK1
+apoptotic process	NR4A2
+apoptotic process	OPA1
+apoptotic process	TNFRSF11B
+apoptotic process	P2RX4
+apoptotic process	CHST11
+apoptotic process	PAK1
+apoptotic process	PAK2
+apoptotic process	PAWR
+apoptotic process	PAX3
+apoptotic process	GLRX2
+apoptotic process	RPS27L
+apoptotic process	APIP
+apoptotic process	NDUFA13
+apoptotic process	SH3GLB1
+apoptotic process	ANGPTL4
+apoptotic process	ING4
+apoptotic process	LEF1
+apoptotic process	DDX47
+apoptotic process	EMC4
+apoptotic process	SHISA5
+apoptotic process	BFAR
+apoptotic process	ZDHHC3
+apoptotic process	TNFRSF12A
+apoptotic process	PDCD2
+apoptotic process	PDE3A
+apoptotic process	DDX41
+apoptotic process	GULP1
+apoptotic process	TRIAP1
+apoptotic process	GSKIP
+apoptotic process	MTFP1
+apoptotic process	VPS54
+apoptotic process	PDE6B
+apoptotic process	PIGT
+apoptotic process	PDK1
+apoptotic process	PDK2
+apoptotic process	TMBIM4
+apoptotic process	PTRH2
+apoptotic process	CHMP3
+apoptotic process	PDPK1
+apoptotic process	WWOX
+apoptotic process	STK26
+apoptotic process	PEG3
+apoptotic process	PFKFB3
+apoptotic process	PIK3CA
+apoptotic process	PIM1
+apoptotic process	PIK3R1
+apoptotic process	PLAGL1
+apoptotic process	PLSCR1
+apoptotic process	PMAIP1
+apoptotic process	PML
+apoptotic process	PMP22
+apoptotic process	SEPTIN4
+apoptotic process	CYCS
+apoptotic process	ERRFI1
+apoptotic process	POLB
+apoptotic process	WNT4
+apoptotic process	DNAJC10
+apoptotic process	ZFAND6
+apoptotic process	RNF216
+apoptotic process	ADAMTSL4
+apoptotic process	USP53
+apoptotic process	DDIT4
+apoptotic process	POU4F1
+apoptotic process	POU4F2
+apoptotic process	PPARD
+apoptotic process	RRN3
+apoptotic process	PPIA
+apoptotic process	PPID
+apoptotic process	TMEM214
+apoptotic process	QRICH1
+apoptotic process	DPP8
+apoptotic process	USP47
+apoptotic process	OXR1
+apoptotic process	UACA
+apoptotic process	IFT57
+apoptotic process	SLFN12
+apoptotic process	XKR8
+apoptotic process	PPP2CB
+apoptotic process	RMDN3
+apoptotic process	FAIM
+apoptotic process	PPP2R1B
+apoptotic process	MAP1S
+apoptotic process	PPP2R2B
+apoptotic process	STEAP3
+apoptotic process	PPP2R5C
+apoptotic process	RHOT1
+apoptotic process	RFK
+apoptotic process	DRAM1
+apoptotic process	PIDD1
+apoptotic process	TNFRSF19
+apoptotic process	G2E3
+apoptotic process	NLRP2
+apoptotic process	LMBR1L
+apoptotic process	VPS35
+apoptotic process	CCAR1
+apoptotic process	PRKCA
+apoptotic process	PRKCB
+apoptotic process	AXL
+apoptotic process	PRKCD
+apoptotic process	PRKCE
+apoptotic process	RNF130
+apoptotic process	EAF2
+apoptotic process	PKN1
+apoptotic process	PKN2
+apoptotic process	PRKD1
+apoptotic process	PRKDC
+apoptotic process	MAPK1
+apoptotic process	MAPK3
+apoptotic process	BCAP29
+apoptotic process	MYDGF
+apoptotic process	MAPK9
+apoptotic process	MAP2K6
+apoptotic process	MAP2K7
+apoptotic process	PRODH
+apoptotic process	DIABLO
+apoptotic process	ASAH2
+apoptotic process	PSEN1
+apoptotic process	TRIM39
+apoptotic process	TCIM
+apoptotic process	PAK6
+apoptotic process	CIAPIN1
+apoptotic process	PLSCR3
+apoptotic process	AVEN
+apoptotic process	TIGAR
+apoptotic process	CD248
+apoptotic process	RTN4
+apoptotic process	PAK5
+apoptotic process	PSMD10
+apoptotic process	BAD
+apoptotic process	PTEN
+apoptotic process	BAG1
+apoptotic process	PTGIS
+apoptotic process	BIRC6
+apoptotic process	TAOK1
+apoptotic process	SEMA6A
+apoptotic process	IFT80
+apoptotic process	EBF4
+apoptotic process	FNIP2
+apoptotic process	USP28
+apoptotic process	GPAM
+apoptotic process	EPG5
+apoptotic process	TRIB3
+apoptotic process	BAK1
+apoptotic process	CCAR2
+apoptotic process	PTPRH
+apoptotic process	BAX
+apoptotic process	SELENOK
+apoptotic process	RAD9A
+apoptotic process	RAD21
+apoptotic process	RAF1
+apoptotic process	RALB
+apoptotic process	RARB
+apoptotic process	RARG
+apoptotic process	RB1
+apoptotic process	BCL2
+apoptotic process	DPF2
+apoptotic process	BCL2L1
+apoptotic process	BCL2L2
+apoptotic process	BCL3
+apoptotic process	EDA2R
+apoptotic process	SAV1
+apoptotic process	ROBO2
+apoptotic process	ROCK1
+apoptotic process	RPS3
+apoptotic process	RPS6
+apoptotic process	RPS6KB1
+apoptotic process	RTKN
+apoptotic process	RYR2
+apoptotic process	SORT1
+apoptotic process	SCN2A
+apoptotic process	BID
+apoptotic process	CX3CL1
+apoptotic process	BIK
+apoptotic process	ELMO2
+apoptotic process	TP53AIP1
+apoptotic process	PERP
+apoptotic process	MOAP1
+apoptotic process	TMBIM1
+apoptotic process	RRAGC
+apoptotic process	MAP2K4
+apoptotic process	SFRP1
+apoptotic process	SFRP2
+apoptotic process	NFKBIZ
+apoptotic process	HIF3A
+apoptotic process	ZMAT3
+apoptotic process	AKTIP
+apoptotic process	ATG3
+apoptotic process	SUDS3
+apoptotic process	SGK1
+apoptotic process	SHB
+apoptotic process	CSRNP1
+apoptotic process	SHH
+apoptotic process	SIAH1
+apoptotic process	SIAH2
+apoptotic process	AEN
+apoptotic process	BMI1
+apoptotic process	BCL11B
+apoptotic process	MRPL41
+apoptotic process	SKIL
+apoptotic process	SLC1A1
+apoptotic process	UBE2Z
+apoptotic process	BMP7
+apoptotic process	SLIT3
+apoptotic process	BMPR2
+apoptotic process	SNAI2
+apoptotic process	SMO
+apoptotic process	BNIP1
+apoptotic process	SNCB
+apoptotic process	SNCA
+apoptotic process	BNIP2
+apoptotic process	BNIP3
+apoptotic process	SOD1
+apoptotic process	SOD2
+apoptotic process	BNIP3L
+apoptotic process	BOK
+apoptotic process	SOX9
+apoptotic process	FOXL2
+apoptotic process	BRCA1
+apoptotic process	BRAF
+apoptotic process	BRCA2
+apoptotic process	SST
+apoptotic process	ZFP36L1
+apoptotic process	STAT5B
+apoptotic process	STK3
+apoptotic process	STK4
+apoptotic process	AURKA
+apoptotic process	STK11
+apoptotic process	STXBP1
+apoptotic process	TAF6
+apoptotic process	TAF10
+apoptotic process	MAP3K7
+apoptotic process	TBX1
+apoptotic process	TBX2
+apoptotic process	BUB1
+apoptotic process	PRDX2
+apoptotic process	TMBIM6
+apoptotic process	BUB1B
+apoptotic process	TFAP2B
+apoptotic process	TFDP1
+apoptotic process	TGFB1
+apoptotic process	TGFB2
+apoptotic process	TGFBR1
+apoptotic process	TGFBR2
+apoptotic process	THBS1
+apoptotic process	THRB
+apoptotic process	TIA1
+apoptotic process	TIAL1
+apoptotic process	C1QBP
+apoptotic process	TLR3
+apoptotic process	NR2E1
+apoptotic process	TMF1
+apoptotic process	TNFAIP1
+apoptotic process	TNFAIP3
+apoptotic process	TNFRSF1A
+apoptotic process	TNFRSF1B
+apoptotic process	TOP2A
+apoptotic process	TP53
+apoptotic process	TP53BP2
+apoptotic process	TP73
+apoptotic process	TRAF1
+apoptotic process	TRAF2
+apoptotic process	TRAF3
+apoptotic process	TRAF5
+apoptotic process	TSC2
+apoptotic process	PHLDA2
+apoptotic process	CDK11A
+apoptotic process	TYRO3
+apoptotic process	UBE2B
+apoptotic process	UBE2D3
+apoptotic process	VDAC1
+apoptotic process	VDAC2
+apoptotic process	VEGFA
+apoptotic process	TMEM258
+apoptotic process	WNT5A
+apoptotic process	WNT7A
+apoptotic process	WNT11
+apoptotic process	XBP1
+apoptotic process	PCGF2
+apoptotic process	ZBTB16
+apoptotic process	DAP3
+apoptotic process	TUBA1A
+apoptotic process	CXCR4
+apoptotic process	FZD5
+apoptotic process	COLEC11
+apoptotic process	GGCT
+apoptotic process	PDCL3
+apoptotic process	TMEM109
+apoptotic process	CHAC1
+apoptotic process	TNIP2
+apoptotic process	PLEKHF1
+apoptotic process	BAG6
+apoptotic process	THOC6
+apoptotic process	BCL2L14
+apoptotic process	MUL1
+apoptotic process	AIMP2
+apoptotic process	RTL10
+apoptotic process	PALB2
+apoptotic process	ELMO3
+apoptotic process	SLTM
+apoptotic process	ZNF212
+apoptotic process	CAAP1
+apoptotic process	ATAD5
+apoptotic process	JADE1
+apoptotic process	MINDY3
+apoptotic process	CSRNP3
+apoptotic process	ADAMTS20
+apoptotic process	ZC3H12A
+apoptotic process	RNF34
+apoptotic process	SPG11
+apoptotic process	LHX3
+apoptotic process	CDK5RAP3
+apoptotic process	PLEKHO2
+apoptotic process	DNAJC5
+apoptotic process	RASSF7
+apoptotic process	CUL5
+apoptotic process	FXR1
+apoptotic process	CLPTM1L
+apoptotic process	CAMK2A
+apoptotic process	SGPP1
+apoptotic process	CSRNP2
+apoptotic process	AKAP1
+apoptotic process	NUAK2
+apoptotic process	SHARPIN
+apoptotic process	DPF1
+apoptotic process	GDF5
+apoptotic process	RBM10
+apoptotic process	CAPN3
+apoptotic process	AXIN1
+apoptotic process	BAP1
+apoptotic process	FZD9
+apoptotic process	CASP2
+apoptotic process	RASSF5
+apoptotic process	BCL2L12
+apoptotic process	CASP3
+apoptotic process	ITCH
+apoptotic process	CDCA7
+apoptotic process	CASP6
+apoptotic process	TM2D1
+apoptotic process	IFI27L2
+apoptotic process	KREMEN1
+apoptotic process	CASP7
+apoptotic process	UXT
+apoptotic process	CASP8
+apoptotic process	EVA1A
+apoptotic process	CASP9
+apoptotic process	TMEM117
+apoptotic process	TRAF7
+apoptotic process	RHBDD1
+apoptotic process	TCHP
+apoptotic process	NOA1
+apoptotic process	STK24
+apoptotic process	ZDHHC16
+apoptotic process	ING5
+apoptotic process	MIEN1
+apoptotic process	PDCD2L
+apoptotic process	COA8
+apoptotic process	DYRK2
+apoptotic process	MEGF10
+apoptotic process	CUL4A
+apoptotic process	CUL3
+apoptotic process	ZC3H8
+apoptotic process	CUL2
+apoptotic process	CUL1
+apoptotic process	KLF11
+apoptotic process	HINT2
+apoptotic process	BEX2
+apoptotic process	OGT
+apoptotic process	AIFM2
+apoptotic process	TMTC4
+apoptotic process	MAEL
+apoptotic process	RELT
+apoptotic process	ATG4D
+apoptotic process	IKBKG
+apoptotic process	ATCAY
+apoptotic process	YBX3
+apoptotic process	API5
+apoptotic process	ITPRIP
+apoptotic process	YARS1
+apoptotic process	MADD
+apoptotic process	CAV1
+apoptotic process	UNC5C
+apoptotic process	DYNLL1
+apoptotic process	BECN1
+apoptotic process	PEA15
+apoptotic process	TRADD
+apoptotic process	TNFRSF25
+apoptotic process	URI1
+apoptotic process	RIPK1
+apoptotic process	CRADD
+apoptotic process	HRK
+apoptotic process	TNFSF12
+apoptotic process	RIPK2
+apoptotic process	TNFRSF6B
+apoptotic process	FADD
+apoptotic process	TNFRSF10D
+apoptotic process	TNFRSF10B
+apoptotic process	TNFRSF10A
+apoptotic process	SYNGAP1
+apoptotic process	CFLAR
+apoptotic process	SQSTM1
+apoptotic process	SGPL1
+apoptotic process	ZPR1
+apoptotic process	NAE1
+apoptotic process	TAX1BP1
+apoptotic process	BCL10
+apoptotic process	LHX4
+apoptotic process	RHOT2
+apoptotic process	NOL3
+apoptotic process	BRSK2
+apoptotic process	UNC5A
+apoptotic process	BMF
+apoptotic process	ZNF622
+apoptotic process	SHF
+apoptotic process	STPG1
+apoptotic process	DNAJA3
+apoptotic process	ACVR1B
+apoptotic process	AIFM1
+apoptotic process	RABEP1
+apoptotic process	PDCD5
+apoptotic process	EBAG9
+apoptotic process	DEDD
+apoptotic process	AIMP1
+apoptotic process	TIMM50
+apoptotic process	STK17B
+apoptotic process	STK17A
+apoptotic process	BCL7C
+apoptotic process	BCL7B
+apoptotic process	TAOK2
+apoptotic process	SLIT2
+apoptotic process	CGB7
+apoptotic process	NTN1
+apoptotic process	TP53INP1
+apoptotic process	ARHGEF6
+apoptotic process	ATG5
+apoptotic process	CD38
+apoptotic process	BAG3
+apoptotic process	EI24
+apoptotic process	BABAM2
+apoptotic process	CD47
+apoptotic process	TRAF4
+apoptotic process	AATK
+apoptotic process	IKBKE
+apoptotic process	FNIP1
+apoptotic process	PPM1F
+apoptotic process	KDM4A
+apoptotic process	CD70
+apoptotic process	ESPL1
+apoptotic process	SLK
+apoptotic process	BCLAF1
+apoptotic process	DELE1
+apoptotic process	RB1CC1
+apoptotic process	CDK1
+apoptotic process	MELK
+apoptotic process	CDK11B
+apoptotic process	ELMO1
+apoptotic process	AREL1
+apoptotic process	MFN2
+apoptotic process	EXOG
+apoptotic process	THOC1
+apoptotic process	CASP8AP2
+Established NPC markers	SOX1
+Established NPC markers	SOX2
+Established NPC markers	SOX3
+Established NPC markers	PAX6
+Established NPC markers	NES
+Established NPC markers	PROM1
+Established NPC markers	VIM
+Established NPC markers	FABP7
+Established NPC markers	MSI1
+Established NPC markers	MSI2
+Established NPC markers	HES1
+Established NPC markers	HES5
+Established NPC markers	HEY1
+Established NPC markers	HEY2
+Established NPC markers	NOTCH1
+Established NPC markers	NOTCH2
+Established NPC markers	ID1
+Established NPC markers	ID2
+Established NPC markers	ID3
+Established NPC markers	ID4
+Established NPC markers	HMGA2
+Established NPC markers	HOPX
+Core neurogenic markers	ASCL1
+Core neurogenic markers	INSM1
+Core neurogenic markers	NEUROG2
+Core neurogenic markers	NEUROG3
+Core neurogenic markers	NEUROD1
+Core neurogenic markers	DCX
+Core neurogenic markers	DLX1
+Core neurogenic markers	DLX2
+Core neurogenic markers	SOX4
+Core neurogenic markers	SOX11

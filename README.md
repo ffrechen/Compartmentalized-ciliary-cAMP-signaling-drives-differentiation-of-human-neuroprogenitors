@@ -11,14 +11,15 @@ RNA-seq-derived manuscript panels.
 Included manuscript panels:
 
 - Figure 3b: neurogenic driver expression.
-- Figure 3c: Transcription factor motif enrichment.
-- Figure 3d: time-collapsed CARNIVAL consensus network.
+- Figure 3c: time-collapsed CARNIVAL consensus network.
 - Supplementary Figure S2a: PCA.
 - Supplementary Figure S2b: numbers of up- and downregulated genes.
 - Supplementary Figure S2c: overlap of differentially expressed genes.
 - Supplementary Figure S2d: selected GO biological-process summaries.
 - Supplementary Figure S2e: neural progenitor marker expression.
-- Supplementary Figure S2f: upstream candidate scan.
+- Supplementary Figure S2f: Transcription factor motif enrichment.
+- Supplementary Figure S2g: upstream candidate scan.
+- Supplementary Figure S3c: BBS1 gene program changes.
 
 Not included:
 
@@ -27,7 +28,7 @@ Not included:
 See `FIGURE_MANIFEST.md` for the file-level mapping between scripts, inputs, and
 manuscript panels.
 
-## DOI: https://doi.org/10.5281/zenodo.22098965
+## DOI: https://doi.org/10.5281/zenodo.22098964
 
 ## Repository layout
 
@@ -85,6 +86,7 @@ Rscript scripts/11_run_carnival_models.R
 Rscript scripts/12_export_carnival_results.R
 Rscript scripts/13_figure3d_carnival_network.R
 Rscript scripts/14_figureS2f_upstream_scan.R
+Rscript scripts/15_BBS1_gene_programs.R
 ```
 
 `01_tximport.R` is optional when using the processed data included in this repository.
